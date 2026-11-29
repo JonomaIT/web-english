@@ -5,6 +5,9 @@ import { Items } from "../components/Items";
 import { Icon } from "../components/Icon";
 import type { Lesson, Mistake } from "../content/content";
 
+// Filter for the mistakes I keep making: they already have cards, so the class only alerts.
+const KNOWN = "again";
+
 function Mistakes({ mistakes, label }: { mistakes: Mistake[]; label: string }) {
   const types = useMemo(
     () => [...new Set(mistakes.map((m) => m.type).filter(Boolean))] as string[],
@@ -13,7 +16,13 @@ function Mistakes({ mistakes, label }: { mistakes: Mistake[]; label: string }) {
   const [type, setType] = useState<string | null>(null);
   // Try first: the better version stays hidden until asked for.
   const [hidden, setHidden] = useState(false);
-  const shown = type ? mistakes.filter((m) => m.type === type) : mistakes;
+  const known = mistakes.filter((m) => m.known).length;
+  const shown =
+    type === KNOWN
+      ? mistakes.filter((m) => m.known)
+      : type
+        ? mistakes.filter((m) => m.type === type)
+        : mistakes;
   return (
     <>
       <div className="toolbar">
@@ -27,6 +36,11 @@ function Mistakes({ mistakes, label }: { mistakes: Mistake[]; label: string }) {
                 {t}
               </button>
             ))}
+            {known > 0 ? (
+              <button type="button" aria-pressed={type === KNOWN} onClick={() => setType(KNOWN)}>
+                again ({known})
+              </button>
+            ) : null}
           </div>
         ) : null}
         <button
@@ -51,7 +65,10 @@ function Fix({ mistake: m, hidden }: { mistake: Mistake; hidden: boolean }) {
   const [open, setOpen] = useState(!hidden);
   return (
     <li className="mistake">
-      <p className="mistake__meta mono">{[m.time, m.type].filter(Boolean).join(" · ")}</p>
+      <p className="mistake__meta mono">
+        {[m.time, m.type].filter(Boolean).join(" · ")}
+        {m.known ? <span className="badge badge--known">Again · already in my cards</span> : null}
+      </p>
       <p className="mistake__said">
         <span className="mistake__tag">Said</span> {m.said}
       </p>
