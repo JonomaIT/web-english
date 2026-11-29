@@ -32,6 +32,7 @@ export interface Mistake {
   said: string;
   better: string;
   why: string;
+  known?: boolean; // a mistake I already have cards for: an alert, no new card
 }
 
 export interface Mispronounced {

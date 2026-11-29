@@ -752,7 +752,8 @@
         "type": "word choice",
         "said": "I'm configuring my piece, my desktop computer.",
         "better": "I'm setting up my PC, my desktop computer.",
-        "why": "Para montar ou preparar um computador, o natural é \"set up\"; \"configure\" é para ajustes técnicos."
+        "why": "Para montar ou preparar um computador, o natural é \"set up\"; \"configure\" é para ajustes técnicos.",
+        "known": true
       },
       {
         "time": "01:48",
@@ -787,7 +788,8 @@
         "type": "grammar",
         "said": "This week I both glasses... will arrive.",
         "better": "This week I bought glasses. They'll probably arrive on Thursday or Friday.",
-        "why": "Passado de buy é bought; e a frase precisa de sujeito: they'll arrive."
+        "why": "Passado de buy é bought; e a frase precisa de sujeito: they'll arrive.",
+        "known": true
       },
       {
         "time": "08:39",
@@ -962,7 +964,8 @@
         "type": "word choice",
         "said": "Your teacher is not able on December 1st.",
         "better": "Your teacher is not available on December 1st.",
-        "why": "\"Able\" = capaz; disponível = available."
+        "why": "\"Able\" = capaz; disponível = available.",
+        "known": true
       },
       {
         "time": "25:14",
@@ -1074,7 +1077,8 @@
         "type": "word choice",
         "said": "In the first time we think: and what?",
         "better": "At first, we think: what?",
-        "why": "\"No começo\" = at first. \"In the first time\" não existe."
+        "why": "\"No começo\" = at first. \"In the first time\" não existe.",
+        "known": true
       },
       {
         "time": "37:48",
@@ -1109,7 +1113,8 @@
         "type": "word choice",
         "said": "Some seconds later I can't think: okay, he's trying to speak Portuguese.",
         "better": "A few seconds later, I realize: okay, he's trying to speak Portuguese.",
-        "why": "\"A few\" soa melhor que \"some\"; se dar conta = realize."
+        "why": "\"A few\" soa melhor que \"some\"; se dar conta = realize.",
+        "known": true
       },
       {
         "time": "47:28",
@@ -1324,20 +1329,6 @@
         "cardId": "78fcf5eae9"
       },
       {
-        "term": "bought",
-        "definition": "comprei (bought, não both) · buy / bought / bought (irregular)",
-        "en": "This week I bought glasses to protect my eyes.",
-        "pt": "Essa semana comprei óculos para proteger meus olhos.",
-        "cardId": "223f940385"
-      },
-      {
-        "term": "bought",
-        "definition": "comprei (bought, não both) · buy / bought / bought (irregular)",
-        "en": "I had already bought it when it went on sale.",
-        "pt": "Eu já tinha comprado quando entrou em promoção.",
-        "cardId": "2a53a8c40e"
-      },
-      {
         "term": "probably",
         "definition": "provavelmente (no inglês falado soa \"probly\")",
         "en": "It'll probably arrive on Thursday or Friday.",
@@ -1464,20 +1455,6 @@
         "cardId": "c45a36d8f6"
       },
       {
-        "term": "available",
-        "definition": "disponível (\"able\" = capaz)",
-        "en": "My teacher isn't available on December 1st.",
-        "pt": "Meu professor não está disponível no dia 1º de dezembro.",
-        "cardId": "51694601dc"
-      },
-      {
-        "term": "available",
-        "definition": "disponível (\"able\" = capaz)",
-        "en": "Are you available on Thursday at 11:30?",
-        "pt": "Você está disponível na quinta às 11h30?",
-        "cardId": "fb3e631ffd"
-      },
-      {
         "term": "renew",
         "definition": "renovar · renew / renewed / renewed",
         "en": "I don't know when my plan renews.",
@@ -1590,20 +1567,6 @@
         "cardId": "5b3b832b78"
       },
       {
-        "term": "realize",
-        "definition": "perceber, se dar conta · realize / realized / realized",
-        "en": "A few seconds later, I realize it's Portuguese.",
-        "pt": "Alguns segundos depois, eu percebo que é português.",
-        "cardId": "40b152f58b"
-      },
-      {
-        "term": "realize",
-        "definition": "perceber, se dar conta · realize / realized / realized",
-        "en": "I realized I had left the call.",
-        "pt": "Percebi que tinha saído da chamada.",
-        "cardId": "27f757da72"
-      },
-      {
         "term": "shut down",
         "definition": "desligar (shut, não shoot) · shut / shut / shut (irregular)",
         "en": "He can't simply shut everything down for maintenance.",
@@ -1616,20 +1579,6 @@
         "en": "We had shut down the old cluster before the migration.",
         "pt": "A gente tinha desligado o cluster antigo antes da migração.",
         "cardId": "21b8522244"
-      },
-      {
-        "term": "around the clock",
-        "definition": "24 horas por dia, sem parar",
-        "en": "Our servers run around the clock.",
-        "pt": "Nossos servidores rodam 24 horas por dia.",
-        "cardId": "d3d1b902b9"
-      },
-      {
-        "term": "around the clock",
-        "definition": "24 horas por dia, sem parar",
-        "en": "The team worked around the clock during the incident.",
-        "pt": "O time trabalhou sem parar durante o incidente.",
-        "cardId": "db243c7c2f"
       },
       {
         "term": "count on",
@@ -1686,20 +1635,6 @@
         "en": "The new design was inspired by Netflix.",
         "pt": "O novo design foi inspirado na Netflix.",
         "cardId": "134ee16f5f"
-      },
-      {
-        "term": "set up",
-        "definition": "configurar, montar · set / set / set (irregular)",
-        "en": "I'm setting up my desktop computer.",
-        "pt": "Estou montando meu computador de mesa.",
-        "cardId": "a6c85fbb66"
-      },
-      {
-        "term": "set up",
-        "definition": "configurar, montar · set / set / set (irregular)",
-        "en": "We set up the new cluster yesterday.",
-        "pt": "A gente configurou o cluster novo ontem.",
-        "cardId": "996c2269c2"
       },
       {
         "term": "make some changes",
@@ -1784,20 +1719,6 @@
         "en": "I had prepared for every question.",
         "pt": "Eu tinha me preparado para todas as perguntas.",
         "cardId": "ffcba2dc0d"
-      },
-      {
-        "term": "at first",
-        "definition": "no começo, de início (não \"in the first time\")",
-        "en": "At first, we think: what?",
-        "pt": "No começo, a gente pensa: o quê?",
-        "cardId": "d57a87ec1b"
-      },
-      {
-        "term": "at first",
-        "definition": "no começo, de início (não \"in the first time\")",
-        "en": "At first, I didn't understand the joke.",
-        "pt": "No começo, não entendi a piada.",
-        "cardId": "7176585c26"
       },
       {
         "term": "say a word",

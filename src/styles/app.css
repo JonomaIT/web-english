@@ -953,3 +953,8 @@ kbd {
   color: var(--text-muted);
   font-size: var(--text-sm);
 }
+
+.badge--known {
+  margin-left: var(--space-2);
+  color: var(--metric-4);
+}
