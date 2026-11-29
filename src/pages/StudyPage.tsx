@@ -103,9 +103,15 @@ export default function StudyPage() {
           <Link className="btn btn--secondary" to="/">
             Back to today
           </Link>
-          <Link className="btn btn--secondary" to="/lessons">
-            Lessons
-          </Link>
+          {lesson?.kind === "class" ? (
+            <Link className="btn btn--secondary" to="/classes">
+              Classes
+            </Link>
+          ) : (
+            <Link className="btn btn--secondary" to="/lessons">
+              Lessons
+            </Link>
+          )}
         </div>
       </section>
     );

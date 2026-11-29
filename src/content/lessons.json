@@ -730,5 +730,1173 @@
       }
     ],
     "pdf": "/lessons/speaking-practice-1/speaking-practice-1.pdf"
+  },
+  {
+    "slug": "class-2026-11-25",
+    "kind": "class",
+    "title": "Class of November 25",
+    "pdf": null,
+    "date": "2026-11-25",
+    "summary": "Morning routine, the word \"probably\", why Brazilians don't catch Portuguese mid-conversation, and reading \"The Engineer Behind the Infrastructure\" for interview practice.",
+    "note": "Automatic transcript of the first 50 minutes: some sentences may differ a little from what was said.",
+    "mistakes": [
+      {
+        "time": "00:56",
+        "type": "grammar",
+        "said": "I think I'm inspired in you.",
+        "better": "I think I'm inspired by you.",
+        "why": "Inspirado em alguém = inspired by."
+      },
+      {
+        "time": "01:33",
+        "type": "word choice",
+        "said": "I'm configuring my piece, my desktop computer.",
+        "better": "I'm setting up my PC, my desktop computer.",
+        "why": "Para montar ou preparar um computador, o natural é \"set up\"; \"configure\" é para ajustes técnicos."
+      },
+      {
+        "time": "01:48",
+        "type": "word choice",
+        "said": "I need to do some change to have a better class.",
+        "better": "I need to make some changes to have a better class.",
+        "why": "Mudança se faz com \"make\", e no plural: make some changes."
+      },
+      {
+        "time": "03:07",
+        "type": "grammar",
+        "said": "I think you don't need to use ring lights.",
+        "better": "I don't think you need the ring light.",
+        "why": "Em inglês a negação fica no \"think\": I don't think..."
+      },
+      {
+        "time": "03:28",
+        "type": "grammar",
+        "said": "Take, turn off your ring light now and I think I can see you.",
+        "better": "Turn off your ring light. I think I can still see you.",
+        "why": "Comece direto pelo verbo; \"still\" deixa claro que ainda dá para ver."
+      },
+      {
+        "time": "07:16",
+        "type": "grammar",
+        "said": "In Brazil is very common that people use glasses to protect the eyes.",
+        "better": "In Brazil, it's very common for people to wear glasses to protect their eyes.",
+        "why": "Faltou o \"it\" (it's common); a estrutura é \"for people to\"; óculos se \"wear\"; e \"their eyes\", não \"the eyes\"."
+      },
+      {
+        "time": "07:53",
+        "type": "grammar",
+        "said": "This week I both glasses... will arrive.",
+        "better": "This week I bought glasses. They'll probably arrive on Thursday or Friday.",
+        "why": "Passado de buy é bought; e a frase precisa de sujeito: they'll arrive."
+      },
+      {
+        "time": "08:39",
+        "type": "grammar",
+        "said": "I know this word but I don't use a lot.",
+        "better": "I know this word, but I don't use it a lot.",
+        "why": "O verbo \"use\" precisa do objeto: use it."
+      },
+      {
+        "time": "09:09",
+        "type": "grammar",
+        "said": "For us Brazilian is more common we separate the words.",
+        "better": "For us Brazilians, it's more common to split words into syllables.",
+        "why": "Brazilians no plural; \"it's more common to\"; e a palavra que faltou foi \"syllables\"."
+      },
+      {
+        "time": "09:21",
+        "type": "grammar",
+        "said": "Every word in Portuguese we separated the word.",
+        "better": "In Portuguese, we split every word into syllables.",
+        "why": "Fato geral pede presente (split), não passado (separated)."
+      },
+      {
+        "time": "09:40",
+        "type": "grammar",
+        "said": "It's more easy for us say pro-ba-bly.",
+        "better": "It's easier for us to say pro-ba-bly.",
+        "why": "Adjetivo curto: easier, não \"more easy\"; e faltou o \"to\" antes do verbo."
+      },
+      {
+        "time": "13:15",
+        "type": "grammar",
+        "said": "I did the first seven sounds, seven tongue twisters.",
+        "better": "I did the first seven tongue twisters.",
+        "why": "Você não lembrava o nome: tongue twister = trava-língua."
+      },
+      {
+        "time": "13:40",
+        "type": "word choice",
+        "said": "I read the final of the PDF.",
+        "better": "I read the end of the PDF.",
+        "why": "\"Final\" como substantivo é \"the end\". \"The final\" é final de campeonato."
+      },
+      {
+        "time": "13:48",
+        "type": "grammar",
+        "said": "It's talking about my daily routine.",
+        "better": "It talks about daily routines.",
+        "why": "O PDF fala sobre rotinas em geral; e para textos o comum é o presente simples."
+      },
+      {
+        "time": "14:40",
+        "type": "grammar",
+        "said": "Every day I try wake up early to go to the gym.",
+        "better": "Every day I try to wake up early to go to the gym.",
+        "why": "\"Try\" pede \"to\" antes do verbo."
+      },
+      {
+        "time": "14:53",
+        "type": "grammar",
+        "said": "In the last last week I didn't know to do that.",
+        "better": "Last week I didn't manage to do that.",
+        "why": "\"Last week\" sem \"in the\"; conseguir = manage to (\"know to\" não existe nesse sentido)."
+      },
+      {
+        "time": "15:04",
+        "type": "grammar",
+        "said": "Normally this week I wake up at around eight or nine.",
+        "better": "This week I've usually been waking up at around eight or nine.",
+        "why": "Para algo que está acontecendo nesta semana, use o present perfect continuous."
+      },
+      {
+        "time": "15:30",
+        "type": "word choice",
+        "said": "Take a coffee on the kitchen.",
+        "better": "Have a coffee in the kitchen.",
+        "why": "Café se toma com \"have\"; dentro de um cômodo é \"in\"."
+      },
+      {
+        "time": "15:39",
+        "type": "grammar",
+        "said": "And I started my work. I opened my laptop to start my work.",
+        "better": "Then I start work. I open my laptop and start working.",
+        "why": "Rotina usa o presente simples. Você contou no passado."
+      },
+      {
+        "time": "15:45",
+        "type": "grammar",
+        "said": "And 9 a.m. I have a daily stand up daily with my team.",
+        "better": "At 9 a.m., I have a daily stand-up with my team.",
+        "why": "Horário pede \"at\"; e \"daily\" duas vezes ficou repetido."
+      },
+      {
+        "time": "15:59",
+        "type": "grammar",
+        "said": "After that I started my work, my activities.",
+        "better": "After that, I start working on my tasks.",
+        "why": "De novo o passado numa rotina; \"tasks\" soa mais natural que \"activities\"."
+      },
+      {
+        "time": "15:59",
+        "type": "word choice",
+        "said": "After around 11 and a half.",
+        "better": "At around half past eleven / eleven thirty.",
+        "why": "\"And a half\" é para quantidades. Para hora: half past eleven ou eleven thirty."
+      },
+      {
+        "time": "16:40",
+        "type": "grammar",
+        "said": "When I didn't go to the gym in the morning, I go to the gym in the afternoon.",
+        "better": "If I don't go to the gym in the morning, I go in the afternoon.",
+        "why": "Misturou passado e presente. Hábito: presente nos dois lados."
+      },
+      {
+        "time": "17:02",
+        "type": "word choice",
+        "said": "I take my car to go to the gym.",
+        "better": "I drive to the gym.",
+        "why": "Mais curto e natural."
+      },
+      {
+        "time": "19:15",
+        "type": "grammar",
+        "said": "Just they is full for you?",
+        "better": "Is Tuesday full for you?",
+        "why": "Em pergunta, o verbo vem antes: Is Tuesday...?"
+      },
+      {
+        "time": "19:44",
+        "type": "word choice",
+        "said": "It's bad for me but I will take your schedule.",
+        "better": "It's not ideal for me, but I'll adapt to your schedule.",
+        "why": "\"Bad\" soa forte demais; \"adapt to\" = me adaptar a."
+      },
+      {
+        "time": "20:44",
+        "type": "grammar",
+        "said": "Because my plan need to...",
+        "better": "Because my plan needs to renew.",
+        "why": "Terceira pessoa (my plan) leva \"s\": needs."
+      },
+      {
+        "time": "21:31",
+        "type": "grammar",
+        "said": "After my credit card pay the lessons.",
+        "better": "After my credit card is charged for the lessons.",
+        "why": "\"Pay\" pede \"pays for\"; para cartão, o natural é \"is charged\"."
+      },
+      {
+        "time": "22:24",
+        "type": "word choice",
+        "said": "I can show my screen.",
+        "better": "I can share my screen.",
+        "why": "Tela se compartilha: share my screen."
+      },
+      {
+        "time": "23:12",
+        "type": "word choice",
+        "said": "11 and half is open the Tuesday and first day.",
+        "better": "11:30 is open on Tuesday and Thursday.",
+        "why": "Dia da semana pede \"on\", sem \"the\"; e \"Thursday\" saiu como \"first day\"."
+      },
+      {
+        "time": "23:51",
+        "type": "grammar",
+        "said": "Agree.",
+        "better": "Agreed.",
+        "why": "Para dizer \"combinado\", use \"Agreed\" (ou \"I agree\")."
+      },
+      {
+        "time": "24:20",
+        "type": "word choice",
+        "said": "Your teacher is not able on December 1st.",
+        "better": "Your teacher is not available on December 1st.",
+        "why": "\"Able\" = capaz; disponível = available."
+      },
+      {
+        "time": "25:14",
+        "type": "grammar",
+        "said": "I think the plan need to upgrade. I need to wait to Friday.",
+        "better": "I think the plan needs to be renewed. I need to wait until Friday.",
+        "why": "Plan needs (3ª pessoa); esperar até = wait until."
+      },
+      {
+        "time": "25:34",
+        "type": "grammar",
+        "said": "I didn't know when the plan renew.",
+        "better": "I don't know when the plan renews.",
+        "why": "Você ainda não sabe: presente (don't know), e renews com \"s\"."
+      },
+      {
+        "time": "27:16",
+        "type": "grammar",
+        "said": "I had a mistake. I leave of the class.",
+        "better": "I made a mistake and left the call.",
+        "why": "Erro se \"make\"; passado de leave é left (sem \"of\")."
+      },
+      {
+        "time": "27:43",
+        "type": "grammar",
+        "said": "I need to prepare it for the next one.",
+        "better": "I need to prepare for the next one.",
+        "why": "Se preparar para algo = prepare for, sem \"it\"."
+      },
+      {
+        "time": "31:06",
+        "type": "word choice",
+        "said": "Because the final of this text is very down for me.",
+        "better": "Because the end of the text is too low on my screen.",
+        "why": "\"The end of\"; e \"too low on my screen\" para algo embaixo na tela."
+      },
+      {
+        "time": "31:39",
+        "type": "grammar",
+        "said": "It is house. Do you know?",
+        "better": "It's Halls. Do you know it?",
+        "why": "\"Know\" pede objeto: do you know it?"
+      },
+      {
+        "time": "31:46",
+        "type": "word choice",
+        "said": "I think it's good to the throat because it's fresh.",
+        "better": "I think it's good for your throat because it's refreshing.",
+        "why": "Bom para = good for; \"fresh\" é para comida fresca, a sensação é \"refreshing\"."
+      },
+      {
+        "time": "33:10",
+        "type": "word choice",
+        "said": "I don't know the name of this... I bite.",
+        "better": "I chew it. / I bite into it.",
+        "why": "Faltou a palavra \"chew\" = mastigar. Halls é para chupar (suck on) até derreter."
+      },
+      {
+        "time": "33:31",
+        "type": "word choice",
+        "said": "Like onça pintada from Amazon forest.",
+        "better": "Like a jaguar from the Amazon rainforest.",
+        "why": "Onça-pintada = jaguar; floresta amazônica = the Amazon rainforest."
+      },
+      {
+        "time": "34:36",
+        "type": "grammar",
+        "said": "Because we are speaking in English and suddenly we speak Portuguese, is different.",
+        "better": "Because we're speaking in English and suddenly you speak Portuguese, it's different.",
+        "why": "Quem fala português é ele (you), não nós; e faltou o \"it\" (it's different)."
+      },
+      {
+        "time": "34:59",
+        "type": "grammar",
+        "said": "We don't expect that you're speaking Portuguese.",
+        "better": "We don't expect you to speak Portuguese.",
+        "why": "Estrutura: expect + pessoa + to + verbo."
+      },
+      {
+        "time": "35:41",
+        "type": "word choice",
+        "said": "I have sangue in the eyes to do anything.",
+        "better": "I have fire in my belly when I need to do something hard.",
+        "why": "A expressão equivalente em inglês é \"fire in my belly\"."
+      },
+      {
+        "time": "36:15",
+        "type": "word choice",
+        "said": "I think the blame is mine.",
+        "better": "It's my fault.",
+        "why": "Forma natural de dizer \"a culpa é minha\"."
+      },
+      {
+        "time": "36:30",
+        "type": "word choice",
+        "said": "Suddenly you speak a one word in Portuguese.",
+        "better": "Suddenly, you say a word in Portuguese.",
+        "why": "Palavra se \"say\", não \"speak\"; e \"a word\", sem o \"one\"."
+      },
+      {
+        "time": "36:51",
+        "type": "grammar",
+        "said": "Your Portuguese is a little different if I compared with a native speaker.",
+        "better": "Your Portuguese is a little different compared to a native speaker's.",
+        "why": "Basta \"compared to\", sem \"if I\"."
+      },
+      {
+        "time": "37:34",
+        "type": "word choice",
+        "said": "In the first time we think: and what?",
+        "better": "At first, we think: what?",
+        "why": "\"No começo\" = at first. \"In the first time\" não existe."
+      },
+      {
+        "time": "37:48",
+        "type": "grammar",
+        "said": "Because we are expected to English words.",
+        "better": "Because we're expecting English words.",
+        "why": "\"Be expected to\" = ser esperado que. Você queria \"we're expecting\"."
+      },
+      {
+        "time": "39:34",
+        "type": "grammar",
+        "said": "Because I'm not fluent English speaker.",
+        "better": "Because I'm not a fluent English speaker.",
+        "why": "Faltou o artigo \"a\"."
+      },
+      {
+        "time": "39:46",
+        "type": "word choice",
+        "said": "A few seconds later, I talk with myself.",
+        "better": "A few seconds later, I think to myself.",
+        "why": "Pensar consigo mesmo = think to myself."
+      },
+      {
+        "time": "40:22",
+        "type": "grammar",
+        "said": "When you speak, probably there are words I didn't know.",
+        "better": "When you speak, there are probably words I don't know.",
+        "why": "\"Probably\" vem depois do \"are\"; e presente: I don't know."
+      },
+      {
+        "time": "40:48",
+        "type": "word choice",
+        "said": "Some seconds later I can't think: okay, he's trying to speak Portuguese.",
+        "better": "A few seconds later, I realize: okay, he's trying to speak Portuguese.",
+        "why": "\"A few\" soa melhor que \"some\"; se dar conta = realize."
+      },
+      {
+        "time": "47:28",
+        "type": "grammar",
+        "said": "Probably I'm gonna go to gym after the class.",
+        "better": "I'm probably gonna go to the gym after class.",
+        "why": "\"Go to the gym\" leva \"the\"; \"after class\" vai sem \"the\"."
+      },
+      {
+        "time": "49:28",
+        "type": "grammar",
+        "said": "I think I'm more handsome without beard.",
+        "better": "I think I look better without a beard.",
+        "why": "Faltou o artigo \"a\"; \"look better\" soa mais natural."
+      },
+      {
+        "time": "49:53",
+        "type": "grammar",
+        "said": "I need to use products to grow my beard.",
+        "better": "I need to use products to help my beard grow.",
+        "why": "\"Help my beard grow\" soa mais natural."
+      }
+    ],
+    "reading": [
+      {
+        "time": "29:40",
+        "said": "sophisticated softwares",
+        "better": "sophisticated software",
+        "why": "\"Software\" não tem plural."
+      },
+      {
+        "time": "29:59",
+        "said": "SRU",
+        "better": "SRE (S-R-E)",
+        "why": "Siga com a sigla letra por letra: és-ar-í."
+      },
+      {
+        "time": "30:07",
+        "said": "product environment",
+        "better": "production environments",
+        "why": "No texto é \"production\"."
+      },
+      {
+        "time": "43:37",
+        "said": "operates serves",
+        "better": "operates servers",
+        "why": "Faltou o \"r\": servers."
+      },
+      {
+        "time": "43:50",
+        "said": "shoot everything down",
+        "better": "shut everything down",
+        "why": "\"Shut down\" = desligar. \"Shoot down\" = abater a tiros."
+      },
+      {
+        "time": "44:42",
+        "said": "technologists",
+        "better": "technologies",
+        "why": "Tecnologias = technologies."
+      },
+      {
+        "time": "45:56",
+        "said": "nobody notice",
+        "better": "nobody notices",
+        "why": "\"Nobody\" é 3ª pessoa: notices."
+      },
+      {
+        "time": "44:21",
+        "said": "Ajum, Ajung, Ajahn",
+        "better": "Arjun",
+        "why": "O nome do personagem mudou a cada leitura. Treine: AR-jun."
+      }
+    ],
+    "pronunciation": [
+      {
+        "word": "bought",
+        "heard": "both",
+        "tip": "\"bought\" soa como \"bót\"; \"both\" termina com \"th\"."
+      },
+      {
+        "word": "Thursday",
+        "heard": "first day",
+        "tip": "comece com a língua entre os dentes: \"th\"."
+      },
+      {
+        "word": "plan",
+        "heard": "plane",
+        "tip": "\"plan\" é curto, sem o \"ei\"."
+      },
+      {
+        "word": "screen",
+        "heard": "skin",
+        "tip": "tem o \"r\": s-k-r-iin."
+      },
+      {
+        "word": "shut down",
+        "heard": "shoot down",
+        "tip": "\"shut\" tem um \"â\" curto."
+      },
+      {
+        "word": "servers",
+        "heard": "serves",
+        "tip": "não esqueça o \"r\" do meio."
+      },
+      {
+        "word": "products",
+        "heard": "projects",
+        "tip": "\"PRÓ-dâcts\"."
+      },
+      {
+        "word": "suddenly",
+        "heard": "sudlem",
+        "tip": "\"SÂ-den-li\"."
+      },
+      {
+        "word": "probably",
+        "heard": "pro-ba-bly",
+        "tip": "no inglês falado vale \"PROB-li\" (dica do professor)."
+      },
+      {
+        "word": "eyes",
+        "heard": "army",
+        "tip": "\"áiz\"."
+      }
+    ],
+    "missed": [
+      {
+        "time": "00:41",
+        "what": "facial hair / growing your beard",
+        "meaning": "Você pediu para repetir. Facial hair = pelos do rosto; grow a beard = deixar a barba crescer."
+      },
+      {
+        "time": "04:52",
+        "what": "pass out",
+        "meaning": "Desmaiar. O verbo é \"pass out\" (passing out é o contínuo)."
+      },
+      {
+        "time": "08:23",
+        "what": "How easy is it for you to say \"probably\"?",
+        "meaning": "O professor perguntou se é difícil falar \"probably\"; ele sugeriu falar \"probly\"."
+      },
+      {
+        "time": "19:06",
+        "what": "Is Tuesday full for you?",
+        "meaning": "Confusão com Tuesday: o professor falou que a terça dele estava cheia."
+      },
+      {
+        "time": "26:19",
+        "what": "You're like John Cena to me now.",
+        "meaning": "Piada: a câmera estava desligada (\"you can't see me\", o meme do John Cena)."
+      },
+      {
+        "time": "33:04",
+        "what": "Do you chew Halls?",
+        "meaning": "Chew = mastigar. Você não conhecia a palavra."
+      }
+    ],
+    "tips": [
+      "Leia devagar, num ritmo em que você falaria. Ler rápido não é sinal de bom leitor.",
+      "Leia sempre como se fosse para alguém entender.",
+      "O cérebro não diferencia ler em voz alta de falar com alguém: recitar fixa as frases.",
+      "No inglês falado, palavras longas encurtam: \"probably\" vira \"probly\"."
+    ],
+    "homework": [
+      "Fazer os trava-línguas do PDF de pronúncia.",
+      "Ler a história \"The Engineer Behind the Infrastructure\", gravar, ouvir e comparar com a gravação anterior.",
+      "Recitar o vocabulário do PDF.",
+      "Próxima aula: perguntas de entrevista."
+    ],
+    "related": ["the-engineer-behind-the-infrastructure"],
+    "items": [
+      {
+        "term": "pass out",
+        "definition": "desmaiar · pass / passed / passed",
+        "en": "I felt like I was going to pass out during the class.",
+        "pt": "Senti que ia desmaiar durante a aula.",
+        "cardId": "db4d113c6c"
+      },
+      {
+        "term": "pass out",
+        "definition": "desmaiar · pass / passed / passed",
+        "en": "She passed out after the long run.",
+        "pt": "Ela desmaiou depois da corrida longa.",
+        "cardId": "772bad22f0"
+      },
+      {
+        "term": "feel dizzy",
+        "definition": "ficar tonto · feel / felt / felt (irregular)",
+        "en": "I felt dizzy in front of the bright light.",
+        "pt": "Fiquei tonto na frente da luz forte.",
+        "cardId": "2a23bec34c"
+      },
+      {
+        "term": "feel dizzy",
+        "definition": "ficar tonto · feel / felt / felt (irregular)",
+        "en": "I've been feeling dizzy since the morning.",
+        "pt": "Estou me sentindo tonto desde de manhã.",
+        "cardId": "d1b65cddae"
+      },
+      {
+        "term": "wear glasses",
+        "definition": "usar óculos (wear, não use) · wear / wore / worn (irregular)",
+        "en": "In Brazil, it's very common for people to wear blue light glasses.",
+        "pt": "No Brasil, é muito comum as pessoas usarem óculos de luz azul.",
+        "cardId": "eb108c2276"
+      },
+      {
+        "term": "wear glasses",
+        "definition": "usar óculos (wear, não use) · wear / wore / worn (irregular)",
+        "en": "I've worn glasses since I was a kid.",
+        "pt": "Uso óculos desde criança.",
+        "cardId": "78fcf5eae9"
+      },
+      {
+        "term": "bought",
+        "definition": "comprei (bought, não both) · buy / bought / bought (irregular)",
+        "en": "This week I bought glasses to protect my eyes.",
+        "pt": "Essa semana comprei óculos para proteger meus olhos.",
+        "cardId": "223f940385"
+      },
+      {
+        "term": "bought",
+        "definition": "comprei (bought, não both) · buy / bought / bought (irregular)",
+        "en": "I had already bought it when it went on sale.",
+        "pt": "Eu já tinha comprado quando entrou em promoção.",
+        "cardId": "2a53a8c40e"
+      },
+      {
+        "term": "probably",
+        "definition": "provavelmente (no inglês falado soa \"probly\")",
+        "en": "It'll probably arrive on Thursday or Friday.",
+        "pt": "Provavelmente chega na quinta ou na sexta.",
+        "cardId": "abf13b2f91"
+      },
+      {
+        "term": "probably",
+        "definition": "provavelmente (no inglês falado soa \"probly\")",
+        "en": "I'm probably going to the gym after class.",
+        "pt": "Provavelmente vou à academia depois da aula.",
+        "cardId": "4b4c77a47c"
+      },
+      {
+        "term": "syllable",
+        "definition": "sílaba",
+        "en": "In Portuguese, we split words into syllables.",
+        "pt": "Em português, a gente separa as palavras em sílabas.",
+        "cardId": "fae75183be"
+      },
+      {
+        "term": "syllable",
+        "definition": "sílaba",
+        "en": "The stress is on the second syllable.",
+        "pt": "A tônica é na segunda sílaba.",
+        "cardId": "07dafdd652"
+      },
+      {
+        "term": "tongue twister",
+        "definition": "trava-língua",
+        "en": "I practiced seven tongue twisters.",
+        "pt": "Pratiquei sete trava-línguas.",
+        "cardId": "358b532d76"
+      },
+      {
+        "term": "tongue twister",
+        "definition": "trava-língua",
+        "en": "Tongue twisters help with pronunciation.",
+        "pt": "Trava-línguas ajudam na pronúncia.",
+        "cardId": "5a64630fc6"
+      },
+      {
+        "term": "the end of",
+        "definition": "o final de (não \"the final of\")",
+        "en": "I read the end of the PDF.",
+        "pt": "Li o final do PDF.",
+        "cardId": "ed31a43e50"
+      },
+      {
+        "term": "the end of",
+        "definition": "o final de (não \"the final of\")",
+        "en": "The end of the text is too low on my screen.",
+        "pt": "O final do texto está muito embaixo na minha tela.",
+        "cardId": "ad5d12dca4"
+      },
+      {
+        "term": "try to",
+        "definition": "tentar (sempre com \"to\") · try / tried / tried",
+        "en": "I try to wake up early every day.",
+        "pt": "Tento acordar cedo todo dia.",
+        "cardId": "4067c850bf"
+      },
+      {
+        "term": "try to",
+        "definition": "tentar (sempre com \"to\") · try / tried / tried",
+        "en": "I tried to go to the gym, but I couldn't.",
+        "pt": "Tentei ir à academia, mas não consegui.",
+        "cardId": "4a83a275f4"
+      },
+      {
+        "term": "manage to",
+        "definition": "conseguir (fazer algo difícil) · manage / managed / managed",
+        "en": "Last week I didn't manage to go to the gym.",
+        "pt": "Semana passada não consegui ir à academia.",
+        "cardId": "cd2fa9d497"
+      },
+      {
+        "term": "manage to",
+        "definition": "conseguir (fazer algo difícil) · manage / managed / managed",
+        "en": "I managed to fix the pipeline before lunch.",
+        "pt": "Consegui corrigir o pipeline antes do almoço.",
+        "cardId": "4e56cd7fff"
+      },
+      {
+        "term": "have a coffee",
+        "definition": "tomar um café (não \"take a coffee\") · have / had / had (irregular)",
+        "en": "I have a coffee in the kitchen.",
+        "pt": "Tomo um café na cozinha.",
+        "cardId": "3065ebeedf"
+      },
+      {
+        "term": "have a coffee",
+        "definition": "tomar um café (não \"take a coffee\") · have / had / had (irregular)",
+        "en": "I had a coffee before the standup.",
+        "pt": "Tomei um café antes da daily.",
+        "cardId": "0b9ebe6311"
+      },
+      {
+        "term": "drive to",
+        "definition": "ir de carro para · drive / drove / driven (irregular)",
+        "en": "I drive to the gym.",
+        "pt": "Vou de carro para a academia.",
+        "cardId": "d4b201572e"
+      },
+      {
+        "term": "drive to",
+        "definition": "ir de carro para · drive / drove / driven (irregular)",
+        "en": "Yesterday I drove to the office.",
+        "pt": "Ontem fui de carro para o escritório.",
+        "cardId": "50018fa411"
+      },
+      {
+        "term": "half past eleven",
+        "definition": "onze e meia (não \"eleven and a half\")",
+        "en": "I have class at half past eleven.",
+        "pt": "Tenho aula às onze e meia.",
+        "cardId": "9d2d49229c"
+      },
+      {
+        "term": "half past eleven",
+        "definition": "onze e meia (não \"eleven and a half\")",
+        "en": "The standup is at nine thirty.",
+        "pt": "A daily é às nove e meia.",
+        "cardId": "c45a36d8f6"
+      },
+      {
+        "term": "available",
+        "definition": "disponível (\"able\" = capaz)",
+        "en": "My teacher isn't available on December 1st.",
+        "pt": "Meu professor não está disponível no dia 1º de dezembro.",
+        "cardId": "51694601dc"
+      },
+      {
+        "term": "available",
+        "definition": "disponível (\"able\" = capaz)",
+        "en": "Are you available on Thursday at 11:30?",
+        "pt": "Você está disponível na quinta às 11h30?",
+        "cardId": "fb3e631ffd"
+      },
+      {
+        "term": "renew",
+        "definition": "renovar · renew / renewed / renewed",
+        "en": "I don't know when my plan renews.",
+        "pt": "Não sei quando meu plano renova.",
+        "cardId": "38f36073ac"
+      },
+      {
+        "term": "renew",
+        "definition": "renovar · renew / renewed / renewed",
+        "en": "I renewed my subscription last month.",
+        "pt": "Renovei minha assinatura mês passado.",
+        "cardId": "b71c395512"
+      },
+      {
+        "term": "make a mistake",
+        "definition": "cometer um erro (não \"have a mistake\") · make / made / made (irregular)",
+        "en": "I made a mistake and left the call.",
+        "pt": "Cometi um erro e saí da chamada.",
+        "cardId": "9527dee395"
+      },
+      {
+        "term": "make a mistake",
+        "definition": "cometer um erro (não \"have a mistake\") · make / made / made (irregular)",
+        "en": "I've been making this mistake for a while.",
+        "pt": "Venho cometendo esse erro há um tempo.",
+        "cardId": "29bbd9c986"
+      },
+      {
+        "term": "screen sharing",
+        "definition": "compartilhamento de tela (screen, não skin)",
+        "en": "I'll stop screen sharing now.",
+        "pt": "Vou parar o compartilhamento de tela agora.",
+        "cardId": "a8b56921f7"
+      },
+      {
+        "term": "screen sharing",
+        "definition": "compartilhamento de tela (screen, não skin)",
+        "en": "Screen sharing wasn't working on my laptop.",
+        "pt": "O compartilhamento de tela não estava funcionando no meu notebook.",
+        "cardId": "6442927f59"
+      },
+      {
+        "term": "good for",
+        "definition": "bom para (não \"good to\")",
+        "en": "Halls is good for your throat.",
+        "pt": "Halls é bom para a garganta.",
+        "cardId": "c1b43ec09f"
+      },
+      {
+        "term": "good for",
+        "definition": "bom para (não \"good to\")",
+        "en": "Walking is good for your health.",
+        "pt": "Caminhar é bom para a saúde.",
+        "cardId": "de4741c5d5"
+      },
+      {
+        "term": "chew",
+        "definition": "mastigar · chew / chewed / chewed",
+        "en": "Don't chew the lozenge, let it melt in your mouth.",
+        "pt": "Não mastigue a pastilha, deixa ela derreter na boca.",
+        "cardId": "86a1c520ed"
+      },
+      {
+        "term": "chew",
+        "definition": "mastigar · chew / chewed / chewed",
+        "en": "I chewed the first one, so I took another.",
+        "pt": "Mastiguei a primeira, então peguei outra.",
+        "cardId": "c400c2d538"
+      },
+      {
+        "term": "expect someone to",
+        "definition": "esperar que alguém (faça algo) · expect / expected / expected",
+        "en": "We don't expect you to speak Portuguese.",
+        "pt": "A gente não espera que você fale português.",
+        "cardId": "6776eaaaa0"
+      },
+      {
+        "term": "expect someone to",
+        "definition": "esperar que alguém (faça algo) · expect / expected / expected",
+        "en": "We're expecting English words, so Portuguese surprises us.",
+        "pt": "Estamos esperando palavras em inglês, então o português nos pega de surpresa.",
+        "cardId": "5aa8c72f92"
+      },
+      {
+        "term": "it's my fault",
+        "definition": "a culpa é minha (não \"the blame is mine\")",
+        "en": "It's my fault, not yours.",
+        "pt": "A culpa é minha, não sua.",
+        "cardId": "ad7884f1d2"
+      },
+      {
+        "term": "it's my fault",
+        "definition": "a culpa é minha (não \"the blame is mine\")",
+        "en": "It wasn't your fault that the deploy failed.",
+        "pt": "Não foi culpa sua o deploy ter falhado.",
+        "cardId": "b92cfb9b9b"
+      },
+      {
+        "term": "suddenly",
+        "definition": "de repente",
+        "en": "Suddenly, you say a word in Portuguese.",
+        "pt": "De repente, você fala uma palavra em português.",
+        "cardId": "f63d60d99c"
+      },
+      {
+        "term": "suddenly",
+        "definition": "de repente",
+        "en": "The server suddenly went down.",
+        "pt": "O servidor caiu de repente.",
+        "cardId": "5b3b832b78"
+      },
+      {
+        "term": "realize",
+        "definition": "perceber, se dar conta · realize / realized / realized",
+        "en": "A few seconds later, I realize it's Portuguese.",
+        "pt": "Alguns segundos depois, eu percebo que é português.",
+        "cardId": "40b152f58b"
+      },
+      {
+        "term": "realize",
+        "definition": "perceber, se dar conta · realize / realized / realized",
+        "en": "I realized I had left the call.",
+        "pt": "Percebi que tinha saído da chamada.",
+        "cardId": "27f757da72"
+      },
+      {
+        "term": "shut down",
+        "definition": "desligar (shut, não shoot) · shut / shut / shut (irregular)",
+        "en": "He can't simply shut everything down for maintenance.",
+        "pt": "Ele não pode simplesmente desligar tudo para manutenção.",
+        "cardId": "4be0235c25"
+      },
+      {
+        "term": "shut down",
+        "definition": "desligar (shut, não shoot) · shut / shut / shut (irregular)",
+        "en": "We had shut down the old cluster before the migration.",
+        "pt": "A gente tinha desligado o cluster antigo antes da migração.",
+        "cardId": "21b8522244"
+      },
+      {
+        "term": "around the clock",
+        "definition": "24 horas por dia, sem parar",
+        "en": "Our servers run around the clock.",
+        "pt": "Nossos servidores rodam 24 horas por dia.",
+        "cardId": "d3d1b902b9"
+      },
+      {
+        "term": "around the clock",
+        "definition": "24 horas por dia, sem parar",
+        "en": "The team worked around the clock during the incident.",
+        "pt": "O time trabalhou sem parar durante o incidente.",
+        "cardId": "db243c7c2f"
+      },
+      {
+        "term": "count on",
+        "definition": "contar com · count / counted / counted",
+        "en": "I'm counting on you to shave your beard.",
+        "pt": "Estou contando com você para tirar a barba.",
+        "cardId": "09e7c8bb69"
+      },
+      {
+        "term": "count on",
+        "definition": "contar com · count / counted / counted",
+        "en": "You can count on me for the migration.",
+        "pt": "Pode contar comigo para a migração.",
+        "cardId": "5492f52905"
+      },
+      {
+        "term": "get used to",
+        "definition": "se acostumar com · get / got / gotten (irregular)",
+        "en": "I'm still getting used to the new schedule.",
+        "pt": "Ainda estou me acostumando com o novo horário.",
+        "cardId": "8ca9112aca"
+      },
+      {
+        "term": "get used to",
+        "definition": "se acostumar com · get / got / gotten (irregular)",
+        "en": "I had gotten used to waking up early.",
+        "pt": "Eu tinha me acostumado a acordar cedo.",
+        "cardId": "c3e17aefcb"
+      },
+      {
+        "term": "fire in my belly",
+        "definition": "\"sangue nos olhos\", muita garra · have / had / had (irregular)",
+        "en": "When I need to do something hard, I have fire in my belly.",
+        "pt": "Quando preciso fazer algo difícil, fico com sangue nos olhos.",
+        "cardId": "5ccb898842"
+      },
+      {
+        "term": "fire in my belly",
+        "definition": "\"sangue nos olhos\", muita garra · have / had / had (irregular)",
+        "en": "She had fire in her belly before the interview.",
+        "pt": "Ela estava com sangue nos olhos antes da entrevista.",
+        "cardId": "2fe591edfd"
+      },
+      {
+        "term": "inspired by",
+        "definition": "inspirado em (by, não in)",
+        "en": "I think I'm inspired by you.",
+        "pt": "Acho que me inspirei em você.",
+        "cardId": "d4375dd9a0"
+      },
+      {
+        "term": "inspired by",
+        "definition": "inspirado em (by, não in)",
+        "en": "The new design was inspired by Netflix.",
+        "pt": "O novo design foi inspirado na Netflix.",
+        "cardId": "134ee16f5f"
+      },
+      {
+        "term": "set up",
+        "definition": "configurar, montar · set / set / set (irregular)",
+        "en": "I'm setting up my desktop computer.",
+        "pt": "Estou montando meu computador de mesa.",
+        "cardId": "a6c85fbb66"
+      },
+      {
+        "term": "set up",
+        "definition": "configurar, montar · set / set / set (irregular)",
+        "en": "We set up the new cluster yesterday.",
+        "pt": "A gente configurou o cluster novo ontem.",
+        "cardId": "996c2269c2"
+      },
+      {
+        "term": "make some changes",
+        "definition": "fazer mudanças (não \"do some change\") · make / made / made (irregular)",
+        "en": "I need to make some changes to have a better class.",
+        "pt": "Preciso fazer umas mudanças para ter uma aula melhor.",
+        "cardId": "ff6e3883b4"
+      },
+      {
+        "term": "make some changes",
+        "definition": "fazer mudanças (não \"do some change\") · make / made / made (irregular)",
+        "en": "We made some changes to the pipeline.",
+        "pt": "Fizemos algumas mudanças no pipeline.",
+        "cardId": "e9f9fa731e"
+      },
+      {
+        "term": "I don't think",
+        "definition": "acho que não (a negação fica no think)",
+        "en": "I don't think you need the ring light.",
+        "pt": "Acho que você não precisa do ring light.",
+        "cardId": "ea6b6c14b6"
+      },
+      {
+        "term": "I don't think",
+        "definition": "acho que não (a negação fica no think)",
+        "en": "I don't think the deploy will work.",
+        "pt": "Acho que o deploy não vai funcionar.",
+        "cardId": "067769b196"
+      },
+      {
+        "term": "easier",
+        "definition": "mais fácil (não \"more easy\")",
+        "en": "It's easier for us to say it in syllables.",
+        "pt": "É mais fácil para a gente falar em sílabas.",
+        "cardId": "8b2766083d"
+      },
+      {
+        "term": "easier",
+        "definition": "mais fácil (não \"more easy\")",
+        "en": "Terraform made our lives easier.",
+        "pt": "O Terraform deixou nossa vida mais fácil.",
+        "cardId": "9ca852845b"
+      },
+      {
+        "term": "share my screen",
+        "definition": "compartilhar a tela (share, não show) · share / shared / shared",
+        "en": "I can share my screen.",
+        "pt": "Posso compartilhar minha tela.",
+        "cardId": "43a6e8f2d4"
+      },
+      {
+        "term": "share my screen",
+        "definition": "compartilhar a tela (share, não show) · share / shared / shared",
+        "en": "She shared her screen during the meeting.",
+        "pt": "Ela compartilhou a tela durante a reunião.",
+        "cardId": "9f9b23d248"
+      },
+      {
+        "term": "wait until",
+        "definition": "esperar até (não \"wait to\") · wait / waited / waited",
+        "en": "I need to wait until Friday.",
+        "pt": "Preciso esperar até sexta.",
+        "cardId": "329618555a"
+      },
+      {
+        "term": "wait until",
+        "definition": "esperar até (não \"wait to\") · wait / waited / waited",
+        "en": "We waited until the pipeline finished.",
+        "pt": "Esperamos até o pipeline terminar.",
+        "cardId": "78b3bc7913"
+      },
+      {
+        "term": "prepare for",
+        "definition": "se preparar para · prepare / prepared / prepared",
+        "en": "I need to prepare for the next interview.",
+        "pt": "Preciso me preparar para a próxima entrevista.",
+        "cardId": "2bdb5f9593"
+      },
+      {
+        "term": "prepare for",
+        "definition": "se preparar para · prepare / prepared / prepared",
+        "en": "I had prepared for every question.",
+        "pt": "Eu tinha me preparado para todas as perguntas.",
+        "cardId": "ffcba2dc0d"
+      },
+      {
+        "term": "at first",
+        "definition": "no começo, de início (não \"in the first time\")",
+        "en": "At first, we think: what?",
+        "pt": "No começo, a gente pensa: o quê?",
+        "cardId": "d57a87ec1b"
+      },
+      {
+        "term": "at first",
+        "definition": "no começo, de início (não \"in the first time\")",
+        "en": "At first, I didn't understand the joke.",
+        "pt": "No começo, não entendi a piada.",
+        "cardId": "7176585c26"
+      },
+      {
+        "term": "say a word",
+        "definition": "falar uma palavra (say, não speak) · say / said / said (irregular)",
+        "en": "You said a word in Portuguese and I didn't get it.",
+        "pt": "Você falou uma palavra em português e eu não entendi.",
+        "cardId": "aad19344cf"
+      },
+      {
+        "term": "say a word",
+        "definition": "falar uma palavra (say, não speak) · say / said / said (irregular)",
+        "en": "He didn't say a word during the meeting.",
+        "pt": "Ele não falou uma palavra durante a reunião.",
+        "cardId": "04a9d8e67f"
+      },
+      {
+        "term": "think to myself",
+        "definition": "pensar comigo mesmo · think / thought / thought (irregular)",
+        "en": "A few seconds later, I think to myself: oh, it's Portuguese.",
+        "pt": "Alguns segundos depois, penso comigo: ah, é português.",
+        "cardId": "8ff389cde8"
+      },
+      {
+        "term": "think to myself",
+        "definition": "pensar comigo mesmo · think / thought / thought (irregular)",
+        "en": "I thought to myself: this won't work.",
+        "pt": "Pensei comigo: isso não vai funcionar.",
+        "cardId": "1cf9281403"
+      },
+      {
+        "term": "grow a beard",
+        "definition": "deixar a barba crescer · grow / grew / grown (irregular)",
+        "en": "Are you growing a beard?",
+        "pt": "Você está deixando a barba crescer?",
+        "cardId": "3a98bf45cd"
+      },
+      {
+        "term": "grow a beard",
+        "definition": "deixar a barba crescer · grow / grew / grown (irregular)",
+        "en": "I'll shave my beard tomorrow.",
+        "pt": "Vou tirar a barba amanhã.",
+        "cardId": "d63c85be25"
+      },
+      {
+        "term": "jaguar",
+        "definition": "onça-pintada",
+        "en": "It's like a jaguar from the Amazon rainforest.",
+        "pt": "É tipo uma onça-pintada da floresta amazônica.",
+        "cardId": "aafb4b6894"
+      },
+      {
+        "term": "jaguar",
+        "definition": "onça-pintada",
+        "en": "Jaguars live in the Amazon rainforest.",
+        "pt": "Onças-pintadas vivem na floresta amazônica.",
+        "cardId": "4c1889cd00"
+      },
+      {
+        "term": "agreed",
+        "definition": "combinado, fechado",
+        "en": "Agreed, Tuesday at 11:30.",
+        "pt": "Combinado, terça às 11h30.",
+        "cardId": "29b6a40162"
+      },
+      {
+        "term": "agreed",
+        "definition": "combinado, fechado",
+        "en": "\"Let's deploy on Monday.\" \"Agreed.\"",
+        "pt": "\"Vamos fazer o deploy na segunda.\" \"Fechado.\"",
+        "cardId": "e701aec1a5"
+      },
+      {
+        "term": "as of now",
+        "definition": "por enquanto, até agora",
+        "en": "As of now, no classes have been scheduled.",
+        "pt": "Por enquanto, nenhuma aula foi marcada.",
+        "cardId": "14b1a34518"
+      },
+      {
+        "term": "as of now",
+        "definition": "por enquanto, até agora",
+        "en": "As of now, the service is stable.",
+        "pt": "Até agora, o serviço está estável.",
+        "cardId": "4e6f26c897"
+      },
+      {
+        "term": "from next week onwards",
+        "definition": "a partir da semana que vem",
+        "en": "From next week onwards, we'll have a break on Wednesdays.",
+        "pt": "A partir da semana que vem, vamos folgar às quartas.",
+        "cardId": "8f97af6ee0"
+      },
+      {
+        "term": "from next week onwards",
+        "definition": "a partir da semana que vem",
+        "en": "From now onwards, every change goes through the pipeline.",
+        "pt": "A partir de agora, toda mudança passa pelo pipeline.",
+        "cardId": "50c40e5bed"
+      }
+    ]
   }
 ]

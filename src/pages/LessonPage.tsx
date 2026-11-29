@@ -1,16 +1,9 @@
 import { lazy, Suspense, useState } from "react";
-import { Link, useParams } from "react-router";
-import { playCard } from "../audio/speak";
+import { Link, useLocation, useParams } from "react-router";
 import { Icon } from "../components/Icon";
-import { Sentence } from "../components/Sentence";
-import {
-  BLANK,
-  cardById,
-  lessonBySlug,
-  type Blank,
-  type Lesson,
-  type VocabularyItem,
-} from "../content/content";
+import { BLANK, lessonBySlug, lessonPath, type Blank, type Lesson } from "../content/content";
+import { Items } from "../components/Items";
+import { ClassReview } from "./ClassReview";
 import NotFoundPage from "./NotFoundPage";
 
 // PDF.js is heavy: its chunk loads only when a PDF is opened.
@@ -74,58 +67,6 @@ function Paragraph({
         ),
       )}
     </p>
-  );
-}
-
-function Items({ items }: { items: VocabularyItem[] }) {
-  const [shown, setShown] = useState<Set<string>>(new Set());
-  return (
-    <ol className="items">
-      {items.map((it) => {
-        const card = cardById.get(it.cardId);
-        const open = shown.has(it.cardId);
-        return (
-          <li key={it.cardId} className="item">
-            <p className="item__term">{it.term}</p>
-            {it.definition ? <p className="item__definition">{it.definition}</p> : null}
-            <Sentence className="item__en" text={it.en} />
-            <div className="item__row">
-              {open ? (
-                <p className="item__pt">{it.pt}</p>
-              ) : (
-                <button
-                  type="button"
-                  className="link-btn"
-                  onClick={() => setShown(new Set(shown).add(it.cardId))}
-                >
-                  <Icon name="eye" size={16} /> Portuguese
-                </button>
-              )}
-              {card ? (
-                <span className="item__play">
-                  <button
-                    className="link-btn"
-                    type="button"
-                    onClick={() => playCard(card, "slow")}
-                    aria-label={`Play slowly: ${it.en}`}
-                  >
-                    Slow
-                  </button>
-                  <button
-                    className="icon-btn"
-                    type="button"
-                    onClick={() => playCard(card)}
-                    aria-label={`Play: ${it.en}`}
-                  >
-                    <Icon name="volume" />
-                  </button>
-                </span>
-              ) : null}
-            </div>
-          </li>
-        );
-      })}
-    </ol>
   );
 }
 
@@ -219,11 +160,19 @@ function Story({ lesson }: { lesson: Lesson }) {
 
 export default function LessonPage() {
   const { slug } = useParams();
+  const { pathname } = useLocation();
   const lesson = lessonBySlug.get(slug ?? "");
-  if (!lesson) return <NotFoundPage />;
+  // A class is at /classes/<slug>, the course's lessons at /lessons/<slug>.
+  if (!lesson || lessonPath(lesson) !== pathname.replace(/\/$/, "")) return <NotFoundPage />;
   // A new lesson starts closed (PDF, revealed blanks).
   return <LessonView key={lesson.slug} lesson={lesson} />;
 }
+
+const EYEBROW: Record<Lesson["kind"], string> = {
+  story: "Story",
+  vocabulary: "Vocabulary reciting",
+  class: "My class",
+};
 
 function LessonView({ lesson }: { lesson: Lesson }) {
   const [pdfOpen, setPdfOpen] = useState(false);
@@ -232,11 +181,17 @@ function LessonView({ lesson }: { lesson: Lesson }) {
 
   return (
     <article className="lesson">
-      <Link className="back" to="/lessons">
-        ← Lessons
-      </Link>
+      {lesson.kind === "class" ? (
+        <Link className="back" to="/classes">
+          ← Classes
+        </Link>
+      ) : (
+        <Link className="back" to="/lessons">
+          ← Lessons
+        </Link>
+      )}
       <div className="section__head">
-        <span className="eyebrow">{lesson.kind === "story" ? "Story" : "Vocabulary reciting"}</span>
+        <span className="eyebrow">{EYEBROW[lesson.kind]}</span>
         <h1 className="page-title">{lesson.title}</h1>
         <div className="actions">
           {lesson.items && lesson.items.length > 0 ? (
@@ -261,13 +216,14 @@ function LessonView({ lesson }: { lesson: Lesson }) {
             </>
           ) : null}
         </div>
+        {lesson.summary ? <p className="lead">{lesson.summary}</p> : null}
         {related.length > 0 ? (
           <p className="hint">
-            Its expressions:{" "}
+            {lesson.kind === "class" ? "Material: " : "Its expressions: "}
             {related.map((r, i) => (
               <span key={r.slug}>
                 {i > 0 ? ", " : ""}
-                <Link to={`/lessons/${r.slug}`}>{r.title}</Link>
+                <Link to={lessonPath(r)}>{r.title}</Link>
               </span>
             ))}
           </p>
@@ -282,7 +238,13 @@ function LessonView({ lesson }: { lesson: Lesson }) {
         </section>
       ) : null}
 
-      {lesson.kind === "story" ? <Story lesson={lesson} /> : <Items items={lesson.items ?? []} />}
+      {lesson.kind === "story" ? (
+        <Story lesson={lesson} />
+      ) : lesson.kind === "class" ? (
+        <ClassReview lesson={lesson} />
+      ) : (
+        <Items items={lesson.items ?? []} />
+      )}
     </article>
   );
 }

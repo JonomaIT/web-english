@@ -1804,5 +1804,715 @@
     "notes": ["would (situation)"],
     "sources": ["spoken-english:speaking-practice-1"],
     "audio": false
+  },
+  {
+    "id": "db4d113c6c",
+    "pt": "Senti que ia desmaiar durante a aula.",
+    "en": "I felt like I was going to pass out during the class.",
+    "notes": ["pass out", "desmaiar · pass / passed / passed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "772bad22f0",
+    "pt": "Ela desmaiou depois da corrida longa.",
+    "en": "She passed out after the long run.",
+    "notes": ["pass out", "desmaiar · pass / passed / passed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "2a23bec34c",
+    "pt": "Fiquei tonto na frente da luz forte.",
+    "en": "I felt dizzy in front of the bright light.",
+    "notes": ["feel dizzy", "ficar tonto · feel / felt / felt (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "d1b65cddae",
+    "pt": "Estou me sentindo tonto desde de manhã.",
+    "en": "I've been feeling dizzy since the morning.",
+    "notes": ["feel dizzy", "ficar tonto · feel / felt / felt (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "eb108c2276",
+    "pt": "No Brasil, é muito comum as pessoas usarem óculos de luz azul.",
+    "en": "In Brazil, it's very common for people to wear blue light glasses.",
+    "notes": ["wear glasses", "usar óculos (wear, não use) · wear / wore / worn (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "78fcf5eae9",
+    "pt": "Uso óculos desde criança.",
+    "en": "I've worn glasses since I was a kid.",
+    "notes": ["wear glasses", "usar óculos (wear, não use) · wear / wore / worn (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "223f940385",
+    "pt": "Essa semana comprei óculos para proteger meus olhos.",
+    "en": "This week I bought glasses to protect my eyes.",
+    "notes": ["bought", "comprei (bought, não both) · buy / bought / bought (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "2a53a8c40e",
+    "pt": "Eu já tinha comprado quando entrou em promoção.",
+    "en": "I had already bought it when it went on sale.",
+    "notes": ["bought", "comprei (bought, não both) · buy / bought / bought (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "abf13b2f91",
+    "pt": "Provavelmente chega na quinta ou na sexta.",
+    "en": "It'll probably arrive on Thursday or Friday.",
+    "notes": ["probably", "provavelmente (no inglês falado soa \"probly\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4b4c77a47c",
+    "pt": "Provavelmente vou à academia depois da aula.",
+    "en": "I'm probably going to the gym after class.",
+    "notes": ["probably", "provavelmente (no inglês falado soa \"probly\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "fae75183be",
+    "pt": "Em português, a gente separa as palavras em sílabas.",
+    "en": "In Portuguese, we split words into syllables.",
+    "notes": ["syllable", "sílaba"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "07dafdd652",
+    "pt": "A tônica é na segunda sílaba.",
+    "en": "The stress is on the second syllable.",
+    "notes": ["syllable", "sílaba"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "358b532d76",
+    "pt": "Pratiquei sete trava-línguas.",
+    "en": "I practiced seven tongue twisters.",
+    "notes": ["tongue twister", "trava-língua"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "5a64630fc6",
+    "pt": "Trava-línguas ajudam na pronúncia.",
+    "en": "Tongue twisters help with pronunciation.",
+    "notes": ["tongue twister", "trava-língua"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "ed31a43e50",
+    "pt": "Li o final do PDF.",
+    "en": "I read the end of the PDF.",
+    "notes": ["the end of", "o final de (não \"the final of\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "ad5d12dca4",
+    "pt": "O final do texto está muito embaixo na minha tela.",
+    "en": "The end of the text is too low on my screen.",
+    "notes": ["the end of", "o final de (não \"the final of\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4067c850bf",
+    "pt": "Tento acordar cedo todo dia.",
+    "en": "I try to wake up early every day.",
+    "notes": ["try to", "tentar (sempre com \"to\") · try / tried / tried"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4a83a275f4",
+    "pt": "Tentei ir à academia, mas não consegui.",
+    "en": "I tried to go to the gym, but I couldn't.",
+    "notes": ["try to", "tentar (sempre com \"to\") · try / tried / tried"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "cd2fa9d497",
+    "pt": "Semana passada não consegui ir à academia.",
+    "en": "Last week I didn't manage to go to the gym.",
+    "notes": ["manage to", "conseguir (fazer algo difícil) · manage / managed / managed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4e56cd7fff",
+    "pt": "Consegui corrigir o pipeline antes do almoço.",
+    "en": "I managed to fix the pipeline before lunch.",
+    "notes": ["manage to", "conseguir (fazer algo difícil) · manage / managed / managed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "3065ebeedf",
+    "pt": "Tomo um café na cozinha.",
+    "en": "I have a coffee in the kitchen.",
+    "notes": ["have a coffee", "tomar um café (não \"take a coffee\") · have / had / had (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "0b9ebe6311",
+    "pt": "Tomei um café antes da daily.",
+    "en": "I had a coffee before the standup.",
+    "notes": ["have a coffee", "tomar um café (não \"take a coffee\") · have / had / had (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "d4b201572e",
+    "pt": "Vou de carro para a academia.",
+    "en": "I drive to the gym.",
+    "notes": ["drive to", "ir de carro para · drive / drove / driven (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "50018fa411",
+    "pt": "Ontem fui de carro para o escritório.",
+    "en": "Yesterday I drove to the office.",
+    "notes": ["drive to", "ir de carro para · drive / drove / driven (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "9d2d49229c",
+    "pt": "Tenho aula às onze e meia.",
+    "en": "I have class at half past eleven.",
+    "notes": ["half past eleven", "onze e meia (não \"eleven and a half\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "c45a36d8f6",
+    "pt": "A daily é às nove e meia.",
+    "en": "The standup is at nine thirty.",
+    "notes": ["half past eleven", "onze e meia (não \"eleven and a half\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "51694601dc",
+    "pt": "Meu professor não está disponível no dia 1º de dezembro.",
+    "en": "My teacher isn't available on December 1st.",
+    "notes": ["available", "disponível (\"able\" = capaz)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "fb3e631ffd",
+    "pt": "Você está disponível na quinta às 11h30?",
+    "en": "Are you available on Thursday at 11:30?",
+    "notes": ["available", "disponível (\"able\" = capaz)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "38f36073ac",
+    "pt": "Não sei quando meu plano renova.",
+    "en": "I don't know when my plan renews.",
+    "notes": ["renew", "renovar · renew / renewed / renewed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "b71c395512",
+    "pt": "Renovei minha assinatura mês passado.",
+    "en": "I renewed my subscription last month.",
+    "notes": ["renew", "renovar · renew / renewed / renewed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "9527dee395",
+    "pt": "Cometi um erro e saí da chamada.",
+    "en": "I made a mistake and left the call.",
+    "notes": ["make a mistake", "cometer um erro (não \"have a mistake\") · make / made / made (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "29bbd9c986",
+    "pt": "Venho cometendo esse erro há um tempo.",
+    "en": "I've been making this mistake for a while.",
+    "notes": ["make a mistake", "cometer um erro (não \"have a mistake\") · make / made / made (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "a8b56921f7",
+    "pt": "Vou parar o compartilhamento de tela agora.",
+    "en": "I'll stop screen sharing now.",
+    "notes": ["screen sharing", "compartilhamento de tela (screen, não skin)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "6442927f59",
+    "pt": "O compartilhamento de tela não estava funcionando no meu notebook.",
+    "en": "Screen sharing wasn't working on my laptop.",
+    "notes": ["screen sharing", "compartilhamento de tela (screen, não skin)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "c1b43ec09f",
+    "pt": "Halls é bom para a garganta.",
+    "en": "Halls is good for your throat.",
+    "notes": ["good for", "bom para (não \"good to\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "de4741c5d5",
+    "pt": "Caminhar é bom para a saúde.",
+    "en": "Walking is good for your health.",
+    "notes": ["good for", "bom para (não \"good to\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "86a1c520ed",
+    "pt": "Não mastigue a pastilha, deixa ela derreter na boca.",
+    "en": "Don't chew the lozenge, let it melt in your mouth.",
+    "notes": ["chew", "mastigar · chew / chewed / chewed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "c400c2d538",
+    "pt": "Mastiguei a primeira, então peguei outra.",
+    "en": "I chewed the first one, so I took another.",
+    "notes": ["chew", "mastigar · chew / chewed / chewed"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "6776eaaaa0",
+    "pt": "A gente não espera que você fale português.",
+    "en": "We don't expect you to speak Portuguese.",
+    "notes": ["expect someone to", "esperar que alguém (faça algo) · expect / expected / expected"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "5aa8c72f92",
+    "pt": "Estamos esperando palavras em inglês, então o português nos pega de surpresa.",
+    "en": "We're expecting English words, so Portuguese surprises us.",
+    "notes": ["expect someone to", "esperar que alguém (faça algo) · expect / expected / expected"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "ad7884f1d2",
+    "pt": "A culpa é minha, não sua.",
+    "en": "It's my fault, not yours.",
+    "notes": ["it's my fault", "a culpa é minha (não \"the blame is mine\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "b92cfb9b9b",
+    "pt": "Não foi culpa sua o deploy ter falhado.",
+    "en": "It wasn't your fault that the deploy failed.",
+    "notes": ["it's my fault", "a culpa é minha (não \"the blame is mine\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "f63d60d99c",
+    "pt": "De repente, você fala uma palavra em português.",
+    "en": "Suddenly, you say a word in Portuguese.",
+    "notes": ["suddenly", "de repente"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "5b3b832b78",
+    "pt": "O servidor caiu de repente.",
+    "en": "The server suddenly went down.",
+    "notes": ["suddenly", "de repente"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "40b152f58b",
+    "pt": "Alguns segundos depois, eu percebo que é português.",
+    "en": "A few seconds later, I realize it's Portuguese.",
+    "notes": ["realize", "perceber, se dar conta · realize / realized / realized"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "27f757da72",
+    "pt": "Percebi que tinha saído da chamada.",
+    "en": "I realized I had left the call.",
+    "notes": ["realize", "perceber, se dar conta · realize / realized / realized"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4be0235c25",
+    "pt": "Ele não pode simplesmente desligar tudo para manutenção.",
+    "en": "He can't simply shut everything down for maintenance.",
+    "notes": ["shut down", "desligar (shut, não shoot) · shut / shut / shut (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "21b8522244",
+    "pt": "A gente tinha desligado o cluster antigo antes da migração.",
+    "en": "We had shut down the old cluster before the migration.",
+    "notes": ["shut down", "desligar (shut, não shoot) · shut / shut / shut (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "d3d1b902b9",
+    "pt": "Nossos servidores rodam 24 horas por dia.",
+    "en": "Our servers run around the clock.",
+    "notes": ["around the clock", "24 horas por dia, sem parar"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "db243c7c2f",
+    "pt": "O time trabalhou sem parar durante o incidente.",
+    "en": "The team worked around the clock during the incident.",
+    "notes": ["around the clock", "24 horas por dia, sem parar"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "09e7c8bb69",
+    "pt": "Estou contando com você para tirar a barba.",
+    "en": "I'm counting on you to shave your beard.",
+    "notes": ["count on", "contar com · count / counted / counted"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "5492f52905",
+    "pt": "Pode contar comigo para a migração.",
+    "en": "You can count on me for the migration.",
+    "notes": ["count on", "contar com · count / counted / counted"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "8ca9112aca",
+    "pt": "Ainda estou me acostumando com o novo horário.",
+    "en": "I'm still getting used to the new schedule.",
+    "notes": ["get used to", "se acostumar com · get / got / gotten (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "c3e17aefcb",
+    "pt": "Eu tinha me acostumado a acordar cedo.",
+    "en": "I had gotten used to waking up early.",
+    "notes": ["get used to", "se acostumar com · get / got / gotten (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "5ccb898842",
+    "pt": "Quando preciso fazer algo difícil, fico com sangue nos olhos.",
+    "en": "When I need to do something hard, I have fire in my belly.",
+    "notes": ["fire in my belly", "\"sangue nos olhos\", muita garra · have / had / had (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "2fe591edfd",
+    "pt": "Ela estava com sangue nos olhos antes da entrevista.",
+    "en": "She had fire in her belly before the interview.",
+    "notes": ["fire in my belly", "\"sangue nos olhos\", muita garra · have / had / had (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "d4375dd9a0",
+    "pt": "Acho que me inspirei em você.",
+    "en": "I think I'm inspired by you.",
+    "notes": ["inspired by", "inspirado em (by, não in)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "134ee16f5f",
+    "pt": "O novo design foi inspirado na Netflix.",
+    "en": "The new design was inspired by Netflix.",
+    "notes": ["inspired by", "inspirado em (by, não in)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "a6c85fbb66",
+    "pt": "Estou montando meu computador de mesa.",
+    "en": "I'm setting up my desktop computer.",
+    "notes": ["set up", "configurar, montar · set / set / set (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "996c2269c2",
+    "pt": "A gente configurou o cluster novo ontem.",
+    "en": "We set up the new cluster yesterday.",
+    "notes": ["set up", "configurar, montar · set / set / set (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "ff6e3883b4",
+    "pt": "Preciso fazer umas mudanças para ter uma aula melhor.",
+    "en": "I need to make some changes to have a better class.",
+    "notes": [
+      "make some changes",
+      "fazer mudanças (não \"do some change\") · make / made / made (irregular)"
+    ],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "e9f9fa731e",
+    "pt": "Fizemos algumas mudanças no pipeline.",
+    "en": "We made some changes to the pipeline.",
+    "notes": [
+      "make some changes",
+      "fazer mudanças (não \"do some change\") · make / made / made (irregular)"
+    ],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "ea6b6c14b6",
+    "pt": "Acho que você não precisa do ring light.",
+    "en": "I don't think you need the ring light.",
+    "notes": ["I don't think", "acho que não (a negação fica no think)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "067769b196",
+    "pt": "Acho que o deploy não vai funcionar.",
+    "en": "I don't think the deploy will work.",
+    "notes": ["I don't think", "acho que não (a negação fica no think)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "8b2766083d",
+    "pt": "É mais fácil para a gente falar em sílabas.",
+    "en": "It's easier for us to say it in syllables.",
+    "notes": ["easier", "mais fácil (não \"more easy\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "9ca852845b",
+    "pt": "O Terraform deixou nossa vida mais fácil.",
+    "en": "Terraform made our lives easier.",
+    "notes": ["easier", "mais fácil (não \"more easy\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "43a6e8f2d4",
+    "pt": "Posso compartilhar minha tela.",
+    "en": "I can share my screen.",
+    "notes": ["share my screen", "compartilhar a tela (share, não show) · share / shared / shared"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "9f9b23d248",
+    "pt": "Ela compartilhou a tela durante a reunião.",
+    "en": "She shared her screen during the meeting.",
+    "notes": ["share my screen", "compartilhar a tela (share, não show) · share / shared / shared"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "329618555a",
+    "pt": "Preciso esperar até sexta.",
+    "en": "I need to wait until Friday.",
+    "notes": ["wait until", "esperar até (não \"wait to\") · wait / waited / waited"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "78b3bc7913",
+    "pt": "Esperamos até o pipeline terminar.",
+    "en": "We waited until the pipeline finished.",
+    "notes": ["wait until", "esperar até (não \"wait to\") · wait / waited / waited"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "2bdb5f9593",
+    "pt": "Preciso me preparar para a próxima entrevista.",
+    "en": "I need to prepare for the next interview.",
+    "notes": ["prepare for", "se preparar para · prepare / prepared / prepared"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "ffcba2dc0d",
+    "pt": "Eu tinha me preparado para todas as perguntas.",
+    "en": "I had prepared for every question.",
+    "notes": ["prepare for", "se preparar para · prepare / prepared / prepared"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "d57a87ec1b",
+    "pt": "No começo, a gente pensa: o quê?",
+    "en": "At first, we think: what?",
+    "notes": ["at first", "no começo, de início (não \"in the first time\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "7176585c26",
+    "pt": "No começo, não entendi a piada.",
+    "en": "At first, I didn't understand the joke.",
+    "notes": ["at first", "no começo, de início (não \"in the first time\")"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "aad19344cf",
+    "pt": "Você falou uma palavra em português e eu não entendi.",
+    "en": "You said a word in Portuguese and I didn't get it.",
+    "notes": ["say a word", "falar uma palavra (say, não speak) · say / said / said (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "04a9d8e67f",
+    "pt": "Ele não falou uma palavra durante a reunião.",
+    "en": "He didn't say a word during the meeting.",
+    "notes": ["say a word", "falar uma palavra (say, não speak) · say / said / said (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "8ff389cde8",
+    "pt": "Alguns segundos depois, penso comigo: ah, é português.",
+    "en": "A few seconds later, I think to myself: oh, it's Portuguese.",
+    "notes": ["think to myself", "pensar comigo mesmo · think / thought / thought (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "1cf9281403",
+    "pt": "Pensei comigo: isso não vai funcionar.",
+    "en": "I thought to myself: this won't work.",
+    "notes": ["think to myself", "pensar comigo mesmo · think / thought / thought (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "3a98bf45cd",
+    "pt": "Você está deixando a barba crescer?",
+    "en": "Are you growing a beard?",
+    "notes": ["grow a beard", "deixar a barba crescer · grow / grew / grown (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "d63c85be25",
+    "pt": "Vou tirar a barba amanhã.",
+    "en": "I'll shave my beard tomorrow.",
+    "notes": ["grow a beard", "deixar a barba crescer · grow / grew / grown (irregular)"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "aafb4b6894",
+    "pt": "É tipo uma onça-pintada da floresta amazônica.",
+    "en": "It's like a jaguar from the Amazon rainforest.",
+    "notes": ["jaguar", "onça-pintada"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4c1889cd00",
+    "pt": "Onças-pintadas vivem na floresta amazônica.",
+    "en": "Jaguars live in the Amazon rainforest.",
+    "notes": ["jaguar", "onça-pintada"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "29b6a40162",
+    "pt": "Combinado, terça às 11h30.",
+    "en": "Agreed, Tuesday at 11:30.",
+    "notes": ["agreed", "combinado, fechado"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "e701aec1a5",
+    "pt": "\"Vamos fazer o deploy na segunda.\" \"Fechado.\"",
+    "en": "\"Let's deploy on Monday.\" \"Agreed.\"",
+    "notes": ["agreed", "combinado, fechado"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "14b1a34518",
+    "pt": "Por enquanto, nenhuma aula foi marcada.",
+    "en": "As of now, no classes have been scheduled.",
+    "notes": ["as of now", "por enquanto, até agora"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "4e6f26c897",
+    "pt": "Até agora, o serviço está estável.",
+    "en": "As of now, the service is stable.",
+    "notes": ["as of now", "por enquanto, até agora"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "8f97af6ee0",
+    "pt": "A partir da semana que vem, vamos folgar às quartas.",
+    "en": "From next week onwards, we'll have a break on Wednesdays.",
+    "notes": ["from next week onwards", "a partir da semana que vem"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
+  },
+  {
+    "id": "50c40e5bed",
+    "pt": "A partir de agora, toda mudança passa pelo pipeline.",
+    "en": "From now onwards, every change goes through the pipeline.",
+    "notes": ["from next week onwards", "a partir da semana que vem"],
+    "sources": ["class:class-2026-11-25"],
+    "audio": false
   }
 ]
