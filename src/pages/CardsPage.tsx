@@ -5,12 +5,13 @@ import { Icon } from "../components/Icon";
 import { cards, sourceLabel } from "../content/content";
 import { cardStatus, statusLabel } from "../study/status";
 
-type Filter = "all" | "mine" | "course" | "no-audio";
+type Filter = "all" | "mine" | "course" | "classes" | "no-audio";
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "mine", label: "My sentences" },
   { id: "course", label: "Spoken English" },
+  { id: "classes", label: "My classes" },
   { id: "no-audio", label: "Recording pending" },
 ];
 
@@ -27,6 +28,7 @@ export default function CardsPage() {
     return cards.filter((c) => {
       if (filter === "mine" && !c.sources.some((s) => s.startsWith("obsidian:"))) return false;
       if (filter === "course" && !c.sources.some((s) => s.startsWith("spoken-english:"))) return false;
+      if (filter === "classes" && !c.sources.some((s) => s.startsWith("class:"))) return false;
       if (filter === "no-audio" && c.audio) return false;
       return !q || normalize(`${c.pt} ${c.en} ${c.notes.join(" ")}`).includes(q);
     });

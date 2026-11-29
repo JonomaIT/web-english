@@ -27,4 +27,20 @@ describe("content (npm run content)", () => {
     for (const l of lessons)
       for (const r of l.related ?? []) expect(slugs.has(r), `${l.slug} → ${r}`).toBe(true);
   });
+
+  it("a lesson never lists the same card twice", () => {
+    for (const l of lessons) {
+      const ids = (l.items ?? []).map((i) => i.cardId);
+      expect(new Set(ids).size, l.slug).toBe(ids.length);
+    }
+  });
+
+  it("every class has a date and complete fixes", () => {
+    for (const l of lessons.filter((x) => x.kind === "class")) {
+      expect(l.date, l.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      for (const m of [...(l.mistakes ?? []), ...(l.reading ?? [])])
+        for (const key of ["said", "better", "why"] as const)
+          expect(m[key].trim(), `${l.slug}: ${m.said}`).not.toBe("");
+    }
+  });
 });

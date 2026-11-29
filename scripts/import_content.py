@@ -10,10 +10,13 @@ Sources
              for each story; "Vocabulary Reciting Exercise N.pdf" for the exercises. What the PDFs
              cannot give reliably is curated in content/spoken-english.json: the exercises' items, the
              stories' blanks, questions and vocabulary lists, and text fixes.
+  content/classes/<date>.json   my own classes, reviewed from their recordings: what I said and how to
+             say it better, pronunciation, what I didn't understand, the teacher's tips and the class's
+             vocabulary (each example a card). Written by the english-class-review skill.
 
 Output
   src/content/cards.json     every card: id, pt, en, notes, sources, audio (whether the file exists)
-  src/content/lessons.json   the lessons: stories (paragraphs, audio, PDF) and vocabulary exercises
+  src/content/lessons.json   the lessons: stories (paragraphs, audio, PDF), vocabulary exercises and classes
   public/lessons/<slug>/     the lessons' PDFs and audio, copied
   audio-todo.csv             cards without audio: id,en (file name to record: public/audio/cards/<id>.mp3)
 
@@ -181,6 +184,27 @@ def vocabulary(folder):
     return lessons, cards
 
 
+# ------------------------------------------------------------------ my classes
+CLASS_FIELDS = ("date", "summary", "note", "mistakes", "reading", "pronunciation", "missed", "tips", "homework", "related")
+
+
+def classes():
+    lessons, cards = [], []
+    for path in sorted((ROOT / "content" / "classes").glob("*.json")):
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        slug = f"class-{path.stem}"
+        lesson = {"slug": slug, "kind": "class", "title": meta["title"], "pdf": None}
+        for key in CLASS_FIELDS:
+            if key in meta:
+                lesson[key] = meta[key]
+        lesson["items"], class_cards = item_cards(meta.get("vocabulary", []), f"class:{slug}")
+        cards += class_cards
+        lessons.append(lesson)
+    # Newest class first.
+    lessons.sort(key=lambda l: l.get("date", ""), reverse=True)
+    return lessons, cards
+
+
 # ------------------------------------------------------------------ output
 def merge(raw_cards):
     """One card per English sentence; a sentence in two sources keeps both."""
@@ -210,12 +234,13 @@ def main(argv=None):
         raise SystemExit(f"{args.spoken}: no story found (<Title>.pdf with <Title>.mp3). Is it the Spoken English folder? Nothing was written.")
     vocab_lessons, vocab_cards = vocabulary(args.spoken)
     vocab_cards = story_cards + vocab_cards
-    cards = merge(quiz + vocab_cards)
+    class_lessons, class_cards = classes()
+    cards = merge(quiz + vocab_cards + class_cards)
 
     out = ROOT / "src" / "content"
     out.mkdir(parents=True, exist_ok=True)
     (out / "cards.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (out / "lessons.json").write_text(json.dumps(story_lessons + vocab_lessons, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (out / "lessons.json").write_text(json.dumps(story_lessons + vocab_lessons + class_lessons, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     todo = [c for c in cards if not c["audio"]]
     with open(ROOT / "audio-todo.csv", "w", newline="", encoding="utf-8") as f:
@@ -224,8 +249,9 @@ def main(argv=None):
         for c in todo:
             w.writerow([c["id"], c["en"]])
 
-    print(f"cards: {len(cards)} ({len(quiz)} from the quiz, {len(vocab_cards)} from Spoken English, {len(quiz) + len(vocab_cards) - len(cards)} shared)")
-    print(f"lessons: {len(story_lessons)} stories, {len(vocab_lessons)} vocabulary exercises")
+    raw = len(quiz) + len(vocab_cards) + len(class_cards)
+    print(f"cards: {len(cards)} ({len(quiz)} from the quiz, {len(vocab_cards)} from Spoken English, {len(class_cards)} from my classes, {raw - len(cards)} shared)")
+    print(f"lessons: {len(story_lessons)} stories, {len(vocab_lessons)} vocabulary exercises, {len(class_lessons)} classes")
     print(f"audio: {len(cards) - len(todo)} recorded, {len(todo)} missing (audio-todo.csv)")
     return 0
 

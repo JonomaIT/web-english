@@ -37,6 +37,7 @@ export default function App() {
             </NavLink>
             <NavLink to="/cards">Cards</NavLink>
             <NavLink to="/lessons">Lessons</NavLink>
+            <NavLink to="/classes">Classes</NavLink>
             <span className="nav__sync">
               <SyncBadge />
             </span>
