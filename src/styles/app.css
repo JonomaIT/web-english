@@ -499,6 +499,15 @@ kbd {
   color: var(--on-accent);
 }
 
+.grading {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.grades__hint {
+  text-align: center;
+}
+
 .grades {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -896,6 +905,36 @@ kbd {
 }
 
 /* ------------------------------------------------------------------ my classes */
+.class-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.class-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  text-decoration: none;
+}
+
+.class-nav a:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+/* The menu's targets clear the sticky header. */
+[id^="class-"] {
+  scroll-margin-top: 6rem;
+}
+
 .mistakes {
   display: grid;
   gap: var(--space-3);

@@ -71,8 +71,7 @@
       "How do you usually handle problems when you're under pressure?",
       "Do you think making mistakes is necessary for personal growth?",
       "What is something you've done recently that eventually paid off?"
-    ],
-    "related": ["vocabulary-1", "vocabulary-2"]
+    ]
   },
   {
     "slug": "the-engineer-behind-the-infrastructure",
@@ -378,25 +377,29 @@
         "cardId": "75773b9388"
       },
       {
-        "term": "would (situation)",
+        "term": "would",
+        "definition": "Imagined situation: you lost your passport abroad. What would you do?",
         "en": "I would stay calm and check my bags carefully.",
         "pt": "Eu ficaria calmo e olharia minhas malas com cuidado.",
         "cardId": "7bdd068301"
       },
       {
-        "term": "would (situation)",
+        "term": "would",
+        "definition": "Imagined situation: you lost your passport abroad. What would you do?",
         "en": "Then I would go to the nearest police station and report the problem.",
         "pt": "Depois eu iria à delegacia mais próxima e registraria o problema.",
         "cardId": "214bb2c65d"
       },
       {
-        "term": "would (situation)",
+        "term": "would",
+        "definition": "Imagined situation: you lost your passport abroad. What would you do?",
         "en": "After that, I would contact my country's embassy for help.",
         "pt": "Depois disso, eu entraria em contato com a embaixada do meu país para pedir ajuda.",
         "cardId": "5c3aa83458"
       },
       {
-        "term": "would (situation)",
+        "term": "could",
+        "definition": "Imagined situation: you lost your passport abroad. What would you do?",
         "en": "They could guide me on how to get a temporary passport.",
         "pt": "Eles poderiam me orientar sobre como conseguir um passaporte temporário.",
         "cardId": "b61c9a9a9a"
@@ -417,7 +420,7 @@
         "time": "00:56",
         "type": "grammar",
         "said": "I think I'm inspired in you.",
-        "better": "I think I'm inspired by you.",
+        "better": "I was inspired by you.",
         "why": "Inspirado em alguém = inspired by."
       },
       {

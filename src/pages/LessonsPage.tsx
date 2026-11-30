@@ -8,6 +8,8 @@ function meta(l: Lesson): string {
     l.items ? `${l.items.length} expressions` : null,
     l.questions ? `${l.questions.length} questions` : null,
   ].filter(Boolean);
+  // A story with nothing to do but read (and listen): say so, as the home page does.
+  if (extras.length === 0) extras.push("reading only");
   return [`${l.audio?.length ?? 0} audio`, ...extras, "PDF"].join(" · ");
 }
 

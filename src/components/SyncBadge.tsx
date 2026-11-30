@@ -11,7 +11,7 @@ export function SyncBadge() {
       return (
         <Link
           className="sync sync--out"
-          to={{ pathname: "/", hash: "#sync" }}
+          to={{ pathname: "/settings", hash: "#sync" }}
           title="Progress is kept in this browser only"
         >
           Sign in to sync
