@@ -38,6 +38,9 @@ export default function App() {
             <NavLink to="/cards">Cards</NavLink>
             <NavLink to="/lessons">Lessons</NavLink>
             <NavLink to="/classes">Classes</NavLink>
+          </nav>
+          {/* Narrow screens: the sections take a row of their own; these stay beside the brand. */}
+          <div className="site-header__tools">
             <NavLink to="/settings">Settings</NavLink>
             <span className="nav__sync">
               <SyncBadge />
@@ -55,7 +58,7 @@ export default function App() {
                 <Icon name="moon" size={20} />
               </span>
             </button>
-          </nav>
+          </div>
         </div>
         <div className="brand-line" />
       </header>

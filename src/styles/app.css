@@ -77,13 +77,19 @@ button.btn--secondary:hover {
   text-transform: uppercase;
 }
 
-.nav {
+.nav,
+.site-header__tools {
   display: flex;
   align-items: center;
   gap: var(--space-1);
 }
 
-.nav a {
+.nav {
+  margin-left: auto;
+}
+
+.nav a,
+.site-header__tools > a {
   padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-sm);
   color: var(--text-muted);
@@ -91,12 +97,14 @@ button.btn--secondary:hover {
   text-decoration: none;
 }
 
-.nav a:hover {
+.nav a:hover,
+.site-header__tools > a:hover {
   color: var(--text);
   background: var(--surface);
 }
 
-.nav a.active {
+.nav a.active,
+.site-header__tools > a.active {
   color: var(--text);
   background: var(--surface-raised);
 }
@@ -104,6 +112,30 @@ button.btn--secondary:hover {
 @media (max-width: 480px) {
   .brand__name {
     display: none;
+  }
+}
+
+/* Phones: the sections drop to a row of their own, under the brand, Settings and the theme. */
+@media (max-width: 600px) {
+  .site-header__bar {
+    flex-wrap: wrap;
+    row-gap: 0;
+    padding-bottom: var(--space-2);
+  }
+
+  .site-header__tools {
+    margin-left: auto;
+  }
+
+  .nav {
+    order: 3;
+    flex: 1 1 100%;
+    justify-content: space-between;
+    margin-left: 0;
+  }
+
+  .nav a {
+    padding-inline: var(--space-2);
   }
 }
 
@@ -146,8 +178,8 @@ a.sync:hover {
   margin-left: var(--space-2);
 }
 
-/* Narrow screens: the header keeps the sections; sync shows on the home page (Your pace). */
-@media (max-width: 680px) {
+/* Narrow screens: the header keeps the sections; sync shows on the Settings page. */
+@media (max-width: 760px) {
   .nav__sync {
     display: none;
   }
