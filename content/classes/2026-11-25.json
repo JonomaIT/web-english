@@ -599,30 +599,6 @@
       "pt": "Provavelmente vou à academia depois da aula."
     },
     {
-      "term": "syllable",
-      "definition": "sílaba",
-      "en": "In Portuguese, we split words into syllables.",
-      "pt": "Em português, a gente separa as palavras em sílabas."
-    },
-    {
-      "term": "syllable",
-      "definition": "sílaba",
-      "en": "The stress is on the second syllable.",
-      "pt": "A tônica é na segunda sílaba."
-    },
-    {
-      "term": "tongue twister",
-      "definition": "trava-língua",
-      "en": "I practiced seven tongue twisters.",
-      "pt": "Pratiquei sete trava-línguas."
-    },
-    {
-      "term": "tongue twister",
-      "definition": "trava-língua",
-      "en": "Tongue twisters help with pronunciation.",
-      "pt": "Trava-línguas ajudam na pronúncia."
-    },
-    {
       "term": "the end of",
       "definition": "o final de (não \"the final of\")",
       "en": "I read the end of the PDF.",
@@ -689,8 +665,8 @@
       "pt": "Tenho aula às onze e meia."
     },
     {
-      "term": "half past eleven",
-      "definition": "onze e meia (não \"eleven and a half\")",
+      "term": "nine thirty",
+      "definition": "nove e meia (hora + minuto, sem 'and')",
       "en": "The standup is at nine thirty.",
       "pt": "A daily é às nove e meia."
     },
@@ -717,42 +693,6 @@
       "definition": "cometer um erro (não \"have a mistake\") · make / made / made (irregular)",
       "en": "I've been making this mistake for a while.",
       "pt": "Venho cometendo esse erro há um tempo."
-    },
-    {
-      "term": "screen sharing",
-      "definition": "compartilhamento de tela (screen, não skin)",
-      "en": "I'll stop screen sharing now.",
-      "pt": "Vou parar o compartilhamento de tela agora."
-    },
-    {
-      "term": "screen sharing",
-      "definition": "compartilhamento de tela (screen, não skin)",
-      "en": "Screen sharing wasn't working on my laptop.",
-      "pt": "O compartilhamento de tela não estava funcionando no meu notebook."
-    },
-    {
-      "term": "good for",
-      "definition": "bom para (não \"good to\")",
-      "en": "Halls is good for your throat.",
-      "pt": "Halls é bom para a garganta."
-    },
-    {
-      "term": "good for",
-      "definition": "bom para (não \"good to\")",
-      "en": "Walking is good for your health.",
-      "pt": "Caminhar é bom para a saúde."
-    },
-    {
-      "term": "chew",
-      "definition": "mastigar · chew / chewed / chewed",
-      "en": "Don't chew the lozenge, let it melt in your mouth.",
-      "pt": "Não mastigue a pastilha, deixa ela derreter na boca."
-    },
-    {
-      "term": "chew",
-      "definition": "mastigar · chew / chewed / chewed",
-      "en": "I chewed the first one, so I took another.",
-      "pt": "Mastiguei a primeira, então peguei outra."
     },
     {
       "term": "expect someone to",
@@ -805,12 +745,6 @@
     {
       "term": "count on",
       "definition": "contar com · count / counted / counted",
-      "en": "I'm counting on you to shave your beard.",
-      "pt": "Estou contando com você para tirar a barba."
-    },
-    {
-      "term": "count on",
-      "definition": "contar com · count / counted / counted",
       "en": "You can count on me for the migration.",
       "pt": "Pode contar comigo para a migração."
     },
@@ -841,8 +775,8 @@
     {
       "term": "inspired by",
       "definition": "inspirado em (by, não in)",
-      "en": "I think I'm inspired by you.",
-      "pt": "Acho que me inspirei em você."
+      "en": "I was inspired by you.",
+      "pt": "Eu me inspirei em você."
     },
     {
       "term": "inspired by",
@@ -861,12 +795,6 @@
       "definition": "fazer mudanças (não \"do some change\") · make / made / made (irregular)",
       "en": "We made some changes to the pipeline.",
       "pt": "Fizemos algumas mudanças no pipeline."
-    },
-    {
-      "term": "I don't think",
-      "definition": "acho que não (a negação fica no think)",
-      "en": "I don't think you need the ring light.",
-      "pt": "Acho que você não precisa do ring light."
     },
     {
       "term": "I don't think",
@@ -947,30 +875,6 @@
       "pt": "Pensei comigo: isso não vai funcionar."
     },
     {
-      "term": "grow a beard",
-      "definition": "deixar a barba crescer · grow / grew / grown (irregular)",
-      "en": "Are you growing a beard?",
-      "pt": "Você está deixando a barba crescer?"
-    },
-    {
-      "term": "grow a beard",
-      "definition": "deixar a barba crescer · grow / grew / grown (irregular)",
-      "en": "I'll shave my beard tomorrow.",
-      "pt": "Vou tirar a barba amanhã."
-    },
-    {
-      "term": "jaguar",
-      "definition": "onça-pintada",
-      "en": "It's like a jaguar from the Amazon rainforest.",
-      "pt": "É tipo uma onça-pintada da floresta amazônica."
-    },
-    {
-      "term": "jaguar",
-      "definition": "onça-pintada",
-      "en": "Jaguars live in the Amazon rainforest.",
-      "pt": "Onças-pintadas vivem na floresta amazônica."
-    },
-    {
       "term": "agreed",
       "definition": "combinado, fechado",
       "en": "Agreed, Tuesday at 11:30.",
@@ -992,7 +896,7 @@
       "term": "as of now",
       "definition": "por enquanto, até agora",
       "en": "As of now, the service is stable.",
-      "pt": "Até agora, o serviço está estável."
+      "pt": "Por enquanto, o serviço está estável."
     },
     {
       "term": "from next week onwards",
@@ -1001,8 +905,8 @@
       "pt": "A partir da semana que vem, vamos folgar às quartas."
     },
     {
-      "term": "from next week onwards",
-      "definition": "a partir da semana que vem",
+      "term": "from now onwards",
+      "definition": "a partir de agora",
       "en": "From now onwards, every change goes through the pipeline.",
       "pt": "A partir de agora, toda mudança passa pelo pipeline."
     }

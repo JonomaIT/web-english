@@ -51,7 +51,7 @@ c3ffacd2b9,He was no longer afraid of pushing to prod.
 341e629968,She stepped outside her comfort zone and led the migration.
 63ef11e86d,I want to build a career in DevOps.
 3d2750eae0,She had built her whole career around SRE.
-8d6d55e25c,I'm noticing a pattern in these errors.
+bd965f7137,I notice a pattern in these errors.
 945b0dce1d,Nobody had noticed the memory leak until now.
 a1d5298c3a,The service is completely down.
 4ed81471f0,I had completely forgotten about the migration.
@@ -147,6 +147,36 @@ bb606f9550,We measure latency at every step.
 5e4d04880a,How do you measure success on your team?
 c15ae877fd,Let's focus on the main issue first.
 43770bf016,I focused on the database this week.
+76aac42148,I picked up Terraform when we migrated our AWS infrastructure.
+96b3b4857b,I lost track of time debugging that Kubernetes pod crash loop.
+ca6c02c851,My hunch is that the 502 errors are coming from a Cloudflare WAF rule.
+f7c7068d59,Let's get ahead on the EKS upgrade before the sprint gets busy.
+05dd5056aa,The new monitoring tool didn't live up to our expectations during the outage.
+bfac09b584,We can tap into existing CloudWatch metrics instead of building custom collectors.
+0ccdc0d340,Hardcoding those IAM permissions will cause security headaches down the line.
+846e932cef,Our SRE team doesn't have the bandwidth to take on another migration this quarter.
+99834e3ecf,We took automatic failovers for granted until the multi-region deploy broke.
+6c7561fba5,Checking the Cloudflare logs helped the dev team connect the dots behind the latency spike.
+5e1c2770ac,Three canary deploys failed in a row after the last config change.
+efa6dd8629,"Zero-downtime database migrations sound simple, but that's easier said than done."
+c0bc1a4359,Someone messed up the Terraform state file by editing the AWS console manually.
+39a450e9f9,How should we go about rolling out this Kubernetes upgrade without downtime?
+b49262d7ac,I wrote that comment in the post-mortem carefully so it wouldn't be misconstrued as blame.
+d76d5eea3b,"We scaled up the nodes, but the CPU usage wouldn't budge."
+736429fc24,The Cloudflare DNS migration is first on the docket for tomorrow's standup.
+4ca5d05540,"After optimizing the EC2 instances, our AWS bill came in under budget."
+c28254a40b,"Once we automated the CI/CD pipeline, the dev team started reaping the rewards."
+1446bbee38,We put a lot of sweat equity into stabilizing our legacy Kubernetes clusters.
+2f52ade3f0,Just a heads-up: we're restarting the staging database in ten minutes.
+0a499ce411,We've narrowed the issue down to the latest auth-service deployment.
+26944e2c05,"We mitigated the outage, and now we're investigating the root cause."
+a3e4ffc84b,Let's schedule a blameless post-mortem for tomorrow morning.
+219931e2cb,Increasing the memory limit is just a temporary workaround until we fix the leak.
+0b8d312414,I spun up a test cluster in Terraform to reproduce the bug.
+5566c38d62,The database connection pool became the main bottleneck under heavy load.
+54110e20e6,Let's table this for now and circle back after the release.
+ac011d0d8f,Let's loop the security team in before we expose this endpoint.
+37f4471a48,We got some pushback from product on freezing deploys before the holiday.
 734336b3bc,I manage business-critical production environments where downtime can have a significant impact.
 0c9e75f116,My day-to-day activities include monitoring infrastructure and troubleshooting production issues.
 960e431ae9,One of my primary responsibilities is maintaining high availability across our production environments.
@@ -156,65 +186,11 @@ c15ae877fd,Let's focus on the main issue first.
 9a2f64fdf3,Automation plays a significant role in improving infrastructure reliability.
 4fa7b15a64,We automate repetitive tasks to improve efficiency and reduce human error.
 1aaa41a183,I regularly collaborate with developers and security engineers.
-51529e4424,I decided to stay home instead of going out.
 bfcd3bf79a,She answered the question without hesitation.
-bcb273b8c8,I'm having second thoughts about buying this car.
-430d55aa06,Did you notice anything unusual?
-85c8dbdddd,Don't worry about making mistakes.
-bff68e43bc,He walked toward the door.
-8748460b8a,I completely forgot about the meeting.
-eafb46f3ae,She is willing to help us.
 45e9d8a786,Please read the instructions carefully.
 904576e9f3,Let's pause for a moment and think about it.
-edea3a7cc5,I couldn't shake off the feeling that something was wrong.
-86d537ea6a,We need to tackle this problem together.
-a6f7a89854,She knows how to handle difficult situations.
-2c076c45be,"Sometimes, it's better to take a step back and look at the situation calmly."
-2e00cec22e,You should be wary of people you don't know.
-5be19ca83d,"I've been thinking about learning Portuguese, and I've finally decided to take the plunge."
-ffb9aa797d,All your hard work will eventually pay off.
-8abec5234c,Trying something new can help you step outside of your comfort zone.
-1373ccfcce,I decided to take a chance and apply for the job.
-d3437f5705,It would be sensible to leave early.
 0f8056056a,I didn't realize that it was already midnight.
-21b2d92b5e,"I wanted to go out. However, I was too tired."
-23a4adab27,She always complains about her job.
-c7de2d2c98,Don't blame me for the mistake.
-852040d6a6,We need to follow the correct procedure.
-44fcb45a80,Don't criticize him before hearing his side of the story.
 c986a82bcf,Are you aware of the problem?
-02b6b52e0d,I came across an interesting book while cleaning my room.
-4c22a4a2d4,Big black bugs bleed blue black blood.
-4196c03f1d,She sells seashells by the seashore.
-fc2521f121,Peter Piper picked a peck of pickled peppers.
-7460b0f1d1,Which witch wished which wicked wish?
-05b77dbe30,Ten tiny turtles took two taxis.
-9f000e6289,Four fine fresh fish for you.
-8c2ba4b5bd,Larry loves listening to loud music.
-3f7b9f8347,"Red lorry, yellow lorry."
-d592eb5eb0,Chester cheetah chews a chunk of cheap cheddar cheese.
-74c4acc710,Thirty-three thieves thought that they thrilled the throne.
-2e34c6c27a,A cook could cook cookies in a clean kitchen.
-dea1ca1c90,Green grapes grow in great gardens.
-1c5f3eac9b,Betty bought a bit of butter.
-5b9cae9c08,Dan's dog dug deep in the dirt.
-72672d356a,Many monkeys make much mischief.
-b10b49ec06,Very vivid violets in the valley.
-6892c67b2d,Victor viewed the vast valley.
-d8929f395c,Velvet vines grow over the village.
-024a87027c,Six slippery snails slid slowly seaward.
-d1bed04c69,Seven silly snakes sang softly.
-1fc0589601,Zany zebras zigzag through the zoo.
-ef6b944421,Lazy lizards zoom across the zoo.
-fda7551f59,Busy bees buzz by the bushes.
-8cfd1b31ba,Shiny shoes shine in the shop.
-9a468a809a,Sharp sharks share shiny shells.
-78401b0bab,Jack and Jill jumped joyfully.
-83974da822,Jolly giants juggle juicy oranges.
-66bd493a55,I usually wake up around seven in the morning.
-b6a514bbcc,The first thing I do is drink a glass of water and check my phone.
-cf03a3ebdd,"After that, I brush my teeth and take a shower."
-e7c7f243a2,Then I have breakfast and start my work for the day.
 a0289464c4,I want to improve my pronunciation.
 a164ebd4d8,Speaking in public is a big challenge for me.
 eb96462361,This job is a great opportunity.
@@ -232,10 +208,6 @@ eb108c2276,"In Brazil, it's very common for people to wear blue light glasses."
 78fcf5eae9,I've worn glasses since I was a kid.
 abf13b2f91,It'll probably arrive on Thursday or Friday.
 4b4c77a47c,I'm probably going to the gym after class.
-fae75183be,"In Portuguese, we split words into syllables."
-07dafdd652,The stress is on the second syllable.
-358b532d76,I practiced seven tongue twisters.
-5a64630fc6,Tongue twisters help with pronunciation.
 ed31a43e50,I read the end of the PDF.
 ad5d12dca4,The end of the text is too low on my screen.
 4067c850bf,I try to wake up early every day.
@@ -252,12 +224,6 @@ c45a36d8f6,The standup is at nine thirty.
 b71c395512,I renewed my subscription last month.
 9527dee395,I made a mistake and left the call.
 29bbd9c986,I've been making this mistake for a while.
-a8b56921f7,I'll stop screen sharing now.
-6442927f59,Screen sharing wasn't working on my laptop.
-c1b43ec09f,Halls is good for your throat.
-de4741c5d5,Walking is good for your health.
-86a1c520ed,"Don't chew the lozenge, let it melt in your mouth."
-c400c2d538,"I chewed the first one, so I took another."
 6776eaaaa0,We don't expect you to speak Portuguese.
 5aa8c72f92,"We're expecting English words, so Portuguese surprises us."
 ad7884f1d2,"It's my fault, not yours."
@@ -266,17 +232,15 @@ f63d60d99c,"Suddenly, you say a word in Portuguese."
 5b3b832b78,The server suddenly went down.
 4be0235c25,He can't simply shut everything down for maintenance.
 21b8522244,We had shut down the old cluster before the migration.
-09e7c8bb69,I'm counting on you to shave your beard.
 5492f52905,You can count on me for the migration.
 8ca9112aca,I'm still getting used to the new schedule.
 c3e17aefcb,I had gotten used to waking up early.
 5ccb898842,"When I need to do something hard, I have fire in my belly."
 2fe591edfd,She had fire in her belly before the interview.
-d4375dd9a0,I think I'm inspired by you.
+770e375de7,I was inspired by you.
 134ee16f5f,The new design was inspired by Netflix.
 ff6e3883b4,I need to make some changes to have a better class.
 e9f9fa731e,We made some changes to the pipeline.
-ea6b6c14b6,I don't think you need the ring light.
 067769b196,I don't think the deploy will work.
 8b2766083d,It's easier for us to say it in syllables.
 9ca852845b,Terraform made our lives easier.
@@ -290,10 +254,6 @@ aad19344cf,You said a word in Portuguese and I didn't get it.
 04a9d8e67f,He didn't say a word during the meeting.
 8ff389cde8,"A few seconds later, I think to myself: oh, it's Portuguese."
 1cf9281403,I thought to myself: this won't work.
-3a98bf45cd,Are you growing a beard?
-d63c85be25,I'll shave my beard tomorrow.
-aafb4b6894,It's like a jaguar from the Amazon rainforest.
-4c1889cd00,Jaguars live in the Amazon rainforest.
 29b6a40162,"Agreed, Tuesday at 11:30."
 e701aec1a5,"""Let's deploy on Monday."" ""Agreed."""
 14b1a34518,"As of now, no classes have been scheduled."

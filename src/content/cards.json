@@ -369,7 +369,7 @@
   },
   {
     "id": "2fed8cda8a",
-    "pt": "Esse serviço não é mais suportado.",
+    "pt": "Esse serviço não tem mais suporte.",
     "en": "This service is no longer supported.",
     "notes": [],
     "sources": ["obsidian:47"],
@@ -416,9 +416,9 @@
     "audio": false
   },
   {
-    "id": "8d6d55e25c",
+    "id": "bd965f7137",
     "pt": "Estou percebendo um padrão nesses erros.",
-    "en": "I'm noticing a pattern in these errors.",
+    "en": "I notice a pattern in these errors.",
     "notes": [],
     "sources": ["obsidian:53"],
     "audio": false
@@ -1184,6 +1184,300 @@
     "audio": false
   },
   {
+    "id": "76aac42148",
+    "pt": "Comecei a usar Terraform quando migramos nossa infraestrutura na AWS.",
+    "en": "I picked up Terraform when we migrated our AWS infrastructure.",
+    "notes": [
+      "pick up (something)",
+      "começar a praticar / aprender algo novo · uso no trabalho: sim · pick / picked / picked"
+    ],
+    "sources": ["obsidian:149"],
+    "audio": false
+  },
+  {
+    "id": "96b3b4857b",
+    "pt": "Perdi a noção do tempo depurando aquele crash loop de pod no Kubernetes.",
+    "en": "I lost track of time debugging that Kubernetes pod crash loop.",
+    "notes": [
+      "lose track of time",
+      "perder a noção do tempo · uso no trabalho: às vezes · lose / lost / lost (irregular)"
+    ],
+    "sources": ["obsidian:150"],
+    "audio": false
+  },
+  {
+    "id": "ca6c02c851",
+    "pt": "Meu palpite é que os erros 502 estão vindo de uma regra de WAF na Cloudflare.",
+    "en": "My hunch is that the 502 errors are coming from a Cloudflare WAF rule.",
+    "notes": ["have a hunch / my hunch is", "ter um palpite / intuição · uso no trabalho: sim"],
+    "sources": ["obsidian:151"],
+    "audio": false
+  },
+  {
+    "id": "f7c7068d59",
+    "pt": "Vamos nos adiantar na atualização do EKS antes que a sprint fique corrida.",
+    "en": "Let's get ahead on the EKS upgrade before the sprint gets busy.",
+    "notes": [
+      "get ahead (on something)",
+      "se adiantar em algo / sair na frente · uso no trabalho: sim · get / got / gotten (irregular)"
+    ],
+    "sources": ["obsidian:152"],
+    "audio": false
+  },
+  {
+    "id": "05dd5056aa",
+    "pt": "A nova ferramenta de monitoramento não correspondeu às nossas expectativas durante a queda.",
+    "en": "The new monitoring tool didn't live up to our expectations during the outage.",
+    "notes": [
+      "live up to (expectations)",
+      "corresponder às expectativas / estar à altura · uso no trabalho: sim"
+    ],
+    "sources": ["obsidian:153"],
+    "audio": false
+  },
+  {
+    "id": "bfac09b584",
+    "pt": "Podemos aproveitar métricas já existentes do CloudWatch em vez de criar coletores customizados.",
+    "en": "We can tap into existing CloudWatch metrics instead of building custom collectors.",
+    "notes": [
+      "tap into (something)",
+      "acessar / aproveitar / explorar (recurso ou potencial) · uso no trabalho: sim"
+    ],
+    "sources": ["obsidian:154"],
+    "audio": false
+  },
+  {
+    "id": "0ccdc0d340",
+    "pt": "Chumbar essas permissões de IAM no código vai dar dor de cabeça de segurança lá na frente.",
+    "en": "Hardcoding those IAM permissions will cause security headaches down the line.",
+    "notes": ["down the line", "lá na frente / no futuro / mais tarde · uso no trabalho: sim"],
+    "sources": ["obsidian:155"],
+    "audio": false
+  },
+  {
+    "id": "846e932cef",
+    "pt": "Nosso time de SRE não tem fôlego para assumir outra migração neste trimestre.",
+    "en": "Our SRE team doesn't have the bandwidth to take on another migration this quarter.",
+    "notes": [
+      "have the bandwidth (to / for)",
+      "ter disponibilidade / capacidade (tempo e energia) · uso no trabalho: sim"
+    ],
+    "sources": ["obsidian:156"],
+    "audio": false
+  },
+  {
+    "id": "99834e3ecf",
+    "pt": "A gente dava os failovers automáticos como garantidos até o deploy multi-região quebrar.",
+    "en": "We took automatic failovers for granted until the multi-region deploy broke.",
+    "notes": [
+      "take (something) for granted",
+      "dar por garantido / subestimar · uso no trabalho: sim · take / took / taken (irregular)"
+    ],
+    "sources": ["obsidian:157"],
+    "audio": false
+  },
+  {
+    "id": "6c7561fba5",
+    "pt": "Olhar os logs da Cloudflare ajudou o time de dev a ligar os pontos por trás do pico de latência.",
+    "en": "Checking the Cloudflare logs helped the dev team connect the dots behind the latency spike.",
+    "notes": ["connect the dots", "ligar os pontos / juntar as peças · uso no trabalho: sim"],
+    "sources": ["obsidian:158"],
+    "audio": false
+  },
+  {
+    "id": "5e1c2770ac",
+    "pt": "Três deploys canário falharam seguidos depois da última mudança de config.",
+    "en": "Three canary deploys failed in a row after the last config change.",
+    "notes": ["in a row", "seguidos / consecutivos · uso no trabalho: sim"],
+    "sources": ["obsidian:159"],
+    "audio": false
+  },
+  {
+    "id": "efa6dd8629",
+    "pt": "Migrações de banco sem downtime parecem simples, mas é mais fácil falar do que fazer.",
+    "en": "Zero-downtime database migrations sound simple, but that's easier said than done.",
+    "notes": ["easier said than done", "mais fácil falar do que fazer · uso no trabalho: sim"],
+    "sources": ["obsidian:160"],
+    "audio": false
+  },
+  {
+    "id": "c0bc1a4359",
+    "pt": "Alguém estragou o arquivo de state do Terraform editando pelo console da AWS na mão.",
+    "en": "Someone messed up the Terraform state file by editing the AWS console manually.",
+    "notes": ["mess up", "estragar tudo / errar feio · uso no trabalho: sim · mess / messed / messed"],
+    "sources": ["obsidian:161"],
+    "audio": false
+  },
+  {
+    "id": "39a450e9f9",
+    "pt": "Como deveríamos conduzir o rollout dessa atualização do Kubernetes sem downtime?",
+    "en": "How should we go about rolling out this Kubernetes upgrade without downtime?",
+    "notes": [
+      "go about (something)",
+      "abordar / conduzir / fazer algo de certa maneira · uso no trabalho: sim · go / went / gone (irregular)"
+    ],
+    "sources": ["obsidian:162"],
+    "audio": false
+  },
+  {
+    "id": "b49262d7ac",
+    "pt": "Escrevi aquele comentário no post-mortem com cuidado para não ser mal interpretado como busca de culpado.",
+    "en": "I wrote that comment in the post-mortem carefully so it wouldn't be misconstrued as blame.",
+    "notes": ["be misconstrued", "ser mal interpretado / distorcido · uso no trabalho: às vezes"],
+    "sources": ["obsidian:163"],
+    "audio": false
+  },
+  {
+    "id": "d76d5eea3b",
+    "pt": "Escalamos os nós para cima, mas o uso de CPU não arredava o pé.",
+    "en": "We scaled up the nodes, but the CPU usage wouldn't budge.",
+    "notes": ["not budge", "não ceder / não arredar o pé · uso no trabalho: às vezes"],
+    "sources": ["obsidian:164"],
+    "audio": false
+  },
+  {
+    "id": "736429fc24",
+    "pt": "A migração de DNS na Cloudflare é o primeiro item na pauta da daily de amanhã.",
+    "en": "The Cloudflare DNS migration is first on the docket for tomorrow's standup.",
+    "notes": ["on the docket", "na pauta / na agenda / na lista de prioridades · uso no trabalho: às vezes"],
+    "sources": ["obsidian:165"],
+    "audio": false
+  },
+  {
+    "id": "4ca5d05540",
+    "pt": "Depois de otimizar as instâncias EC2, nossa conta da AWS ficou abaixo do orçamento.",
+    "en": "After optimizing the EC2 instances, our AWS bill came in under budget.",
+    "notes": [
+      "come in under (something)",
+      "ficar abaixo de (meta, orçamento ou prazo) · uso no trabalho: sim · come / came / come (irregular)"
+    ],
+    "sources": ["obsidian:166"],
+    "audio": false
+  },
+  {
+    "id": "c28254a40b",
+    "pt": "Assim que automatizamos o pipeline de CI/CD, o time de dev começou a colher os frutos.",
+    "en": "Once we automated the CI/CD pipeline, the dev team started reaping the rewards.",
+    "notes": ["reap (the) rewards", "colher os frutos / recompensas · uso no trabalho: às vezes"],
+    "sources": ["obsidian:167"],
+    "audio": false
+  },
+  {
+    "id": "1446bbee38",
+    "pt": "Colocamos muito esforço próprio para estabilizar nossos clusters legados de Kubernetes.",
+    "en": "We put a lot of sweat equity into stabilizing our legacy Kubernetes clusters.",
+    "notes": [
+      "sweat equity",
+      "esforço próprio investido / trabalho duro · uso no trabalho: não (termo mais de negócios/startups)"
+    ],
+    "sources": ["obsidian:168"],
+    "audio": false
+  },
+  {
+    "id": "2f52ade3f0",
+    "pt": "Só um aviso prévio: vamos reiniciar o banco de dados de staging em dez minutos.",
+    "en": "Just a heads-up: we're restarting the staging database in ten minutes.",
+    "notes": [
+      "heads-up",
+      "dar um aviso prévio / dar um toque antes · muito usado no Slack antes de deploys ou reinícios"
+    ],
+    "sources": ["obsidian:169"],
+    "audio": false
+  },
+  {
+    "id": "0a499ce411",
+    "pt": "Afunilamos o problema até o último deploy do serviço de autenticação.",
+    "en": "We've narrowed the issue down to the latest auth-service deployment.",
+    "notes": [
+      "narrow down",
+      "afunilar / eliminar opções até achar a causa · essencial em calls de incidente (narrow down to...)"
+    ],
+    "sources": ["obsidian:170"],
+    "audio": false
+  },
+  {
+    "id": "26944e2c05",
+    "pt": "Mitigamos a queda, e agora estamos investigando a causa raiz.",
+    "en": "We mitigated the outage, and now we're investigating the root cause.",
+    "notes": [
+      "root cause",
+      "causa raiz · em SRE, diferencie mitigate (estancar sintoma) de root cause (origem real)"
+    ],
+    "sources": ["obsidian:171"],
+    "audio": false
+  },
+  {
+    "id": "a3e4ffc84b",
+    "pt": "Vamos agendar uma análise pós-incidente sem caça às bruxas para amanhã de manhã.",
+    "en": "Let's schedule a blameless post-mortem for tomorrow morning.",
+    "notes": [
+      "post-mortem",
+      "análise pós-incidente · costuma vir com blameless (foco no sistema, não em culpar pessoas)"
+    ],
+    "sources": ["obsidian:172"],
+    "audio": false
+  },
+  {
+    "id": "219931e2cb",
+    "pt": "Aumentar o limite de memória é só uma solução de contorno temporária até corrigirmos o vazamento.",
+    "en": "Increasing the memory limit is just a temporary workaround until we fix the leak.",
+    "notes": [
+      "workaround",
+      "solução de contorno / paliativo temporário · substantivo profissional (não confundir com o verbo work around)"
+    ],
+    "sources": ["obsidian:173"],
+    "audio": false
+  },
+  {
+    "id": "0b8d312414",
+    "pt": "Subi um cluster de teste no Terraform para reproduzir o bug.",
+    "en": "I spun up a test cluster in Terraform to reproduce the bug.",
+    "notes": [
+      "spin up",
+      "subir / provisionar rapidamente (ambiente, container, VM) · spin / spun / spun (irregular); oposto: tear down"
+    ],
+    "sources": ["obsidian:174"],
+    "audio": false
+  },
+  {
+    "id": "5566c38d62",
+    "pt": "O pool de conexões do banco virou o principal gargalo sob carga pesada.",
+    "en": "The database connection pool became the main bottleneck under heavy load.",
+    "notes": ["bottleneck", "gargalo · vale para infra (banco, rede, CPU) e processos do time"],
+    "sources": ["obsidian:175"],
+    "audio": false
+  },
+  {
+    "id": "54110e20e6",
+    "pt": "Vamos deixar isso estacionado por enquanto e retomar o assunto depois do release.",
+    "en": "Let's table this for now and circle back after the release.",
+    "notes": [
+      "circle back",
+      "retomar o assunto depois / voltar a falar disso · clássico de reuniões para não travar a pauta"
+    ],
+    "sources": ["obsidian:176"],
+    "audio": false
+  },
+  {
+    "id": "ac011d0d8f",
+    "pt": "Vamos incluir o time de segurança na conversa antes de expor esse endpoint.",
+    "en": "Let's loop the security team in before we expose this endpoint.",
+    "notes": [
+      "loop someone in",
+      "incluir alguém na conversa / deixar a par · usado o tempo todo no Slack e e-mail"
+    ],
+    "sources": ["obsidian:177"],
+    "audio": false
+  },
+  {
+    "id": "37f4471a48",
+    "pt": "Tivemos resistência do time de produto sobre congelar deploys antes do feriado.",
+    "en": "We got some pushback from product on freezing deploys before the holiday.",
+    "notes": ["pushback", "resistência / objeção / reação contrária · substantivo (verbo: push back on)"],
+    "sources": ["obsidian:178"],
+    "audio": false
+  },
+  {
     "id": "734336b3bc",
     "pt": "Eu gerencio ambientes de produção críticos para o negócio, onde uma indisponibilidade pode ter um impacto significativo.",
     "en": "I manage business-critical production environments where downtime can have a significant impact.",
@@ -1228,7 +1522,7 @@
   },
   {
     "id": "5a2d636c01",
-    "pt": "Planejamos com cuidado as atualizações de infraestrutura para minimizar o impacto nos clientes.",
+    "pt": "Planejamos com cuidado as atualizações de infraestrutura para minimizar interrupções para os clientes.",
     "en": "We carefully plan infrastructure upgrades to minimize disruption to customers.",
     "notes": ["minimize disruption", "To reduce interruptions or negative effects."],
     "sources": ["spoken-english:the-engineer-behind-the-infrastructure"],
@@ -1259,66 +1553,10 @@
     "audio": false
   },
   {
-    "id": "51529e4424",
-    "pt": "Decidi ficar em casa em vez de sair.",
-    "en": "I decided to stay home instead of going out.",
-    "notes": ["instead of"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
     "id": "bfcd3bf79a",
     "pt": "Ela respondeu à pergunta sem hesitar.",
     "en": "She answered the question without hesitation.",
     "notes": ["without hesitation"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "bcb273b8c8",
-    "pt": "Estou repensando se compro este carro.",
-    "en": "I'm having second thoughts about buying this car.",
-    "notes": ["second thoughts"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "430d55aa06",
-    "pt": "Você notou algo fora do normal?",
-    "en": "Did you notice anything unusual?",
-    "notes": ["notice"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "85c8dbdddd",
-    "pt": "Não se preocupe em errar.",
-    "en": "Don't worry about making mistakes.",
-    "notes": ["worry about"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "bff68e43bc",
-    "pt": "Ele caminhou em direção à porta.",
-    "en": "He walked toward the door.",
-    "notes": ["toward"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "8748460b8a",
-    "pt": "Esqueci completamente da reunião.",
-    "en": "I completely forgot about the meeting.",
-    "notes": ["forget about"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "eafb46f3ae",
-    "pt": "Ela está disposta a nos ajudar.",
-    "en": "She is willing to help us.",
-    "notes": ["willing"],
     "sources": ["spoken-english:vocabulary-1"],
     "audio": false
   },
@@ -1339,130 +1577,10 @@
     "audio": false
   },
   {
-    "id": "edea3a7cc5",
-    "pt": "Eu não conseguia me livrar da sensação de que algo estava errado.",
-    "en": "I couldn't shake off the feeling that something was wrong.",
-    "notes": ["shake off (a feeling)"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "86d537ea6a",
-    "pt": "Precisamos encarar esse problema juntos.",
-    "en": "We need to tackle this problem together.",
-    "notes": ["tackle"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "a6f7a89854",
-    "pt": "Ela sabe lidar com situações difíceis.",
-    "en": "She knows how to handle difficult situations.",
-    "notes": ["handle"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "2c076c45be",
-    "pt": "Às vezes é melhor dar um passo atrás e olhar a situação com calma.",
-    "en": "Sometimes, it's better to take a step back and look at the situation calmly.",
-    "notes": ["take a step back"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "2e00cec22e",
-    "pt": "Você deve desconfiar de pessoas que não conhece.",
-    "en": "You should be wary of people you don't know.",
-    "notes": ["wary"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "5be19ca83d",
-    "pt": "Venho pensando em aprender português e finalmente decidi me jogar.",
-    "en": "I've been thinking about learning Portuguese, and I've finally decided to take the plunge.",
-    "notes": ["take the plunge"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "ffb9aa797d",
-    "pt": "Todo o seu esforço vai valer a pena no fim.",
-    "en": "All your hard work will eventually pay off.",
-    "notes": ["pay off"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "8abec5234c",
-    "pt": "Tentar algo novo pode te ajudar a sair da sua zona de conforto.",
-    "en": "Trying something new can help you step outside of your comfort zone.",
-    "notes": ["step outside of your comfort zone"],
-    "sources": ["spoken-english:vocabulary-1"],
-    "audio": false
-  },
-  {
-    "id": "1373ccfcce",
-    "pt": "Decidi arriscar e me candidatar à vaga.",
-    "en": "I decided to take a chance and apply for the job.",
-    "notes": ["take a chance"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "d3437f5705",
-    "pt": "Seria sensato sair cedo.",
-    "en": "It would be sensible to leave early.",
-    "notes": ["sensible"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
     "id": "0f8056056a",
     "pt": "Não percebi que já era meia-noite.",
     "en": "I didn't realize that it was already midnight.",
     "notes": ["realize"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "21b2d92b5e",
-    "pt": "Eu queria sair. Porém, estava cansado demais.",
-    "en": "I wanted to go out. However, I was too tired.",
-    "notes": ["however"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "23a4adab27",
-    "pt": "Ela sempre reclama do trabalho.",
-    "en": "She always complains about her job.",
-    "notes": ["complain"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "c7de2d2c98",
-    "pt": "Não me culpe pelo erro.",
-    "en": "Don't blame me for the mistake.",
-    "notes": ["blame"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "852040d6a6",
-    "pt": "Precisamos seguir o procedimento correto.",
-    "en": "We need to follow the correct procedure.",
-    "notes": ["procedure"],
-    "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "44fcb45a80",
-    "pt": "Não critique ele antes de ouvir o lado dele da história.",
-    "en": "Don't criticize him before hearing his side of the story.",
-    "notes": ["criticize"],
     "sources": ["spoken-english:vocabulary-2"],
     "audio": false
   },
@@ -1472,265 +1590,6 @@
     "en": "Are you aware of the problem?",
     "notes": ["aware"],
     "sources": ["spoken-english:vocabulary-2"],
-    "audio": false
-  },
-  {
-    "id": "02b6b52e0d",
-    "pt": "Encontrei por acaso um livro interessante enquanto arrumava meu quarto.",
-    "en": "I came across an interesting book while cleaning my room.",
-    "notes": ["come across", "To find or discover something by chance."],
-    "sources": ["spoken-english:vocabulary-3"],
-    "audio": false
-  },
-  {
-    "id": "4c22a4a2d4",
-    "pt": "Insetos pretos e grandes sangram sangue azul e preto.",
-    "en": "Big black bugs bleed blue black blood.",
-    "notes": ["/b/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "4196c03f1d",
-    "pt": "Ela vende conchas do mar à beira-mar.",
-    "en": "She sells seashells by the seashore.",
-    "notes": ["/s/ and /ʃ/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "fc2521f121",
-    "pt": "Peter Piper pegou um monte de pimentas em conserva.",
-    "en": "Peter Piper picked a peck of pickled peppers.",
-    "notes": ["/p/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "7460b0f1d1",
-    "pt": "Qual bruxa desejou qual desejo malvado?",
-    "en": "Which witch wished which wicked wish?",
-    "notes": ["/w/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "05b77dbe30",
-    "pt": "Dez tartaruguinhas pegaram dois táxis.",
-    "en": "Ten tiny turtles took two taxis.",
-    "notes": ["/t/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "9f000e6289",
-    "pt": "Quatro peixes frescos e bons para você.",
-    "en": "Four fine fresh fish for you.",
-    "notes": ["/f/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "8c2ba4b5bd",
-    "pt": "O Larry adora ouvir música alta.",
-    "en": "Larry loves listening to loud music.",
-    "notes": ["/l/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "3f7b9f8347",
-    "pt": "Caminhão vermelho, caminhão amarelo.",
-    "en": "Red lorry, yellow lorry.",
-    "notes": ["/r/ and /l/", "lorry: caminhão (inglês britânico)"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "d592eb5eb0",
-    "pt": "O guepardo Chester mastiga um pedaço de queijo cheddar barato.",
-    "en": "Chester cheetah chews a chunk of cheap cheddar cheese.",
-    "notes": ["/tʃ/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "74c4acc710",
-    "pt": "Trinta e três ladrões pensaram que tinham emocionado o trono.",
-    "en": "Thirty-three thieves thought that they thrilled the throne.",
-    "notes": [
-      "/θ/",
-      "Frase sem muito sentido, só para treinar o th: \"thrilled the throne\" = \"emocionaram o trono\"."
-    ],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "2e34c6c27a",
-    "pt": "Um cozinheiro poderia fazer biscoitos numa cozinha limpa.",
-    "en": "A cook could cook cookies in a clean kitchen.",
-    "notes": ["/k/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "dea1ca1c90",
-    "pt": "Uvas verdes crescem em grandes jardins.",
-    "en": "Green grapes grow in great gardens.",
-    "notes": ["/g/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "1c5f3eac9b",
-    "pt": "A Betty comprou um pouco de manteiga.",
-    "en": "Betty bought a bit of butter.",
-    "notes": ["/b/ and /t/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "5b9cae9c08",
-    "pt": "O cachorro do Dan cavou fundo na terra.",
-    "en": "Dan's dog dug deep in the dirt.",
-    "notes": ["/d/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "72672d356a",
-    "pt": "Muitos macacos fazem muita bagunça.",
-    "en": "Many monkeys make much mischief.",
-    "notes": ["/m/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "b10b49ec06",
-    "pt": "Violetas bem vivas no vale.",
-    "en": "Very vivid violets in the valley.",
-    "notes": ["/v/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "6892c67b2d",
-    "pt": "O Victor contemplou o vale imenso.",
-    "en": "Victor viewed the vast valley.",
-    "notes": ["/v/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "d8929f395c",
-    "pt": "Trepadeiras aveludadas crescem sobre a vila.",
-    "en": "Velvet vines grow over the village.",
-    "notes": ["/v/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "024a87027c",
-    "pt": "Seis caracóis escorregadios deslizaram devagar em direção ao mar.",
-    "en": "Six slippery snails slid slowly seaward.",
-    "notes": ["/s/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "d1bed04c69",
-    "pt": "Sete cobras bobas cantaram baixinho.",
-    "en": "Seven silly snakes sang softly.",
-    "notes": ["/s/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "1fc0589601",
-    "pt": "Zebras malucas ziguezagueiam pelo zoológico.",
-    "en": "Zany zebras zigzag through the zoo.",
-    "notes": ["/z/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "ef6b944421",
-    "pt": "Lagartos preguiçosos passam zunindo pelo zoológico.",
-    "en": "Lazy lizards zoom across the zoo.",
-    "notes": ["/z/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "fda7551f59",
-    "pt": "Abelhas ocupadas zumbem perto dos arbustos.",
-    "en": "Busy bees buzz by the bushes.",
-    "notes": ["/z/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "8cfd1b31ba",
-    "pt": "Sapatos brilhantes brilham na loja.",
-    "en": "Shiny shoes shine in the shop.",
-    "notes": ["/ʃ/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "9a468a809a",
-    "pt": "Tubarões afiados dividem conchas brilhantes.",
-    "en": "Sharp sharks share shiny shells.",
-    "notes": ["/ʃ/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "78401b0bab",
-    "pt": "Jack e Jill pularam de alegria.",
-    "en": "Jack and Jill jumped joyfully.",
-    "notes": ["/dʒ/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "83974da822",
-    "pt": "Gigantes alegres fazem malabarismo com laranjas suculentas.",
-    "en": "Jolly giants juggle juicy oranges.",
-    "notes": ["/dʒ/"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "66bd493a55",
-    "pt": "Eu costumo acordar por volta das sete da manhã.",
-    "en": "I usually wake up around seven in the morning.",
-    "notes": ["morning routine"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "b6a514bbcc",
-    "pt": "A primeira coisa que faço é beber um copo d'água e olhar o celular.",
-    "en": "The first thing I do is drink a glass of water and check my phone.",
-    "notes": ["morning routine"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "cf03a3ebdd",
-    "pt": "Depois disso, escovo os dentes e tomo banho.",
-    "en": "After that, I brush my teeth and take a shower.",
-    "notes": ["morning routine"],
-    "sources": ["spoken-english:speaking-practice-1"],
-    "audio": false
-  },
-  {
-    "id": "e7c7f243a2",
-    "pt": "Aí eu tomo café da manhã e começo o trabalho do dia.",
-    "en": "Then I have breakfast and start my work for the day.",
-    "notes": ["morning routine"],
-    "sources": ["spoken-english:speaking-practice-1"],
     "audio": false
   },
   {
@@ -1870,38 +1729,6 @@
     "audio": false
   },
   {
-    "id": "fae75183be",
-    "pt": "Em português, a gente separa as palavras em sílabas.",
-    "en": "In Portuguese, we split words into syllables.",
-    "notes": ["syllable", "sílaba"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "07dafdd652",
-    "pt": "A tônica é na segunda sílaba.",
-    "en": "The stress is on the second syllable.",
-    "notes": ["syllable", "sílaba"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "358b532d76",
-    "pt": "Pratiquei sete trava-línguas.",
-    "en": "I practiced seven tongue twisters.",
-    "notes": ["tongue twister", "trava-língua"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "5a64630fc6",
-    "pt": "Trava-línguas ajudam na pronúncia.",
-    "en": "Tongue twisters help with pronunciation.",
-    "notes": ["tongue twister", "trava-língua"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
     "id": "ed31a43e50",
     "pt": "Li o final do PDF.",
     "en": "I read the end of the PDF.",
@@ -1993,7 +1820,7 @@
     "id": "c45a36d8f6",
     "pt": "A daily é às nove e meia.",
     "en": "The standup is at nine thirty.",
-    "notes": ["half past eleven", "onze e meia (não \"eleven and a half\")"],
+    "notes": ["nine thirty", "nove e meia (hora + minuto, sem 'and')"],
     "sources": ["class:class-2026-11-25"],
     "audio": false
   },
@@ -2026,54 +1853,6 @@
     "pt": "Venho cometendo esse erro há um tempo.",
     "en": "I've been making this mistake for a while.",
     "notes": ["make a mistake", "cometer um erro (não \"have a mistake\") · make / made / made (irregular)"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "a8b56921f7",
-    "pt": "Vou parar o compartilhamento de tela agora.",
-    "en": "I'll stop screen sharing now.",
-    "notes": ["screen sharing", "compartilhamento de tela (screen, não skin)"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "6442927f59",
-    "pt": "O compartilhamento de tela não estava funcionando no meu notebook.",
-    "en": "Screen sharing wasn't working on my laptop.",
-    "notes": ["screen sharing", "compartilhamento de tela (screen, não skin)"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "c1b43ec09f",
-    "pt": "Halls é bom para a garganta.",
-    "en": "Halls is good for your throat.",
-    "notes": ["good for", "bom para (não \"good to\")"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "de4741c5d5",
-    "pt": "Caminhar é bom para a saúde.",
-    "en": "Walking is good for your health.",
-    "notes": ["good for", "bom para (não \"good to\")"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "86a1c520ed",
-    "pt": "Não mastigue a pastilha, deixa ela derreter na boca.",
-    "en": "Don't chew the lozenge, let it melt in your mouth.",
-    "notes": ["chew", "mastigar · chew / chewed / chewed"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "c400c2d538",
-    "pt": "Mastiguei a primeira, então peguei outra.",
-    "en": "I chewed the first one, so I took another.",
-    "notes": ["chew", "mastigar · chew / chewed / chewed"],
     "sources": ["class:class-2026-11-25"],
     "audio": false
   },
@@ -2142,14 +1921,6 @@
     "audio": false
   },
   {
-    "id": "09e7c8bb69",
-    "pt": "Estou contando com você para tirar a barba.",
-    "en": "I'm counting on you to shave your beard.",
-    "notes": ["count on", "contar com · count / counted / counted"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
     "id": "5492f52905",
     "pt": "Pode contar comigo para a migração.",
     "en": "You can count on me for the migration.",
@@ -2190,9 +1961,9 @@
     "audio": false
   },
   {
-    "id": "d4375dd9a0",
-    "pt": "Acho que me inspirei em você.",
-    "en": "I think I'm inspired by you.",
+    "id": "770e375de7",
+    "pt": "Eu me inspirei em você.",
+    "en": "I was inspired by you.",
     "notes": ["inspired by", "inspirado em (by, não in)"],
     "sources": ["class:class-2026-11-25"],
     "audio": false
@@ -2224,14 +1995,6 @@
       "make some changes",
       "fazer mudanças (não \"do some change\") · make / made / made (irregular)"
     ],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "ea6b6c14b6",
-    "pt": "Acho que você não precisa do ring light.",
-    "en": "I don't think you need the ring light.",
-    "notes": ["I don't think", "acho que não (a negação fica no think)"],
     "sources": ["class:class-2026-11-25"],
     "audio": false
   },
@@ -2340,38 +2103,6 @@
     "audio": false
   },
   {
-    "id": "3a98bf45cd",
-    "pt": "Você está deixando a barba crescer?",
-    "en": "Are you growing a beard?",
-    "notes": ["grow a beard", "deixar a barba crescer · grow / grew / grown (irregular)"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "d63c85be25",
-    "pt": "Vou tirar a barba amanhã.",
-    "en": "I'll shave my beard tomorrow.",
-    "notes": ["grow a beard", "deixar a barba crescer · grow / grew / grown (irregular)"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "aafb4b6894",
-    "pt": "É tipo uma onça-pintada da floresta amazônica.",
-    "en": "It's like a jaguar from the Amazon rainforest.",
-    "notes": ["jaguar", "onça-pintada"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
-    "id": "4c1889cd00",
-    "pt": "Onças-pintadas vivem na floresta amazônica.",
-    "en": "Jaguars live in the Amazon rainforest.",
-    "notes": ["jaguar", "onça-pintada"],
-    "sources": ["class:class-2026-11-25"],
-    "audio": false
-  },
-  {
     "id": "29b6a40162",
     "pt": "Combinado, terça às 11h30.",
     "en": "Agreed, Tuesday at 11:30.",
@@ -2397,7 +2128,7 @@
   },
   {
     "id": "4e6f26c897",
-    "pt": "Até agora, o serviço está estável.",
+    "pt": "Por enquanto, o serviço está estável.",
     "en": "As of now, the service is stable.",
     "notes": ["as of now", "por enquanto, até agora"],
     "sources": ["class:class-2026-11-25"],
@@ -2415,7 +2146,7 @@
     "id": "50c40e5bed",
     "pt": "A partir de agora, toda mudança passa pelo pipeline.",
     "en": "From now onwards, every change goes through the pipeline.",
-    "notes": ["from next week onwards", "a partir da semana que vem"],
+    "notes": ["from now onwards", "a partir de agora"],
     "sources": ["class:class-2026-11-25"],
     "audio": false
   }

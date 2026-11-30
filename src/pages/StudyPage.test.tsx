@@ -65,8 +65,8 @@ describe("review", () => {
 
   it("a lesson's study session uses only its cards", async () => {
     renderAt("/study?lesson=vocabulary-2");
-    expect(await screen.findByText("Decidi arriscar e me candidatar à vaga.")).toBeInTheDocument();
-    expect(screen.getByText(/9 new/)).toBeInTheDocument();
+    expect(await screen.findByText("Não percebi que já era meia-noite.")).toBeInTheDocument();
+    expect(screen.getByText(/2 new/)).toBeInTheDocument();
   });
 
   it("plays slowly (button or S) and says a tapped word alone, slowly", async () => {
