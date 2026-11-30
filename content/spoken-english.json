@@ -2,7 +2,6 @@
   "_comment": "Spoken English course (Vinayak K Ramachandran), published with the author's permission. What the PDFs cannot give reliably is curated here: the vocabulary exercises (three layouts), the story extras (blanks with their answers, discussion questions, vocabulary lists) and text fixes. Each vocabulary item becomes a card: pt is the prompt (our translation), en the course's example.",
   "stories": {
     "the-decision-that-changed-everything": {
-      "related": ["vocabulary-1", "vocabulary-2"],
       "blanks": [
         {
           "answer": "paused",
@@ -239,22 +238,26 @@
           "pt": "Eles cancelaram a reunião em cima da hora."
         },
         {
-          "term": "would (situation)",
+          "term": "would",
+          "definition": "Imagined situation: you lost your passport abroad. What would you do?",
           "en": "I would stay calm and check my bags carefully.",
           "pt": "Eu ficaria calmo e olharia minhas malas com cuidado."
         },
         {
-          "term": "would (situation)",
+          "term": "would",
+          "definition": "Imagined situation: you lost your passport abroad. What would you do?",
           "en": "Then I would go to the nearest police station and report the problem.",
           "pt": "Depois eu iria à delegacia mais próxima e registraria o problema."
         },
         {
-          "term": "would (situation)",
+          "term": "would",
+          "definition": "Imagined situation: you lost your passport abroad. What would you do?",
           "en": "After that, I would contact my country's embassy for help.",
           "pt": "Depois disso, eu entraria em contato com a embaixada do meu país para pedir ajuda."
         },
         {
-          "term": "would (situation)",
+          "term": "could",
+          "definition": "Imagined situation: you lost your passport abroad. What would you do?",
           "en": "They could guide me on how to get a temporary passport.",
           "pt": "Eles poderiam me orientar sobre como conseguir um passaporte temporário."
         }

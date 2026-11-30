@@ -162,22 +162,28 @@ export default function StudyPage() {
       </article>
 
       {revealed ? (
-        <div className="grades" role="group" aria-label="How did it go?">
-          {GRADES.map((g) => {
-            const ms = intervals.find((i) => i.grade === g.grade)?.ms;
-            return (
-              <button
-                key={g.label}
-                className={`grade grade--${g.label.toLowerCase()}`}
-                type="button"
-                onClick={() => answer(g.grade)}
-              >
-                <span className="grade__label">{g.label}</span>
-                <span className="grade__when">{ms !== undefined ? formatInterval(ms) : ""}</span>
-                <kbd>{g.key}</kbd>
-              </button>
-            );
-          })}
+        <div className="grading">
+          <p className="hint grades__hint">
+            Again: missed it, back soon · Hard: got it with effort · Good: got it · Easy: too easy, skip
+            ahead. The time is when the card comes back.
+          </p>
+          <div className="grades" role="group" aria-label="How did it go?">
+            {GRADES.map((g) => {
+              const ms = intervals.find((i) => i.grade === g.grade)?.ms;
+              return (
+                <button
+                  key={g.label}
+                  className={`grade grade--${g.label.toLowerCase()}`}
+                  type="button"
+                  onClick={() => answer(g.grade)}
+                >
+                  <span className="grade__label">{g.label}</span>
+                  <span className="grade__when">{ms !== undefined ? formatInterval(ms) : ""}</span>
+                  <kbd>{g.key}</kbd>
+                </button>
+              );
+            })}
+          </div>
         </div>
       ) : (
         <button className="btn btn--primary reveal-btn" type="button" onClick={show}>

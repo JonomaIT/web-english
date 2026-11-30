@@ -7,12 +7,17 @@ import { cardStatus, statusLabel } from "../study/status";
 
 type Filter = "all" | "mine" | "course" | "classes" | "no-audio";
 
+// "Recording pending" only once some cards have a recording: before that it would list every card.
+const RECORDED = cards.filter((c) => c.audio).length;
+
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "mine", label: "My sentences" },
   { id: "course", label: "Spoken English" },
   { id: "classes", label: "My classes" },
-  { id: "no-audio", label: "Recording pending" },
+  ...(RECORDED > 0 && RECORDED < cards.length
+    ? [{ id: "no-audio" as const, label: "Recording pending" }]
+    : []),
 ];
 
 const normalize = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -40,8 +45,8 @@ export default function CardsPage() {
         <span className="eyebrow">Cards</span>
         <h1 className="page-title">Every sentence</h1>
         <p className="lead">
-          {cards.length} cards. A card&apos;s recording is <code>public/audio/cards/&lt;id&gt;.mp3</code>; the
-          ones still pending are in <code>audio-todo.csv</code>.
+          {cards.length} cards. Search them, filter by where they come from, and tap the speaker to hear one
+          {RECORDED < cards.length ? " (your browser's voice until a recording exists)" : ""}.
         </p>
       </div>
 
@@ -80,7 +85,7 @@ export default function CardsPage() {
                 <p className="card-row__en">{c.en}</p>
                 <p className="card-row__meta mono">
                   {c.notes.length > 0 ? `${c.notes[0]} · ` : ""}
-                  {c.sources.map(sourceLabel).join(" · ")} · {c.id}
+                  {c.sources.map(sourceLabel).join(" · ")}
                 </p>
               </div>
               <div className="card-row__side">

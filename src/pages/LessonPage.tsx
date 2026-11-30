@@ -107,6 +107,10 @@ function Story({ lesson }: { lesson: Lesson }) {
             {all ? "Hide all" : "Reveal all"}
           </button>
         </div>
+      ) : !lesson.questions && !lesson.items ? (
+        <p className="hint">
+          Reading only: listen to the narration while you read along, then read the story aloud on your own.
+        </p>
       ) : null}
 
       <div className="reading">

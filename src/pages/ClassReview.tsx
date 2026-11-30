@@ -8,7 +8,8 @@ import type { Lesson, Mistake } from "../content/content";
 // Filter for the mistakes I keep making: they already have cards, so the class only alerts.
 const KNOWN = "again";
 
-function Mistakes({ mistakes, label }: { mistakes: Mistake[]; label: string }) {
+// `what` names what the practice button hides: the page has two lists of fixes.
+function Mistakes({ mistakes, label, what }: { mistakes: Mistake[]; label: string; what: string }) {
   const types = useMemo(
     () => [...new Set(mistakes.map((m) => m.type).filter(Boolean))] as string[],
     [mistakes],
@@ -49,7 +50,7 @@ function Mistakes({ mistakes, label }: { mistakes: Mistake[]; label: string }) {
           aria-pressed={hidden}
           onClick={() => setHidden(!hidden)}
         >
-          <Icon name="eye" /> {hidden ? "Show the fixes" : "Hide the fixes (practice)"}
+          <Icon name="eye" /> {hidden ? `Show the ${what}` : `Hide the ${what} (practice)`}
         </button>
       </div>
       <ol className="mistakes" role="list">
@@ -89,28 +90,46 @@ function Fix({ mistake: m, hidden }: { mistake: Mistake; hidden: boolean }) {
 }
 
 export function ClassReview({ lesson }: { lesson: Lesson }) {
+  // A long page: a menu to jump to each part of the class.
+  const sections = [
+    { id: "corrections", label: "Corrections", has: lesson.mistakes?.length },
+    { id: "reading", label: "Reading", has: lesson.reading?.length },
+    { id: "pronunciation", label: "Pronunciation", has: lesson.pronunciation?.length },
+    { id: "tips", label: "Tips", has: lesson.tips?.length },
+    { id: "cards", label: "Cards", has: lesson.items?.length },
+  ].filter((s) => s.has);
   return (
     <>
+      {sections.length > 1 ? (
+        <nav className="class-nav" aria-label="Sections of this class">
+          {sections.map((s) => (
+            <a key={s.id} href={`#class-${s.id}`}>
+              {s.label}
+            </a>
+          ))}
+        </nav>
+      ) : null}
+
       {lesson.note ? <p className="hint">{lesson.note}</p> : null}
 
       {lesson.mistakes && lesson.mistakes.length > 0 ? (
-        <section className="section section--tight">
+        <section id="class-corrections" className="section section--tight">
           <h2 className="section__title section__title--sm">
             What I said, and how to say it ({lesson.mistakes.length})
           </h2>
-          <Mistakes mistakes={lesson.mistakes} label="mistakes" />
+          <Mistakes mistakes={lesson.mistakes} label="mistakes" what="corrections" />
         </section>
       ) : null}
 
       {lesson.reading && lesson.reading.length > 0 ? (
-        <section className="section section--tight">
+        <section id="class-reading" className="section section--tight">
           <h2 className="section__title section__title--sm">Reading aloud ({lesson.reading.length})</h2>
-          <Mistakes mistakes={lesson.reading} label="reading" />
+          <Mistakes mistakes={lesson.reading} label="reading" what="reading fixes" />
         </section>
       ) : null}
 
       {lesson.pronunciation && lesson.pronunciation.length > 0 ? (
-        <section className="section section--tight">
+        <section id="class-pronunciation" className="section section--tight">
           <h2 className="section__title section__title--sm">Pronunciation</h2>
           <ul className="mistakes" role="list">
             {lesson.pronunciation.map((p) => (
@@ -141,7 +160,7 @@ export function ClassReview({ lesson }: { lesson: Lesson }) {
       ) : null}
 
       {lesson.tips && lesson.tips.length > 0 ? (
-        <section className="section section--tight">
+        <section id="class-tips" className="section section--tight">
           <h2 className="section__title section__title--sm">Teacher&apos;s tips</h2>
           <ul className="questions">
             {lesson.tips.map((t) => (
@@ -163,7 +182,7 @@ export function ClassReview({ lesson }: { lesson: Lesson }) {
       ) : null}
 
       {lesson.items && lesson.items.length > 0 ? (
-        <section className="section section--tight">
+        <section id="class-cards" className="section section--tight">
           <h2 className="section__title section__title--sm">The class&apos;s vocabulary, as cards</h2>
           <Items items={lesson.items} />
         </section>
