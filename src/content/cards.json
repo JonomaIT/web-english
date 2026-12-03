@@ -2149,5 +2149,112 @@
     "notes": ["from now onwards", "a partir de agora"],
     "sources": ["class:class-2026-11-25"],
     "audio": false
+  },
+  {
+    "id": "38c017640c",
+    "pt": "Esqueci que tínhamos aula às 11h30.",
+    "en": "It slipped my mind that we had class at 11:30.",
+    "notes": ["it slipped my mind", "esqueci, fugiu da cabeça"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "2b1e4b07b2",
+    "pt": "Ele é tão convencido que nunca admite quando está errado.",
+    "en": "He is so full of himself that he never admits when he is wrong.",
+    "notes": ["full of yourself", "convencido, arrogante (diferente de selfish = egoísta)"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "b36c21c195",
+    "pt": "Minha carreira teve muitas curvas, em vez de seguir uma trajetória linear.",
+    "en": "I have had a squiggly career rather than a straight career path.",
+    "notes": ["squiggly career", "carreira com curvas, não linear"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "32ec286b3b",
+    "pt": "A explicação foi insuficiente para a equipe entender o risco.",
+    "en": "The explanation was inadequate for the team to understand the risk.",
+    "notes": ["inadequate / adequate", "insuficiente · adequate = suficiente"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "8cc7156d91",
+    "pt": "Precisamos repensar completamente a arquitetura.",
+    "en": "We need a radical rethink of the architecture.",
+    "notes": ["radical rethink", "repensar por completo"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "6f2bf13567",
+    "pt": "Quando a primeira estratégia falhou, o time mudou rapidamente para outra.",
+    "en": "When the first strategy failed, the team quickly pivoted to a new one.",
+    "notes": ["pivot", "mudar de estratégia · pivot / pivoted / pivoted"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "15b892362c",
+    "pt": "Mesmo depois de todo o esforço, a meta continuou fora do meu alcance.",
+    "en": "Even after all that effort, the goal remained out of reach.",
+    "notes": ["out of reach", "fora do alcance"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "d0a5ec2798",
+    "pt": "Fiquei intrigado com a ideia e quis saber mais.",
+    "en": "I was intrigued by the idea and wanted to learn more.",
+    "notes": ["intrigued by", "intrigado com, curioso com"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "a489264bbd",
+    "pt": "Depois de rever as restrições, a Dinamarca saiu das opções para a viagem.",
+    "en": "After reviewing the constraints, Denmark was off the table for the trip.",
+    "notes": ["off the table", "fora das opções"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "fbcba67597",
+    "pt": "O prazo foi uma restrição que limitou nossas opções.",
+    "en": "The deadline was a constraint that limited our options.",
+    "notes": ["constraint", "restrição · verbo: constrain / constrained / constrained"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "6aacda1e3c",
+    "pt": "O vídeo foi tão cativante que prendeu minha atenção até o fim.",
+    "en": "The video was so captivating that it held my attention until the end.",
+    "notes": ["captivating", "cativante"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "a7afaa4cfa",
+    "pt": "O esforço da equipe não recebeu o reconhecimento que merecia.",
+    "en": "The team's effort went unacknowledged.",
+    "notes": ["unacknowledged", "sem reconhecimento"],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "b817fdeb2d",
+    "pt": "Ele foi egoísta e só pensou no que era melhor para ele.",
+    "en": "He was selfish and only thought about what was best for him.",
+    "notes": [
+      "selfish",
+      "egoísta, não considera as necessidades dos outros (diferente de full of yourself = convencido/arrogante)"
+    ],
+    "sources": ["class:class-2026-12-03"],
+    "audio": false
   }
 ]
