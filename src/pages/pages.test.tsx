@@ -25,22 +25,41 @@ describe("pages", () => {
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
   });
 
-  it("review: the streak, with a square for each day of the last year", async () => {
-    const at = (daysAgo: number) => new Date(Date.now() - daysAgo * 86_400_000).toISOString();
+  it("review: the week's goal first (5 cards make a day), the streak as a bonus, the year's graph", async () => {
+    const now = Date.now();
+    const answers = (n: number, at: string) =>
+      Array.from({ length: n }, (_, i) => ({ cardId: `c${i}`, rating: 3, at }));
     localStorage.setItem(
       KEY,
       JSON.stringify({
         ...emptyProgress(),
+        // 5 cards today count the day; 4 yesterday do not.
         log: [
-          { cardId: "a", rating: 3, at: at(1) },
-          { cardId: "b", rating: 3, at: at(2) },
+          ...answers(4, new Date(now - 86_400_000).toISOString()),
+          ...answers(5, new Date(now).toISOString()),
         ],
       }),
     );
     renderAt("/");
-    expect(await screen.findByRole("heading", { name: "Practice every day" })).toBeInTheDocument();
-    expect(screen.getByText("practice today to keep your 2 days in a row")).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: /Practice in the last year: 2 days/ })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "1/5 days this week" })).toBeInTheDocument();
+    expect(screen.getByText("today done · 1/5 days this week")).toBeInTheDocument();
+    expect(screen.getByText(/4 days to go/)).toBeInTheDocument();
+    expect(screen.getByText(/in a row/).textContent).toMatch(/^Bonus: 1 day in a row · longest 1 day/);
+    expect(
+      screen.getByRole("img", { name: /Practice in the last year: 1 day with 5 cards/ }),
+    ).toBeInTheDocument();
+  });
+
+  it("review: today short of 5 cards shows how many are left", async () => {
+    localStorage.setItem(
+      KEY,
+      JSON.stringify({
+        ...emptyProgress(),
+        log: [{ cardId: "a", rating: 3, at: new Date().toISOString() }],
+      }),
+    );
+    renderAt("/");
+    expect(await screen.findByText("1/5 cards today · 0/5 days this week")).toBeInTheDocument();
   });
 
   it("settings: the pace, the sign-in and the backup", async () => {

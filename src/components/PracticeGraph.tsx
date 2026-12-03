@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from "react";
-import { grid, type Cell, type Days } from "../progress/activity";
+import { DAY_GOAL, grid, metGoal, type Cell, type Days } from "../progress/activity";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const WEEKDAYS = ["", "Mon", "", "Wed", "", "Fri", ""];
@@ -9,7 +9,9 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 function label(cell: Cell) {
   const [y, m, d] = cell.day.split("-").map(Number);
   const date = `${MONTHS[m! - 1]} ${d}, ${y}`;
-  return cell.count > 0 ? `${plural(cell.count, "card")} on ${date}` : `No practice on ${date}`;
+  if (cell.count === 0) return `No practice on ${date}`;
+  const short = metGoal(cell.count) ? "" : ` (${DAY_GOAL} count the day)`;
+  return `${plural(cell.count, "card")} on ${date}${short}`;
 }
 
 /** A month's name over its first week, unless the next month's name comes too soon to fit. */
@@ -24,7 +26,8 @@ function monthLabels(columns: Cell[][]) {
   });
 }
 
-// GitHub's contribution graph, for practice: one square per day, greener with more cards answered.
+// GitHub's contribution graph, for practice: one square per day. A pale square is a day short of the
+// goal; from the goal on, greener with more cards answered.
 export function PracticeGraph({ days, now, summary }: { days: Days; now: Date; summary: string }) {
   const columns = useMemo(() => grid(days, now), [days, now]);
   const months = useMemo(() => monthLabels(columns), [columns]);
