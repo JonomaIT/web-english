@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { emptyProgress, type CardProgress } from "./store";
-import { mergeProgress, push, signIn, whoAmI } from "./sync";
+import { mergeProgress, pullActivity, push, signIn, whoAmI } from "./sync";
 
 const at = (iso: string): CardProgress => ({
   card: { dueAt: iso, lastReviewAt: iso } as never,
@@ -69,6 +69,22 @@ describe("API calls", () => {
     const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(body));
     const hex = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
     expect((sent?.headers as Record<string, string>)["x-amz-content-sha256"]).toBe(hex);
+  });
+
+  it("activity: asks for the days in this browser's time zone; null when not reachable", async () => {
+    let url = "";
+    vi.stubGlobal("fetch", async (u: string) => {
+      url = u;
+      return new Response('{"days":{"2026-12-03":4}}', { headers: { "content-type": "application/json" } });
+    });
+    expect(await pullActivity()).toEqual({ "2026-12-03": 4 });
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    expect(url).toBe(`/api/activity?tz=${encodeURIComponent(tz)}`);
+    vi.stubGlobal(
+      "fetch",
+      async () => new Response("<!doctype html>", { headers: { "content-type": "text/html" } }),
+    );
+    expect(await pullActivity()).toBeNull();
   });
 
   it("another device's later review: stale, not an error", async () => {

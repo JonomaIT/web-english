@@ -1,6 +1,7 @@
 // The progress table (deploy/data.hcl: progress, key user + card), through the low-level DynamoDB
 // client the Lambda runtime already ships. One item per card the person studied, holding its FSRS
-// state as JSON; one item per answer ("log#<when>#<card>"), kept for tuning FSRS later.
+// state as JSON; one item per answer ("log#<when>#<card>"), for the practice days (GET /api/activity)
+// and for tuning FSRS later.
 import {
   BatchWriteItemCommand,
   DynamoDBClient,
@@ -78,6 +79,31 @@ export function createStore({ table, client = new DynamoDBClient({}) }) {
         );
       }
       return true;
+    },
+
+    /** When each answer since `since` (ISO) was given: the log items' keys, oldest first. */
+    async answers(user, since) {
+      const at = [];
+      let start;
+      do {
+        const page = await client.send(
+          new QueryCommand({
+            TableName: table,
+            KeyConditionExpression: "#u = :u AND #c BETWEEN :from AND :to",
+            ExpressionAttributeNames: { "#u": "user", "#c": "card" },
+            ExpressionAttributeValues: {
+              ":u": { S: user },
+              ":from": { S: LOG + since },
+              ":to": { S: LOG + "~" },
+            },
+            ProjectionExpression: "#c",
+            ExclusiveStartKey: start,
+          }),
+        );
+        for (const item of page.Items ?? []) at.push(item.card.S.slice(LOG.length).split("#")[0]);
+        start = page.LastEvaluatedKey;
+      } while (start);
+      return at;
     },
   };
 }

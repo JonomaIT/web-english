@@ -13,8 +13,10 @@ Cloudflare  ── DNS, WAF
    │
 CloudFront  ── /*      → S3: the app, card audio, lessons (copy in the second region)
             └─ /api/*  → Lambda (api/): POST /api/login, /api/logout, GET /api/me,
-                            GET /api/progress, PUT /api/progress/<card>
+                            GET /api/progress, PUT /api/progress/<card>,
+                            GET /api/activity (answers per day, for the streak)
                             ├─ DynamoDB progress (deploy/data.hcl): user + card, the FSRS state
+                            │  and every answer (log#<when>#<card>)
                             └─ SSM <SECRETS_PATH>/login: the sign-in (SecureString)
 ```
 
@@ -23,6 +25,8 @@ CloudFront  ── /*      → S3: the app, card audio, lessons (copy in the sec
 | Runtime | `cloudfront` (`deploy/app.hcl`), with an `api` (pipelines `v2.9.0`)                        |
 | Data    | `deploy/data.hcl`: the `progress` table, given to the API as `TABLE_PROGRESS`              |
 | Deploy  | merge to `main` → `build-static`, then `deploy-app`: data, the site and its API, the files |
+
+The home page shows the streak: the days in a row with at least one card answered, and a graph of the last year with a square per day, as GitHub's contributions. The days come from the answers in this browser and, signed in, from every device's answers kept by the API.
 
 The site is public: anyone can study, and progress stays in their browser. Syncing it between devices needs the sign-in, one user and password. The password is never in the repo or the bundle: `npm run set-login` asks for it, hashes it (scrypt) and stores `{ user, passwordHash, sessionKey }` as an SSM SecureString under the app's secrets path, which the function reads at run time. A sign-in gives a session cookie (HttpOnly, Secure, SameSite=Strict, 30 days) signed with `sessionKey`; running `set-login` again changes the password and ends every session. Writes keep the latest review of a card: an older one from another device gets 409.
 

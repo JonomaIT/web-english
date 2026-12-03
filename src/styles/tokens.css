@@ -109,7 +109,6 @@
     var(--amber-400)
   );
   --brand-gradient-text: linear-gradient(90deg, var(--sky-400), var(--violet-500) 50%, var(--ember-500));
-  --emblem-tile: transparent; /* o emblema já tem o fundo do site */
   --focus: 0 0 0 2px var(--bg), 0 0 0 4px var(--sky-400);
 }
 
@@ -133,7 +132,6 @@
     --metric-3: var(--ember-600);
     --metric-4: #b4470c;
     --brand-gradient-text: linear-gradient(90deg, var(--blue-600), var(--violet-600) 50%, var(--ember-600));
-    --emblem-tile: var(--ink-950);
   }
 }
 
@@ -154,5 +152,4 @@
   --metric-3: var(--ember-600);
   --metric-4: #b4470c;
   --brand-gradient-text: linear-gradient(90deg, var(--blue-600), var(--violet-600) 50%, var(--ember-600));
-  --emblem-tile: var(--ink-950);
 }

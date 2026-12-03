@@ -43,9 +43,8 @@
   }
 }
 
-/* ---- emblema: no escuro some no fundo; no claro ganha um quadro escuro ---- */
+/* ---- emblema: fundo transparente, nos dois temas ---- */
 .emblem {
-  background: var(--emblem-tile);
   border-radius: 22%;
 }
 

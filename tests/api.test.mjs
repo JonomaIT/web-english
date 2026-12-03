@@ -70,15 +70,21 @@ describe("password and session", () => {
 
 function fakeStore() {
   const data = {};
+  const log = [];
   return {
     data,
+    log,
+    async answers(user, since) {
+      return log.filter((r) => r.user === user && r.at >= since).map((r) => r.at);
+    },
     async load(user) {
       return data[user] ?? {};
     },
-    async save(user, cardId, progress) {
+    async save(user, cardId, progress, review) {
       const current = data[user]?.[cardId];
       if (current && current.card.lastReviewAt > progress.card.lastReviewAt) return false;
       data[user] = { ...data[user], [cardId]: progress };
+      if (review) log.push({ user, at: review.at });
       return true;
     },
   };
@@ -94,7 +100,7 @@ const event = (method, path, { cookie, body } = {}) => ({
 });
 
 const handlerWith = (store = fakeStore(), credentials = async () => creds) =>
-  createHandler({ env: {}, store, credentials, sleep: async () => {} });
+  createHandler({ env: {}, store, credentials, sleep: async () => {}, now: () => NOW });
 
 async function signedIn(handler) {
   const res = await handler(event("POST", "/api/login", { body: { user: "joshuel", password: PASSWORD } }));
@@ -185,6 +191,45 @@ describe("progress API", () => {
     expect((await handler(event("DELETE", "/api/progress", { cookie }))).statusCode).toBe(404);
   });
 
+  it("activity: answers per day of the last year, in the time zone asked (UTC if unknown)", async () => {
+    const store = fakeStore();
+    store.log.push(
+      { user: "joshuel", at: "2026-11-09T02:00:00.000Z" }, // Nov 8, 23:00 in São Paulo
+      { user: "joshuel", at: "2026-11-09T12:00:00.000Z" },
+      { user: "joshuel", at: "2026-11-09T13:00:00.000Z" },
+      { user: "joshuel", at: "2025-01-01T12:00:00.000Z" }, // more than a year ago
+      { user: "someone", at: "2026-11-09T12:00:00.000Z" },
+    );
+    const handler = handlerWith(store);
+    const cookie = await signedIn(handler);
+    const get = async (query) => {
+      const res = await handler({
+        ...event("GET", "/api/activity", { cookie }),
+        ...(query ? { queryStringParameters: query } : {}),
+      });
+      return [res.statusCode, JSON.parse(res.body)];
+    };
+    expect(await get({ tz: "America/Sao_Paulo" })).toEqual([
+      200,
+      { days: { "2026-11-08": 1, "2026-11-09": 2 } },
+    ]);
+    expect(await get({ tz: "Not/AZone" })).toEqual([200, { days: { "2026-11-09": 3 } }]);
+    expect(await get()).toEqual([200, { days: { "2026-11-09": 3 } }]);
+    expect((await handler(event("GET", "/api/activity"))).statusCode).toBe(401);
+  });
+
+  it("an answer sent with a card is logged, and shows in the activity", async () => {
+    const store = fakeStore();
+    const handler = handlerWith(store);
+    const cookie = await signedIn(handler);
+    const at = "2026-11-09T12:00:00.000Z";
+    await handler(
+      event("PUT", "/api/progress/8856c7deed", { cookie, body: { ...card(at), review: { rating: 3, at } } }),
+    );
+    const res = await handler(event("GET", "/api/activity", { cookie }));
+    expect(JSON.parse(res.body)).toEqual({ days: { "2026-11-09": 1 } });
+  });
+
   it("sign-out clears the cookie", async () => {
     const res = await handlerWith()(event("POST", "/api/logout"));
     expect(res.cookies[0]).toMatch(/^session=; Path=\/api; Max-Age=0;/);
@@ -215,6 +260,20 @@ describe("DynamoDB store", () => {
     const cards = await createStore({ table: "t", client }).load("u");
     expect(Object.keys(cards)).toEqual(["aaaaaaaaaa", "bbbbbbbbbb"]);
     expect(sent[0].ExpressionAttributeValues[":p"].S).toBe("card#");
+  });
+
+  it("answers: only log items since the date, every page, the time from each key", async () => {
+    const pages = [
+      { Items: [{ card: { S: "log#2026-11-08T10:00:00.000Z#aaaaaaaaaa" } }], LastEvaluatedKey: { k: 1 } },
+      { Items: [{ card: { S: "log#2026-11-09T12:00:00.000Z#bbbbbbbbbb" } }] },
+    ];
+    const sent = [];
+    const client = { send: async (cmd) => (sent.push(cmd.input), pages.shift()) };
+    const at = await createStore({ table: "t", client }).answers("u", "2025-11-01T00:00:00.000Z");
+    expect(at).toEqual(["2026-11-08T10:00:00.000Z", "2026-11-09T12:00:00.000Z"]);
+    expect(sent[0].ExpressionAttributeValues[":from"].S).toBe("log#2025-11-01T00:00:00.000Z");
+    expect(sent[0].ExpressionAttributeValues[":to"].S).toBe("log#~");
+    expect(sent[1].ExclusiveStartKey).toEqual({ k: 1 });
   });
 });
 

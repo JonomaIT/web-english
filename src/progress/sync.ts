@@ -84,6 +84,13 @@ export async function pull(): Promise<Record<string, CardProgress> | null> {
   return res?.status === 200 ? (res.body.cards ?? {}) : null;
 }
 
+/** Answers per day of every device, in this browser's time zone; null when not reachable. */
+export async function pullActivity(): Promise<Record<string, number> | null> {
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const res = await api<{ days?: Record<string, number> }>(`/activity?tz=${encodeURIComponent(tz)}`);
+  return res?.status === 200 ? (res.body.days ?? {}) : null;
+}
+
 /** "saved", "stale" (another device saved a later review), or "failed" (try again later). */
 export async function push(
   cardId: string,

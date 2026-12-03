@@ -1,4 +1,5 @@
 import { createContext, useContext } from "react";
+import type { Days } from "../progress/activity";
 import type { Progress } from "../progress/store";
 import type { Sync } from "../progress/sync";
 import type { Grade, Scheduler } from "../srs/scheduler";
@@ -13,6 +14,8 @@ export const DEFAULT_SETTINGS: Settings = { newPerDay: 20, autoplay: true };
 export interface StudyValue {
   scheduler: Scheduler | null;
   progress: Progress;
+  /** Answers per day: this browser's log, with every device's when signed in. */
+  activity: Days;
   settings: Settings;
   setSettings: (settings: Settings) => void;
   review: (cardId: string, grade: Grade, now?: Date) => void;

@@ -7,6 +7,8 @@
 //   GET  /api/progress           every card studied: { cards: { <id>: { card, firstReviewAt } } }
 //   PUT  /api/progress/<card>    { card, firstReviewAt, review?: { rating, at } }; 409 if a later
 //                                review of the card is already stored (another device)
+//   GET  /api/activity?tz=<zone> answers per day in the last year, every device: { days: { <date>: n } },
+//                                the days in the given IANA time zone (UTC if missing or unknown)
 //
 // Environment: TABLE_PROGRESS (the data runner) and SECRETS_PATH (the platform).
 import {
@@ -40,6 +42,30 @@ function parseBody(event) {
   }
 }
 
+const ACTIVITY_DAYS = 380; // the graph shows 53 weeks
+
+/** A formatter of calendar days (YYYY-MM-DD) in the zone, or UTC when the zone is unknown. */
+function dayFormat(tz) {
+  const options = { year: "numeric", month: "2-digit", day: "2-digit" };
+  try {
+    return new Intl.DateTimeFormat("en-CA", { ...options, timeZone: tz || "UTC" });
+  } catch {
+    return new Intl.DateTimeFormat("en-CA", { ...options, timeZone: "UTC" });
+  }
+}
+
+export function countDays(answers, tz) {
+  const format = dayFormat(tz);
+  const days = {};
+  for (const at of answers) {
+    const when = new Date(at);
+    if (Number.isNaN(when.getTime())) continue;
+    const day = format.format(when);
+    days[day] = (days[day] ?? 0) + 1;
+  }
+  return days;
+}
+
 const validProgress = (p) =>
   p &&
   typeof p === "object" &&
@@ -52,6 +78,7 @@ export function createHandler({
   store,
   credentials,
   sleep = (ms) => new Promise((r) => setTimeout(r, ms)),
+  now = () => Date.now(),
 } = {}) {
   const progress = store ?? createStore({ table: env.TABLE_PROGRESS });
   const login = credentials ?? createCredentials({ path: env.SECRETS_PATH });
@@ -79,6 +106,11 @@ export function createHandler({
     if (method === "GET" && path === "/api/me") return json(200, { user: who.user });
     if (method === "GET" && path === "/api/progress")
       return json(200, { cards: await progress.load(who.user) });
+    if (method === "GET" && path === "/api/activity") {
+      const since = new Date(now() - ACTIVITY_DAYS * 86_400_000).toISOString();
+      const tz = event.queryStringParameters?.tz;
+      return json(200, { days: countDays(await progress.answers(who.user, since), tz) });
+    }
 
     const m = path.match(/^\/api\/progress\/([^/]+)$/);
     if (m && method === "PUT") {

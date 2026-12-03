@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routes } from "../app/router";
 import { StudyProvider } from "../app/study";
 import { cards, lessonBySlug } from "../content/content";
+import { emptyProgress, KEY } from "../progress/store";
 
 function renderAt(path: string) {
   const router = createMemoryRouter(routes, { initialEntries: [path] });
@@ -22,6 +23,24 @@ describe("pages", () => {
     expect(await screen.findByRole("link", { name: /start review/i })).toBeInTheDocument();
     expect(screen.queryByLabelText("New cards per day")).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
+  });
+
+  it("review: the streak, with a square for each day of the last year", async () => {
+    const at = (daysAgo: number) => new Date(Date.now() - daysAgo * 86_400_000).toISOString();
+    localStorage.setItem(
+      KEY,
+      JSON.stringify({
+        ...emptyProgress(),
+        log: [
+          { cardId: "a", rating: 3, at: at(1) },
+          { cardId: "b", rating: 3, at: at(2) },
+        ],
+      }),
+    );
+    renderAt("/");
+    expect(await screen.findByRole("heading", { name: "Practice every day" })).toBeInTheDocument();
+    expect(screen.getByText("practice today to keep your 2 days in a row")).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: /Practice in the last year: 2 days/ })).toBeInTheDocument();
   });
 
   it("settings: the pace, the sign-in and the backup", async () => {
