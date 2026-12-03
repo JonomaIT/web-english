@@ -2,11 +2,13 @@
 // one new FSRS state for the card, saved in this browser right away and, signed in, sent to the
 // progress API (sync.ts).
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { daysFromLog, mergeDays, type Days } from "../progress/activity";
 import { loadProgress, recordReview, saveProgress, type Progress } from "../progress/store";
 import {
   loadOutbox,
   mergeProgress,
   pull,
+  pullActivity,
   push,
   saveOutbox,
   signIn as apiSignIn,
@@ -33,6 +35,7 @@ export function StudyProvider({ children }: { children: ReactNode }) {
   const [progress, setProgress] = useState<Progress>(() => loadProgress());
   const [settings, setSettings] = usePersistentState<Settings>("english.settings", DEFAULT_SETTINGS);
   const [sync, setSync] = useState<Sync>({ kind: "checking" });
+  const [remoteDays, setRemoteDays] = useState<Days>({});
   const progressRef = useRef(progress);
   const signedIn = useRef<string | null>(null);
   const flushing = useRef(false);
@@ -83,8 +86,9 @@ export function StudyProvider({ children }: { children: ReactNode }) {
         setSync({ kind: "signed-out" });
         return;
       }
-      const remote = await pull();
+      const [remote, days] = await Promise.all([pull(), pullActivity()]);
       if (!alive()) return;
+      if (days) setRemoteDays(days);
       if (remote) {
         const { merged, toPush } = mergeProgress(progressRef.current, remote);
         saveProgress(merged);
@@ -124,6 +128,7 @@ export function StudyProvider({ children }: { children: ReactNode }) {
     await apiSignOut();
     signedIn.current = null;
     saveOutbox([]);
+    setRemoteDays({});
     setSync({ kind: "signed-out" });
   }, []);
 
@@ -174,10 +179,16 @@ export function StudyProvider({ children }: { children: ReactNode }) {
     setProgress(next);
   }, []);
 
+  const activity = useMemo(
+    () => mergeDays(daysFromLog(progress.log), remoteDays),
+    [progress.log, remoteDays],
+  );
+
   const value = useMemo(
     () => ({
       scheduler,
       progress,
+      activity,
       settings,
       setSettings,
       review,
@@ -187,7 +198,19 @@ export function StudyProvider({ children }: { children: ReactNode }) {
       signIn,
       signOut,
     }),
-    [scheduler, progress, settings, setSettings, review, preview, replaceProgress, sync, signIn, signOut],
+    [
+      scheduler,
+      progress,
+      activity,
+      settings,
+      setSettings,
+      review,
+      preview,
+      replaceProgress,
+      sync,
+      signIn,
+      signOut,
+    ],
   );
   return <StudyContext.Provider value={value}>{children}</StudyContext.Provider>;
 }

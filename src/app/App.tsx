@@ -28,7 +28,13 @@ export default function App() {
       <header className="site-header">
         <div className="container site-header__bar">
           <NavLink className="brand" to="/" aria-label="English, home">
-            <img src="/img/emblem-96.webp" width="32" height="32" alt="" />
+            <img
+              src="/img/emblem-mark-32.webp"
+              srcSet="/img/emblem-mark-32.webp 1x, /img/emblem-mark-64.webp 2x, /img/emblem-mark-96.webp 3x"
+              width="32"
+              height="32"
+              alt=""
+            />
             <span className="brand__name">English</span>
           </NavLink>
           <nav className="nav" aria-label="Sections">

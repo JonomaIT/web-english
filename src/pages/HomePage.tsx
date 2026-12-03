@@ -1,15 +1,32 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router";
 import { useStudy } from "../app/studyContext";
+import { PracticeGraph } from "../components/PracticeGraph";
 import { cards, lessons } from "../content/content";
+import { DAY_GOAL, WEEK_GOAL, streakOf, weekOf, type Week } from "../progress/activity";
 import { formatInterval } from "../srs/scheduler";
 import { buildQueue, newIntroducedToday } from "../study/queue";
 
 const ALL_IDS = cards.map((c) => c.id);
+const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-// Today's review. Settings, the sign-in and the backup are on their own page (/settings).
+const days = (n: number) => `${n} day${n === 1 ? "" : "s"}`;
+
+function goalStatus(week: Week, doneToday: boolean) {
+  const today = doneToday ? "today done" : `${Math.min(week.todayCount, DAY_GOAL)}/${DAY_GOAL} cards today`;
+  return `${today} · ${week.done}/${WEEK_GOAL} days this week`;
+}
+
+function weekHint(week: Week) {
+  const left = WEEK_GOAL - week.done;
+  if (left <= 0) return "Week goal met. Anything more is a bonus.";
+  return `${days(left)} to go. A day counts with ${DAY_GOAL} cards answered, about 5 minutes.`;
+}
+
+// Today's review and the week's goal (5 days of 5 cards), with the streak as a bonus. Settings, the
+// sign-in and the backup are on their own page (/settings).
 export default function HomePage() {
-  const { progress, settings } = useStudy();
+  const { progress, activity, settings } = useStudy();
   const [now] = useState(() => new Date());
 
   const queue = useMemo(
@@ -17,16 +34,15 @@ export default function HomePage() {
     [progress, now, settings.newPerDay],
   );
   const studied = Object.keys(progress.cards).length;
-  const reviewsToday = progress.log.filter(
-    (r) => new Date(r.at).toDateString() === now.toDateString(),
-  ).length;
+  const week = useMemo(() => weekOf(activity, now), [activity, now]);
+  const streak = useMemo(() => streakOf(activity, now), [activity, now]);
   const toStudy = queue.due + queue.newLeft;
 
   return (
     <>
       <section className="hero">
-        <span className="status">
-          {reviewsToday > 0 ? `${reviewsToday} reviews today` : "ready when you are"}
+        <span className={`status${streak.doneToday ? "" : " status--warn"}`}>
+          {goalStatus(week, streak.doneToday)}
         </span>
         <h1 className="page-title">
           Say it in <span className="gradient-text">English</span>.
@@ -74,6 +90,43 @@ export default function HomePage() {
           </p>
           <p className="stat__label">cards studied</p>
         </div>
+      </section>
+
+      <section className="section" aria-labelledby="week-title">
+        <div className="section__head">
+          <span className="eyebrow">This week</span>
+          <h2 className="section__title" id="week-title">
+            <span className="week-goal__count">
+              {week.done}/{WEEK_GOAL}
+            </span>{" "}
+            days this week
+          </h2>
+          <p className="hint">{weekHint(week)}</p>
+        </div>
+        <ol className="week-days" aria-label="This week, Sunday to Saturday">
+          {week.days.map((d, i) => (
+            <li
+              key={d.day}
+              className={`week-day${d.done ? " week-day--done" : ""}${d.today ? " week-day--today" : ""}${d.future ? " week-day--future" : ""}`}
+            >
+              <span className="week-day__name">{WEEKDAYS[i]}</span>
+              <span className="week-day__mark" aria-hidden="true" />
+              <span className="week-day__count mono">
+                {d.future ? "" : d.done ? "done" : `${d.count}/${DAY_GOAL}`}
+              </span>
+            </li>
+          ))}
+        </ol>
+        <p className="streak-line">
+          Bonus: <strong className="streak-line__value">{days(streak.current)}</strong> in a row
+          {streak.current > 0 && !streak.doneToday ? " (today still open)" : ""} · longest{" "}
+          {days(streak.longest)} · {days(streak.activeDays)} in the last year
+        </p>
+        <PracticeGraph
+          days={activity}
+          now={now}
+          summary={`Practice in the last year: ${days(streak.activeDays)} with ${DAY_GOAL} cards or more, the longest streak ${days(streak.longest)}.`}
+        />
       </section>
 
       <section className="section">

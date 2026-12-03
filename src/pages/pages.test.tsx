@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routes } from "../app/router";
 import { StudyProvider } from "../app/study";
 import { cards, lessonBySlug } from "../content/content";
+import { emptyProgress, KEY } from "../progress/store";
 
 function renderAt(path: string) {
   const router = createMemoryRouter(routes, { initialEntries: [path] });
@@ -22,6 +23,43 @@ describe("pages", () => {
     expect(await screen.findByRole("link", { name: /start review/i })).toBeInTheDocument();
     expect(screen.queryByLabelText("New cards per day")).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
+  });
+
+  it("review: the week's goal first (5 cards make a day), the streak as a bonus, the year's graph", async () => {
+    const now = Date.now();
+    const answers = (n: number, at: string) =>
+      Array.from({ length: n }, (_, i) => ({ cardId: `c${i}`, rating: 3, at }));
+    localStorage.setItem(
+      KEY,
+      JSON.stringify({
+        ...emptyProgress(),
+        // 5 cards today count the day; 4 yesterday do not.
+        log: [
+          ...answers(4, new Date(now - 86_400_000).toISOString()),
+          ...answers(5, new Date(now).toISOString()),
+        ],
+      }),
+    );
+    renderAt("/");
+    expect(await screen.findByRole("heading", { name: "1/5 days this week" })).toBeInTheDocument();
+    expect(screen.getByText("today done · 1/5 days this week")).toBeInTheDocument();
+    expect(screen.getByText(/4 days to go/)).toBeInTheDocument();
+    expect(screen.getByText(/in a row/).textContent).toMatch(/^Bonus: 1 day in a row · longest 1 day/);
+    expect(
+      screen.getByRole("img", { name: /Practice in the last year: 1 day with 5 cards/ }),
+    ).toBeInTheDocument();
+  });
+
+  it("review: today short of 5 cards shows how many are left", async () => {
+    localStorage.setItem(
+      KEY,
+      JSON.stringify({
+        ...emptyProgress(),
+        log: [{ cardId: "a", rating: 3, at: new Date().toISOString() }],
+      }),
+    );
+    renderAt("/");
+    expect(await screen.findByText("1/5 cards today · 0/5 days this week")).toBeInTheDocument();
   });
 
   it("settings: the pace, the sign-in and the backup", async () => {
