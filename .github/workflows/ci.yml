@@ -33,7 +33,7 @@ jobs:
     if: >-
       !cancelled() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' &&
       (needs.site.result == 'success' || inputs.destroy)
-    uses: JonomaIT/pipelines/.github/workflows/deploy-app.yml@v2.13.2
+    uses: JonomaIT/pipelines/.github/workflows/deploy-app.yml@v2.13.3
     with:
       environment: production
       destroy: ${{ inputs.destroy || false }}
