@@ -26,7 +26,7 @@ permissions:
 jobs:
   site:
     if: ${{ !inputs.destroy }}
-    uses: JonomaIT/pipelines/.github/workflows/build-static.yml@v2.13.2
+    uses: JonomaIT/pipelines/.github/workflows/build-static.yml@v2.13.3
 
   deploy:
     needs: site
