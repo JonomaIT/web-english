@@ -81,6 +81,17 @@ describe("the videos' content", () => {
     }
   });
 
+  it("the parts are in order and each starts with a line of the transcript", () => {
+    for (const v of videos) {
+      const starts = (v.transcript ?? []).map((l) => Math.floor(l.start));
+      const sections = v.sections ?? [];
+      sections.forEach((s, i) => {
+        expect(starts, `${v.slug}: ${s.title}`).toContain(s.start);
+        if (i > 0) expect(s.start, `${v.slug}: ${s.title}`).toBeGreaterThan(sections[i - 1]!.start);
+      });
+    }
+  });
+
   it("every expression is found in the transcript and has its Portuguese", () => {
     for (const v of videos) {
       const text = (v.transcript ?? []).map((l) => l.text.toLowerCase()).join(" ");

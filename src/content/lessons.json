@@ -405,7 +405,7 @@
         "cardId": "b61c9a9a9a"
       }
     ],
-    "pdf": "/lessons/speaking-practice-1/speaking-practice-1.pdf"
+    "pdf": null
   },
   {
     "slug": "class-2026-12-03",
@@ -1503,18 +1503,33 @@
     "sections": [
       {
         "start": 13,
-        "title": "Duas amigas e uma carreira \"squiggly\"",
-        "summary": "Elas esperavam subir rápido na escada, mas o próximo cargo nem sempre era atraente. A carreira passou a ter curvas: \"squiggly\"."
+        "title": "Duas amigas e a escada",
+        "summary": "Elas queriam subir rápido na carreira, de cargo em cargo, mas o próximo passo nem sempre era atraente. A carreira passou a ter curvas: \"squiggly\"."
+      },
+      {
+        "start": 82,
+        "title": "Carreiras com curvas, na prática",
+        "summary": "O que é uma carreira \"squiggly\": cheia de incerteza e de possibilidades. Os exemplos das duas e a reação das pessoas à ideia."
       },
       {
         "start": 156,
         "title": "O legado da escada",
-        "summary": "Por que o modelo antigo de escada limita o aprendizado e as oportunidades, e não combina com o trabalho de hoje."
+        "summary": "A escada ainda está em toda parte: na pergunta da entrevista, em quem não quer ser promovido e no aprendizado liberado pelo cargo."
+      },
+      {
+        "start": 187,
+        "title": "Um modelo de outra época",
+        "summary": "A escada nasceu no início dos anos 1900, num mundo de conformidade e controle. Hoje ela limita o aprendizado e as oportunidades."
       },
       {
         "start": 251,
         "title": "Cada um cuida do próprio aprendizado",
-        "summary": "Aprender não depende mais do cargo nem de um departamento. Exemplo da MVF: colegas aprendendo uns com os outros."
+        "summary": "Você monta o seu currículo de estudo: palestras, livros, podcasts. Ninguém tem o monopólio do saber."
+      },
+      {
+        "start": 298,
+        "title": "Aprender uns com os outros",
+        "summary": "O exemplo da MVF: funcionários sorteados em pares para aprender uns com os outros, sem barreiras de cargo."
       },
       {
         "start": 327,
@@ -3453,6 +3468,111 @@
         "en": "I want to step off the traditional ladder and build my own career path.",
         "pt": "Quero sair do caminho tradicional e construir minha própria carreira.",
         "cardId": "d0f9ffdf6d"
+      },
+      {
+        "term": "intimidating",
+        "definition": "intimidador, que assusta um pouco",
+        "en": "The first on-call shift can be intimidating, but the runbook helps.",
+        "pt": "O primeiro plantão pode ser intimidador, mas o runbook ajuda.",
+        "cardId": "683bbc1395"
+      },
+      {
+        "term": "aspirations",
+        "definition": "aspirações: o que a pessoa quer alcançar",
+        "en": "In my one-on-one, I talked about my aspirations for next year.",
+        "pt": "Na minha reunião individual, falei das minhas aspirações para o próximo ano.",
+        "cardId": "fe4c8c03ff"
+      },
+      {
+        "term": "conformity",
+        "definition": "conformidade: seguir o padrão do grupo sem questionar",
+        "en": "Too much conformity in code reviews can block new ideas.",
+        "pt": "Conformidade demais nas revisões de código pode bloquear ideias novas.",
+        "cardId": "93f73fc567"
+      },
+      {
+        "term": "unrecognizable",
+        "definition": "irreconhecível, de tão mudado",
+        "en": "After the migration, our old pipeline was unrecognizable.",
+        "pt": "Depois da migração, nosso pipeline antigo ficou irreconhecível.",
+        "cardId": "20ba270c3a"
+      },
+      {
+        "term": "redundant",
+        "definition": "desnecessário, que perdeu a utilidade (em infra, também \"redundante\", de reserva)",
+        "en": "Once we automated the deploy, the manual checklist became redundant.",
+        "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+        "cardId": "559918602b"
+      },
+      {
+        "term": "curate",
+        "definition": "selecionar e organizar com cuidado",
+        "en": "I curate a short list of AWS articles for the team every week.",
+        "pt": "Toda semana eu seleciono uma lista curta de artigos da AWS para o time.",
+        "cardId": "2ed1689991"
+      },
+      {
+        "term": "have a monopoly on",
+        "definition": "ter o monopólio de, ser o único que tem; a monopoly on wisdom = ser o único que sabe",
+        "en": "Senior engineers don't have a monopoly on good ideas.",
+        "pt": "Os engenheiros seniores não têm o monopólio das boas ideias.",
+        "cardId": "1300988724"
+      },
+      {
+        "term": "blind-match",
+        "definition": "formar pares às cegas, sem escolher quem",
+        "en": "The mentoring program blind-matches developers from different teams.",
+        "pt": "O programa de mentoria forma pares às cegas entre desenvolvedores de times diferentes.",
+        "cardId": "de956e90da"
+      },
+      {
+        "term": "progression",
+        "definition": "progressão, avanço (na carreira)",
+        "en": "For me, career progression means learning new skills, not only getting a new title.",
+        "pt": "Para mim, progressão de carreira é aprender coisas novas, não só ganhar um cargo novo.",
+        "cardId": "612ae7bd03"
+      },
+      {
+        "term": "resilience",
+        "definition": "resiliência: capacidade de se recuperar e se adaptar",
+        "en": "Learning different tools gave me resilience when my team was reorganized.",
+        "pt": "Aprender ferramentas diferentes me deu resiliência quando meu time foi reorganizado.",
+        "cardId": "d47affd194"
+      },
+      {
+        "term": "discount (an idea)",
+        "definition": "descartar, não levar a sério (uma ideia)",
+        "en": "Don't discount the intern's suggestion just because it's simple.",
+        "pt": "Não descarte a sugestão do estagiário só porque ela é simples.",
+        "cardId": "65cb5a8eb6"
+      },
+      {
+        "term": "embrace",
+        "definition": "acolher, aceitar de bom grado",
+        "en": "The whole team embraced the new on-call rotation.",
+        "pt": "O time todo aceitou de bom grado o novo rodízio de plantão.",
+        "cardId": "26d7c6e21b"
+      },
+      {
+        "term": "uniqueness",
+        "definition": "singularidade, o que torna alguém único",
+        "en": "A good manager values each person's uniqueness.",
+        "pt": "Um bom gestor valoriza a singularidade de cada pessoa.",
+        "cardId": "cdf1acba20"
+      },
+      {
+        "term": "advocate",
+        "definition": "defensor de uma ideia (como verbo: defender)",
+        "en": "I became an advocate for infrastructure as code at my company.",
+        "pt": "Virei defensor de infraestrutura como código na minha empresa.",
+        "cardId": "f26e0cbff2"
+      },
+      {
+        "term": "adaptable",
+        "definition": "adaptável, que se ajusta às mudanças",
+        "en": "We need adaptable engineers who can move between cloud and on-premises work.",
+        "pt": "Precisamos de engenheiros adaptáveis, que transitem entre a nuvem e o ambiente local.",
+        "cardId": "c60ca2a7df"
       }
     ]
   }

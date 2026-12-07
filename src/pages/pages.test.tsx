@@ -124,7 +124,8 @@ describe("pages", () => {
 
     await user.click(screen.getByRole("button", { name: /hide transcript/i }));
     expect(screen.getByText(/Transcript hidden/)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /study these 12 cards/i })).toBeInTheDocument();
+    expect(screen.getByText("Aprender uns com os outros")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /study these 27 cards/i })).toBeInTheDocument();
   });
 
   it("classes: a menu to each part, and each practice button names what it hides", async () => {

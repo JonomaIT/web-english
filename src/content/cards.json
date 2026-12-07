@@ -2355,5 +2355,131 @@
     "notes": ["step off the ladder", "sair do caminho tradicional de promoções"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
+  },
+  {
+    "id": "683bbc1395",
+    "pt": "O primeiro plantão pode ser intimidador, mas o runbook ajuda.",
+    "en": "The first on-call shift can be intimidating, but the runbook helps.",
+    "notes": ["intimidating", "intimidador, que assusta um pouco"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "fe4c8c03ff",
+    "pt": "Na minha reunião individual, falei das minhas aspirações para o próximo ano.",
+    "en": "In my one-on-one, I talked about my aspirations for next year.",
+    "notes": ["aspirations", "aspirações: o que a pessoa quer alcançar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "93f73fc567",
+    "pt": "Conformidade demais nas revisões de código pode bloquear ideias novas.",
+    "en": "Too much conformity in code reviews can block new ideas.",
+    "notes": ["conformity", "conformidade: seguir o padrão do grupo sem questionar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "20ba270c3a",
+    "pt": "Depois da migração, nosso pipeline antigo ficou irreconhecível.",
+    "en": "After the migration, our old pipeline was unrecognizable.",
+    "notes": ["unrecognizable", "irreconhecível, de tão mudado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "559918602b",
+    "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+    "en": "Once we automated the deploy, the manual checklist became redundant.",
+    "notes": [
+      "redundant",
+      "desnecessário, que perdeu a utilidade (em infra, também \"redundante\", de reserva)"
+    ],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "2ed1689991",
+    "pt": "Toda semana eu seleciono uma lista curta de artigos da AWS para o time.",
+    "en": "I curate a short list of AWS articles for the team every week.",
+    "notes": ["curate", "selecionar e organizar com cuidado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "1300988724",
+    "pt": "Os engenheiros seniores não têm o monopólio das boas ideias.",
+    "en": "Senior engineers don't have a monopoly on good ideas.",
+    "notes": [
+      "have a monopoly on",
+      "ter o monopólio de, ser o único que tem; a monopoly on wisdom = ser o único que sabe"
+    ],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "de956e90da",
+    "pt": "O programa de mentoria forma pares às cegas entre desenvolvedores de times diferentes.",
+    "en": "The mentoring program blind-matches developers from different teams.",
+    "notes": ["blind-match", "formar pares às cegas, sem escolher quem"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "612ae7bd03",
+    "pt": "Para mim, progressão de carreira é aprender coisas novas, não só ganhar um cargo novo.",
+    "en": "For me, career progression means learning new skills, not only getting a new title.",
+    "notes": ["progression", "progressão, avanço (na carreira)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d47affd194",
+    "pt": "Aprender ferramentas diferentes me deu resiliência quando meu time foi reorganizado.",
+    "en": "Learning different tools gave me resilience when my team was reorganized.",
+    "notes": ["resilience", "resiliência: capacidade de se recuperar e se adaptar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "65cb5a8eb6",
+    "pt": "Não descarte a sugestão do estagiário só porque ela é simples.",
+    "en": "Don't discount the intern's suggestion just because it's simple.",
+    "notes": ["discount (an idea)", "descartar, não levar a sério (uma ideia)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "26d7c6e21b",
+    "pt": "O time todo aceitou de bom grado o novo rodízio de plantão.",
+    "en": "The whole team embraced the new on-call rotation.",
+    "notes": ["embrace", "acolher, aceitar de bom grado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "cdf1acba20",
+    "pt": "Um bom gestor valoriza a singularidade de cada pessoa.",
+    "en": "A good manager values each person's uniqueness.",
+    "notes": ["uniqueness", "singularidade, o que torna alguém único"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "f26e0cbff2",
+    "pt": "Virei defensor de infraestrutura como código na minha empresa.",
+    "en": "I became an advocate for infrastructure as code at my company.",
+    "notes": ["advocate", "defensor de uma ideia (como verbo: defender)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "c60ca2a7df",
+    "pt": "Precisamos de engenheiros adaptáveis, que transitem entre a nuvem e o ambiente local.",
+    "en": "We need adaptable engineers who can move between cloud and on-premises work.",
+    "notes": ["adaptable", "adaptável, que se ajusta às mudanças"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
   }
 ]
