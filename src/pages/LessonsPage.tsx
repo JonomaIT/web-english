@@ -10,11 +10,13 @@ function meta(l: Lesson): string {
   const extras = [
     l.blanks ? `${l.blanks.length} blanks` : null,
     l.items ? `${l.items.length} expressions` : null,
-    l.questions ? `${l.questions.length} questions` : null,
+    l.questions ? `${l.questions.length} question${l.questions.length === 1 ? "" : "s"}` : null,
   ].filter(Boolean);
   // A story with nothing to do but read (and listen): say so, as the home page does.
   if (extras.length === 0) extras.push("reading only");
-  return [`${l.audio?.length ?? 0} audio`, ...extras, "PDF"].join(" · ");
+  // A story in our own words has no recording and no PDF: say only what there is.
+  const audio = l.audio?.length ? [`${l.audio.length} audio`] : [];
+  return [...audio, ...extras, ...(l.pdf ? ["PDF"] : [])].join(" · ");
 }
 
 export default function LessonsPage() {

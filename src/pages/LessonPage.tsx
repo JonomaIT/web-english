@@ -200,6 +200,7 @@ function LessonView({ lesson }: { lesson: Lesson }) {
         <span className="eyebrow">{EYEBROW[lesson.kind]}</span>
         <h1 className="page-title">{lesson.title}</h1>
         {lesson.speakers ? <p className="hint">{lesson.speakers}</p> : null}
+        {lesson.credit ? <p className="hint">{lesson.credit}</p> : null}
         <div className="actions">
           {lesson.items && lesson.items.length > 0 ? (
             <Link className="btn btn--primary" to={`/study?lesson=${lesson.slug}`}>
