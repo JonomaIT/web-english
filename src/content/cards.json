@@ -2256,5 +2256,104 @@
     ],
     "sources": ["class:class-2026-12-03"],
     "audio": false
+  },
+  {
+    "id": "acd80b1f63",
+    "pt": "Apesar das nossas diferenças, viramos amigos improváveis.",
+    "en": "Despite our differences, we made for unlikely friends.",
+    "notes": [
+      "make for (unlikely friends)",
+      "formar, ser; unlikely friends = amigos que não pareciam combinar"
+    ],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "79d59c7dd4",
+    "pt": "No começo, eu queria subir na carreira o mais rápido possível.",
+    "en": "At first, I wanted to climb the career ladder as quickly as possible.",
+    "notes": ["climb the career ladder", "subir na hierarquia, de cargo em cargo"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "418da48ad1",
+    "pt": "Eu estava muito concentrado nas posições que ocupava.",
+    "en": "I was preoccupied with the positions I held.",
+    "notes": ["preoccupied with", "muito preocupado ou absorvido por algo (o vídeo usa \"preoccupied by\")"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "68fc36bf71",
+    "pt": "O próximo passo óbvio nem sempre parecia atraente.",
+    "en": "The obvious next step wasn't always appealing.",
+    "notes": ["appealing", "atraente, interessante"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "cdd6974614",
+    "pt": "Minha carreira parecia estar no rumo certo, mas eu não estava satisfeito.",
+    "en": "My career seemed to be on track, but I wasn't satisfied.",
+    "notes": ["on track", "no caminho ou no plano esperado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "8a25b85be3",
+    "pt": "A escada corporativa estava me impedindo de explorar outras opções.",
+    "en": "The corporate ladder was holding me back from exploring other options.",
+    "notes": ["hold someone back", "impedir alguém de avançar · hold / held / held"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "125c39858b",
+    "pt": "Essa ideia pegou rápido entre as pessoas do time.",
+    "en": "The idea quickly stuck with people on the team.",
+    "notes": ["an idea sticks", "uma ideia pega, fica na memória · stick / stuck / stuck"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "9af754bca5",
+    "pt": "Não quero ser promovido só porque fiz um bom trabalho.",
+    "en": "I don't want to be promoted just because I did a great job.",
+    "notes": ["be promoted", "ser promovido; ir bem não quer dizer querer subir de cargo"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "18a1284828",
+    "pt": "Nem todo mundo aprende da mesma maneira.",
+    "en": "Learning isn't one-size-fits-all.",
+    "notes": ["one-size-fits-all", "igual para todos, uma solução única"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d9e18fec95",
+    "pt": "Precisamos aproveitar as oportunidades que aparecem.",
+    "en": "We need to be open to the opportunities that come our way.",
+    "notes": ["come someone's way", "aparecer, surgir para alguém"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "50f282d199",
+    "pt": "Não deixe o cargo que você teve definir sua identidade.",
+    "en": "Don't let the job titles you've held define your identity.",
+    "notes": ["hold a title", "ocupar um cargo; define your identity = definir quem você é"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d0f9ffdf6d",
+    "pt": "Quero sair do caminho tradicional e construir minha própria carreira.",
+    "en": "I want to step off the traditional ladder and build my own career path.",
+    "notes": ["step off the ladder", "sair do caminho tradicional de promoções"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
   }
 ]

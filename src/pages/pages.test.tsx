@@ -95,6 +95,38 @@ describe("pages", () => {
     expect(await screen.findByText(/Reading only:/)).toBeInTheDocument();
   });
 
+  it("lessons: the videos have a group of their own", async () => {
+    renderAt("/lessons");
+    expect(await screen.findByRole("heading", { name: "Videos" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: /The best career path isn't always a straight line/ }),
+    ).toHaveAttribute("href", "/lessons/the-best-career-path-isnt-always-a-straight-line");
+  });
+
+  it("video: the whole transcript; a word or an expression shows its Portuguese; it can be hidden", async () => {
+    const user = renderAt("/lessons/the-best-career-path-isnt-always-a-straight-line");
+    const transcript = await screen.findByRole("region", { name: "Transcript" });
+    expect(within(transcript).getByRole("button", { name: "0:13 · Helen Tupper" })).toBeInTheDocument();
+    expect(transcript.textContent).toContain("It's finally time for us all to step off the ladder");
+
+    await user.click(within(transcript).getAllByRole("button", { name: "intimidating" })[0]!);
+    const gloss = screen.getByRole("complementary", { name: "Translation" });
+    expect(gloss).toHaveTextContent("intimidador");
+    expect(within(gloss).getByRole("link", { name: "Cambridge dictionary" })).toHaveAttribute(
+      "href",
+      "https://dictionary.cambridge.org/dictionary/english-portuguese/intimidating",
+    );
+
+    await user.click(within(transcript).getByRole("button", { name: "climb the ladder" }));
+    expect(screen.getByRole("complementary", { name: "Translation" })).toHaveTextContent(
+      "subir na carreira, de cargo em cargo",
+    );
+
+    await user.click(screen.getByRole("button", { name: /hide transcript/i }));
+    expect(screen.getByText(/Transcript hidden/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /study these 12 cards/i })).toBeInTheDocument();
+  });
+
   it("classes: a menu to each part, and each practice button names what it hides", async () => {
     const slug = "class-2026-11-25";
     expect(lessonBySlug.get(slug)?.mistakes?.[0]?.better).toBe("I was inspired by you.");

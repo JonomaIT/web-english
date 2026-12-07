@@ -5,6 +5,7 @@ import { BLANK, lessonBySlug, lessonPath, type Blank, type Lesson } from "../con
 import { Items } from "../components/Items";
 import { ClassReview } from "./ClassReview";
 import NotFoundPage from "./NotFoundPage";
+import { VideoLesson } from "./VideoLesson";
 
 // PDF.js is heavy: its chunk loads only when a PDF is opened.
 const PdfViewer = lazy(() => import("../components/PdfViewer"));
@@ -176,6 +177,7 @@ const EYEBROW: Record<Lesson["kind"], string> = {
   story: "Story",
   vocabulary: "Vocabulary reciting",
   class: "My class",
+  video: "Video",
 };
 
 function LessonView({ lesson }: { lesson: Lesson }) {
@@ -197,6 +199,7 @@ function LessonView({ lesson }: { lesson: Lesson }) {
       <div className="section__head">
         <span className="eyebrow">{EYEBROW[lesson.kind]}</span>
         <h1 className="page-title">{lesson.title}</h1>
+        {lesson.speakers ? <p className="hint">{lesson.speakers}</p> : null}
         <div className="actions">
           {lesson.items && lesson.items.length > 0 ? (
             <Link className="btn btn--primary" to={`/study?lesson=${lesson.slug}`}>
@@ -246,6 +249,8 @@ function LessonView({ lesson }: { lesson: Lesson }) {
         <Story lesson={lesson} />
       ) : lesson.kind === "class" ? (
         <ClassReview lesson={lesson} />
+      ) : lesson.kind === "video" && lesson.video ? (
+        <VideoLesson lesson={lesson} />
       ) : (
         <Items items={lesson.items ?? []} />
       )}

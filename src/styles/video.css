@@ -1,0 +1,222 @@
+/* ------------------------------------------------------------------ videos
+   The player and the part-by-part map on the left (kept in view on wide screens), the transcript on
+   the right; on phones, one column. */
+.video-lesson {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 64rem) {
+  .video-lesson {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .video-lesson__media {
+    position: sticky;
+    top: 5.5rem;
+  }
+
+  .video-lesson__transcript .transcript {
+    max-height: calc(100vh - 14rem);
+    overflow-y: auto;
+    padding-right: var(--space-3);
+  }
+
+  .video-lesson__cards {
+    grid-column: 1 / -1;
+  }
+}
+
+.video-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--ink-950);
+}
+
+.video-frame__player,
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-frame__fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  grid-auto-flow: column;
+  gap: var(--space-2);
+  align-items: center;
+  color: var(--ink-100);
+  text-decoration: none;
+}
+
+.video-credit {
+  margin-top: var(--space-3);
+}
+
+.video-map {
+  margin-top: var(--space-6);
+}
+
+.video-map__list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.video-map__list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-3);
+  align-items: start;
+}
+
+.video-map__title {
+  font-weight: 500;
+}
+
+.video-map__summary {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.time-btn {
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--link);
+  font-size: var(--text-xs);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.time-btn:hover {
+  border-color: var(--border-strong);
+}
+
+.transcript-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  margin-bottom: var(--space-2);
+}
+
+.transcript-tools .section__title {
+  margin: 0 auto 0 0;
+}
+
+.transcript {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-4);
+}
+
+.turn {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+}
+
+.turn__text {
+  font-size: var(--text-lg);
+  line-height: 1.9;
+}
+
+.line {
+  border-radius: 4px;
+  transition: background-color 200ms;
+}
+
+.line.is-active {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.transcript .word,
+.transcript .expr {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.transcript .word:hover {
+  color: var(--link);
+}
+
+.transcript--underline .expr {
+  text-decoration: underline;
+  text-decoration-color: var(--metric-2);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+.transcript .expr:hover {
+  color: var(--metric-2);
+}
+
+.transcript .is-selected {
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--link) 22%, transparent);
+}
+
+.transcript-hidden {
+  margin-top: var(--space-4);
+  padding: var(--space-6);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+/* The translation: a card at the bottom of the screen, above the page. */
+.gloss {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  bottom: var(--space-4);
+  width: min(32rem, calc(100% - 2 * var(--space-4)));
+  transform: translateX(-50%);
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.35);
+}
+
+.gloss__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.gloss__term {
+  font-weight: 600;
+  font-size: var(--text-lg);
+}
+
+.gloss__pt {
+  color: var(--text);
+}
+
+.gloss__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.lesson-group__note {
+  margin-bottom: var(--space-4);
+}
