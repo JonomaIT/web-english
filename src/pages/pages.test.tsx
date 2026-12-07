@@ -95,6 +95,17 @@ describe("pages", () => {
     expect(await screen.findByText(/Reading only:/)).toBeInTheDocument();
   });
 
+  it("lessons: a story in our own words credits its author, has no PDF and ends with a question", async () => {
+    renderAt("/lessons/the-squiggly-career-creating-your-own-path");
+    expect(
+      await screen.findByRole("heading", { name: "The Squiggly Career – Creating Your Own Path" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/Vinayak K Ramachandran/)).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /Read PDF/ })).not.toBeInTheDocument();
+    expect(screen.getByText(/Have you ever felt disconnected from a role or project\?/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /study these 8 cards/i })).toBeInTheDocument();
+  });
+
   it("lessons: the videos have a group of their own", async () => {
     renderAt("/lessons");
     expect(await screen.findByRole("heading", { name: "Videos" })).toBeInTheDocument();

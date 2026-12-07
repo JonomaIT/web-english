@@ -89,6 +89,8 @@ export interface Lesson {
   questions?: string[];
   items?: VocabularyItem[];
   related?: string[];
+  /** A story told in our own words: whose lesson it summarises. */
+  credit?: string;
   // classes
   date?: string;
   summary?: string;

@@ -2195,7 +2195,7 @@
     "pt": "Quando a primeira estratégia falhou, o time mudou rapidamente para outra.",
     "en": "When the first strategy failed, the team quickly pivoted to a new one.",
     "notes": ["pivot", "mudar de estratégia · pivot / pivoted / pivoted"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2203,7 +2203,7 @@
     "pt": "Mesmo depois de todo o esforço, a meta continuou fora do meu alcance.",
     "en": "Even after all that effort, the goal remained out of reach.",
     "notes": ["out of reach", "fora do alcance"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2211,7 +2211,7 @@
     "pt": "Fiquei intrigado com a ideia e quis saber mais.",
     "en": "I was intrigued by the idea and wanted to learn more.",
     "notes": ["intrigued by", "intrigado com, curioso com"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2219,7 +2219,7 @@
     "pt": "Depois de rever as restrições, a Dinamarca saiu das opções para a viagem.",
     "en": "After reviewing the constraints, Denmark was off the table for the trip.",
     "notes": ["off the table", "fora das opções"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2227,7 +2227,7 @@
     "pt": "O prazo foi uma restrição que limitou nossas opções.",
     "en": "The deadline was a constraint that limited our options.",
     "notes": ["constraint", "restrição · verbo: constrain / constrained / constrained"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2354,6 +2354,30 @@
     "en": "I want to step off the traditional ladder and build my own career path.",
     "notes": ["step off the ladder", "sair do caminho tradicional de promoções"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "59ec8fce6c",
+    "pt": "Um processo inflexível pode atrasar a resposta a incidentes.",
+    "en": "A rigid process can slow down incident response.",
+    "notes": ["rigid", "rígido, inflexível"],
+    "sources": ["spoken-english:the-squiggly-career-creating-your-own-path"],
+    "audio": false
+  },
+  {
+    "id": "9ec412e1a5",
+    "pt": "Senti que perdi a ligação com o projeto depois que a equipe mudou.",
+    "en": "I felt disconnected from the project after the team changed.",
+    "notes": ["disconnected from", "desconectado de; sem sentir ligação com algo"],
+    "sources": ["spoken-english:the-squiggly-career-creating-your-own-path"],
+    "audio": false
+  },
+  {
+    "id": "310d0a34d4",
+    "pt": "Um dos meus objetivos é liderar um projeto de confiabilidade.",
+    "en": "One of my ambitions is to lead a reliability project.",
+    "notes": ["ambition", "ambição, objetivo importante que se quer alcançar"],
+    "sources": ["spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   }
 ]
