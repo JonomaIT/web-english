@@ -8,7 +8,7 @@ export interface Card {
   pt: string;
   en: string;
   notes: string[];
-  sources: string[]; // "obsidian:<n>", "spoken-english:<lesson slug>" or "class:<lesson slug>"
+  sources: string[]; // "obsidian:<n>", "spoken-english:<slug>", "class:<slug>" or "video:<slug>"
   audio: boolean; // public/audio/cards/<id>.mp3 exists
 }
 
@@ -48,9 +48,39 @@ export interface Missed {
   meaning: string;
 }
 
+/** A video to study: a line of its transcript (seconds into the video). */
+export interface TranscriptLine {
+  start: number;
+  end: number;
+  speaker: string | null;
+  text: string;
+}
+
+/** An expression of a video, underlined in its transcript wherever one of `match` appears. */
+export interface Expression {
+  term: string;
+  match: string[];
+  pt: string;
+}
+
+export interface VideoInfo {
+  youtubeId: string;
+  url: string;
+  ted?: string;
+  credit: string;
+  license: string;
+  duration: number; // seconds
+}
+
+export interface VideoSection {
+  start: number;
+  title: string;
+  summary: string;
+}
+
 export interface Lesson {
   slug: string;
-  kind: "story" | "vocabulary" | "class";
+  kind: "story" | "vocabulary" | "class" | "video";
   title: string;
   pdf: string | null;
   paragraphs?: string[];
@@ -69,6 +99,14 @@ export interface Lesson {
   missed?: Missed[];
   tips?: string[];
   homework?: string[];
+  // videos
+  speakers?: string;
+  video?: VideoInfo;
+  sections?: VideoSection[];
+  transcript?: TranscriptLine[];
+  expressions?: Expression[];
+  /** Portuguese gloss of each word of the transcript, by its lowercase form. */
+  words?: Record<string, string>;
 }
 
 export const cards: Card[] = cardsJson as Card[];
@@ -81,6 +119,7 @@ export function sourceLabel(source: string): string {
   if (source.startsWith("obsidian:")) return "My sentences";
   const lesson = lessonBySlug.get(source.slice(source.indexOf(":") + 1));
   if (lesson) return lesson.title;
+  if (source.startsWith("video:")) return "Videos";
   return source.startsWith("class:") ? "My classes" : "Spoken English";
 }
 
