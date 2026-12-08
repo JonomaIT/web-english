@@ -78,6 +78,15 @@ export interface VideoSection {
   summary: string;
 }
 
+/** A story in our own words can study one word: each of its meanings, with examples. */
+export interface WordFocus {
+  word: string;
+  senses: {
+    meaning: string;
+    examples: { en: string; plain?: string }[]; // plain: the same idea in simpler words
+  }[];
+}
+
 export interface Lesson {
   slug: string;
   kind: "story" | "vocabulary" | "class" | "video";
@@ -91,6 +100,7 @@ export interface Lesson {
   related?: string[];
   /** A story told in our own words: whose lesson it summarises. */
   credit?: string;
+  focus?: WordFocus;
   // classes
   date?: string;
   summary?: string;

@@ -231,6 +231,177 @@
     "related": ["vocabulary-3"]
   },
   {
+    "slug": "career-ladders-and-the-three-meanings-of-render",
+    "kind": "story",
+    "title": "Career Ladders and the Three Meanings of “Render”",
+    "paragraphs": [
+      "A career ladder is the classic picture of a career: you start at the bottom and climb, one promotion at a time, until you reach the top.",
+      "The idea is about a hundred years old. In the early 1900s, companies wanted workers who followed the rules, so conformity and control were seen as important values. The ladder catered to the workers of that time: it gave them a clear goal, and it gave managers a simple way to motivate and organize them. For its time, it fulfilled its purpose.",
+      "Since then, the way we work has changed drastically. People change jobs, change fields and work at all kinds of hours. For many of them, a single fixed ladder is now an inadequate model, and sometimes a redundant one.",
+      "The lesson gives two numbers to show this. According to a 2018 YouGov survey of UK workers, only 6% work a “normal” 9-to-5 day. And McCrindle, an Australian social research agency, says the average Australian will have 17 employers and 5 different careers in their lifetime.",
+      "The lesson also teaches one useful verb: render. It has three meanings, with examples below."
+    ],
+    "audio": [],
+    "pdf": null,
+    "credit": "Our summary of the Spoken English lesson by Vinayak K Ramachandran. The numbers are the lesson's claims, credited to YouGov (2018) and McCrindle.",
+    "focus": {
+      "word": "render",
+      "senses": [
+        {
+          "meaning": "To make someone or something become a certain way (render + something + adjective). It sounds formal.",
+          "examples": [
+            {
+              "en": "His behaviour rendered the situation even more complicated.",
+              "plain": "His behaviour made the situation more complicated."
+            },
+            {
+              "en": "The heavy rain rendered the roads impassable.",
+              "plain": "The heavy rain made the roads impossible to use."
+            },
+            {
+              "en": "His explanation rendered the whole discussion pointless.",
+              "plain": "His explanation made the discussion seem pointless."
+            }
+          ]
+        },
+        {
+          "meaning": "To provide or give a service or help.",
+          "examples": [
+            {
+              "en": "The company rendered excellent services to its customers.",
+              "plain": "The company provided excellent services."
+            },
+            {
+              "en": "The doctor rendered immediate assistance to the injured man.",
+              "plain": "The doctor provided immediate help."
+            }
+          ]
+        },
+        {
+          "meaning": "In technology and design: to create or display an image, a video or other visual output.",
+          "examples": [
+            {
+              "en": "My computer is taking a long time to render the video."
+            },
+            {
+              "en": "The 3D designer rendered a realistic image of the building."
+            }
+          ]
+        }
+      ]
+    },
+    "questions": [
+      "Does your career look more like a ladder or a squiggle? Answer in two or three sentences and use “render” in one of them."
+    ],
+    "items": [
+      {
+        "term": "career ladder (climb the career ladder)",
+        "definition": "a carreira como uma escada de promoções; subir de cargo em cargo",
+        "en": "At first, I wanted to climb the career ladder as quickly as possible.",
+        "pt": "No começo, eu queria subir na carreira o mais rápido possível.",
+        "cardId": "79d59c7dd4"
+      },
+      {
+        "term": "conformity",
+        "definition": "conformismo: seguir as regras e o padrão do grupo",
+        "en": "Too much conformity in code reviews can block new ideas.",
+        "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas.",
+        "cardId": "93f73fc567"
+      },
+      {
+        "term": "cater to",
+        "definition": "atender às necessidades de; ser feito para um público (cater / catered / catered)",
+        "en": "This course caters to beginners.",
+        "pt": "Este curso é pensado para iniciantes.",
+        "cardId": "3dd51d9e1b"
+      },
+      {
+        "term": "fulfill a purpose",
+        "definition": "cumprir um propósito, servir ao objetivo (no inglês britânico: fulfil)",
+        "en": "The old checklist fulfilled its purpose, but now the pipeline does that job.",
+        "pt": "O checklist antigo cumpriu seu papel, mas agora o pipeline faz esse trabalho.",
+        "cardId": "f3a73c74e0"
+      },
+      {
+        "term": "drastically",
+        "definition": "drasticamente: muito e de forma marcante",
+        "en": "Our deploy time dropped drastically after we added caching.",
+        "pt": "Nosso tempo de deploy caiu drasticamente depois que adicionamos cache.",
+        "cardId": "b3ac661878"
+      },
+      {
+        "term": "render (+ something + adjective)",
+        "definition": "deixar algo de certo jeito; fazer algo se tornar (formal)",
+        "en": "The outage rendered the dashboard useless for an hour.",
+        "pt": "A queda deixou o painel inútil por uma hora.",
+        "cardId": "78ff9cddb0"
+      },
+      {
+        "term": "inadequate",
+        "definition": "insuficiente, que não atende ao que se precisa",
+        "en": "The explanation was inadequate for the team to understand the risk.",
+        "pt": "A explicação foi insuficiente para a equipe entender o risco.",
+        "cardId": "32ec286b3b"
+      },
+      {
+        "term": "redundant",
+        "definition": "desnecessário, que já não faz falta",
+        "en": "Once we automated the deploy, the manual checklist became redundant.",
+        "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+        "cardId": "559918602b"
+      },
+      {
+        "term": "9-to-5 (nine-to-five)",
+        "definition": "emprego com horário comercial fixo, das 9h às 17h",
+        "en": "I don't work a 9-to-5: my on-call shifts change every week.",
+        "pt": "Não trabalho em horário comercial fixo: meus plantões mudam toda semana.",
+        "cardId": "dd48fdc258"
+      },
+      {
+        "term": "survey",
+        "definition": "pesquisa, questionário (conduct / run a survey = fazer uma pesquisa)",
+        "en": "The company ran a survey to ask engineers about remote work.",
+        "pt": "A empresa fez uma pesquisa para perguntar aos engenheiros sobre trabalho remoto.",
+        "cardId": "63839ad0c2"
+      },
+      {
+        "term": "lifetime (in your lifetime)",
+        "definition": "a vida inteira; ao longo da vida",
+        "en": "Most people will change jobs many times in their lifetime.",
+        "pt": "A maioria das pessoas vai mudar de emprego muitas vezes ao longo da vida.",
+        "cardId": "81629f7cce"
+      },
+      {
+        "term": "render assistance",
+        "definition": "prestar ajuda, socorro ou assistência (formal; render a service = prestar um serviço)",
+        "en": "The support team rendered assistance to customers during the outage.",
+        "pt": "A equipe de suporte prestou assistência aos clientes durante a queda.",
+        "cardId": "976c393f90"
+      },
+      {
+        "term": "impassable",
+        "definition": "intransitável, por onde não dá para passar",
+        "en": "After the storm, the road to the office was impassable.",
+        "pt": "Depois da tempestade, a estrada para o escritório ficou intransitável.",
+        "cardId": "f47057a8e2"
+      },
+      {
+        "term": "render a video",
+        "definition": "renderizar: gerar o vídeo ou a imagem final no computador",
+        "en": "My PC took twenty minutes to render the highlight video.",
+        "pt": "Meu PC levou vinte minutos para renderizar o vídeo de melhores momentos.",
+        "cardId": "12a75b323e"
+      },
+      {
+        "term": "pointless",
+        "definition": "sem sentido, inútil",
+        "en": "Without logs, the meeting about the incident was pointless.",
+        "pt": "Sem os logs, a reunião sobre o incidente não fazia sentido.",
+        "cardId": "91a4153a1e"
+      }
+    ]
+  },
+  {
     "slug": "the-squiggly-career-creating-your-own-path",
     "kind": "story",
     "title": "The Squiggly Career – Creating Your Own Path",
@@ -483,7 +654,7 @@
         "cardId": "b61c9a9a9a"
       }
     ],
-    "pdf": null
+    "pdf": "/lessons/speaking-practice-1/speaking-practice-1.pdf"
   },
   {
     "slug": "class-2026-12-03",
