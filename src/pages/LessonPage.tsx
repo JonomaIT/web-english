@@ -141,6 +141,32 @@ function Story({ lesson }: { lesson: Lesson }) {
         </section>
       ) : null}
 
+      {lesson.focus ? (
+        <section className="section section--tight" aria-labelledby="word-focus">
+          <h2 id="word-focus" className="section__title section__title--sm">
+            Word focus: {lesson.focus.word}
+          </h2>
+          <p className="hint">
+            {lesson.focus.senses.length} meanings. Read each example aloud, then say it in your own words.
+          </p>
+          <ol className="senses">
+            {lesson.focus.senses.map((s) => (
+              <li key={s.meaning}>
+                <p className="senses__meaning">{s.meaning}</p>
+                <ul className="senses__examples">
+                  {s.examples.map((e) => (
+                    <li key={e.en}>
+                      {e.en}
+                      {e.plain ? <span className="hint senses__plain">({e.plain})</span> : null}
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
+
       {lesson.questions ? (
         <section className="section section--tight">
           <h2 className="section__title section__title--sm">Talk about it</h2>

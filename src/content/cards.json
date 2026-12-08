@@ -2179,7 +2179,7 @@
     "pt": "A explicação foi insuficiente para a equipe entender o risco.",
     "en": "The explanation was inadequate for the team to understand the risk.",
     "notes": ["inadequate / adequate", "insuficiente · adequate = suficiente"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:career-ladders-and-the-three-meanings-of-render"],
     "audio": false
   },
   {
@@ -2273,7 +2273,10 @@
     "pt": "No começo, eu queria subir na carreira o mais rápido possível.",
     "en": "At first, I wanted to climb the career ladder as quickly as possible.",
     "notes": ["climb the career ladder", "subir na hierarquia, de cargo em cargo"],
-    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "sources": [
+      "video:the-best-career-path-isnt-always-a-straight-line",
+      "spoken-english:career-ladders-and-the-three-meanings-of-render"
+    ],
     "audio": false
   },
   {
@@ -2354,6 +2357,119 @@
     "en": "I want to step off the traditional ladder and build my own career path.",
     "notes": ["step off the ladder", "sair do caminho tradicional de promoções"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "93f73fc567",
+    "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas.",
+    "en": "Too much conformity in code reviews can block new ideas.",
+    "notes": ["conformity", "conformismo: seguir as regras e o padrão do grupo"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "3dd51d9e1b",
+    "pt": "Este curso é pensado para iniciantes.",
+    "en": "This course caters to beginners.",
+    "notes": [
+      "cater to",
+      "atender às necessidades de; ser voltado para um público (cater / catered / catered)"
+    ],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "f3a73c74e0",
+    "pt": "O checklist antigo cumpriu seu papel, mas agora o pipeline faz esse trabalho.",
+    "en": "The old checklist fulfilled its purpose, but now the pipeline does that job.",
+    "notes": ["fulfill a purpose", "cumprir um propósito, servir ao objetivo (no inglês britânico: fulfil)"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "b3ac661878",
+    "pt": "Nosso tempo de deploy caiu drasticamente depois que adicionamos cache.",
+    "en": "Our deploy time dropped drastically after we added caching.",
+    "notes": ["drastically", "drasticamente: muito e de forma marcante"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "78ff9cddb0",
+    "pt": "A queda deixou o painel inútil por uma hora.",
+    "en": "The outage rendered the dashboard useless for an hour.",
+    "notes": [
+      "render (+ something + adjective)",
+      "deixar algo de certo jeito; fazer algo se tornar (formal)"
+    ],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "559918602b",
+    "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+    "en": "Once we automated the deploy, the manual checklist became redundant.",
+    "notes": ["redundant", "desnecessário, que já não faz falta"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "dd48fdc258",
+    "pt": "Não trabalho em horário comercial fixo: meus plantões mudam toda semana.",
+    "en": "I don't work a 9-to-5: my on-call shifts change every week.",
+    "notes": ["9-to-5 (nine-to-five)", "emprego com horário comercial fixo, das 9h às 17h"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "63839ad0c2",
+    "pt": "A empresa fez uma pesquisa para perguntar aos engenheiros sobre trabalho remoto.",
+    "en": "The company ran a survey to ask engineers about remote work.",
+    "notes": ["survey", "pesquisa, levantamento (conduct / run a survey = fazer uma pesquisa)"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "81629f7cce",
+    "pt": "A maioria das pessoas vai mudar de emprego muitas vezes ao longo da vida.",
+    "en": "Most people will change jobs many times in their lifetime.",
+    "notes": ["lifetime (in your lifetime)", "a vida inteira; ao longo da vida"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "976c393f90",
+    "pt": "A equipe de suporte prestou assistência aos clientes durante a queda.",
+    "en": "The support team rendered assistance to customers during the outage.",
+    "notes": [
+      "render assistance",
+      "prestar ajuda, socorro ou assistência (formal; render a service = prestar um serviço)"
+    ],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "f47057a8e2",
+    "pt": "Depois da tempestade, a estrada para o escritório ficou intransitável.",
+    "en": "After the storm, the road to the office was impassable.",
+    "notes": ["impassable", "intransitável, por onde não dá para passar"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "12a75b323e",
+    "pt": "Meu PC levou vinte minutos para renderizar o vídeo de melhores momentos.",
+    "en": "My PC took twenty minutes to render the highlight video.",
+    "notes": ["render a video", "renderizar: gerar o vídeo ou a imagem final no computador"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "91a4153a1e",
+    "pt": "Sem os logs, a reunião sobre o incidente não fazia sentido.",
+    "en": "Without logs, the meeting about the incident was pointless.",
+    "notes": ["pointless", "sem sentido, inútil"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
     "audio": false
   },
   {

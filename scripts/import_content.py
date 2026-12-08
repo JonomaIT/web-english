@@ -234,13 +234,13 @@ def videos():
 def own_stories():
     """Course lessons told in our own words (content/stories/<slug>.json): a summary, not the PDF's
     text, so no PDF and no audio. A vocabulary item whose English is already a card adds this lesson to
-    that card's sources (no second card)."""
+    that card's sources (no second card). "focus" (optional) studies one word: its meanings, with examples."""
     lessons, cards = [], []
     for path in sorted((ROOT / "content" / "stories").glob("*.json")):
         meta = json.loads(path.read_text(encoding="utf-8"))
         slug = path.stem
         lesson = {"slug": slug, "kind": "story", "title": meta["title"], "paragraphs": meta["paragraphs"], "audio": [], "pdf": None}
-        for key in ("credit", "questions", "related"):
+        for key in ("credit", "focus", "questions", "related"):
             if key in meta:
                 lesson[key] = meta[key]
         if "vocabulary" in meta:
