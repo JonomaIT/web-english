@@ -143,7 +143,7 @@ export default function HomePage() {
                   <span className="lesson-card__kind mono">story</span>
                   <span className="lesson-card__title">{l.title}</span>
                   <span className="lesson-card__meta mono">
-                    {l.audio?.length ?? 0} audio ·{" "}
+                    {l.audio?.length ? `${l.audio.length} audio · ` : ""}
                     {l.blanks
                       ? `${l.blanks.length} blanks`
                       : l.items

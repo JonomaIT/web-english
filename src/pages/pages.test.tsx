@@ -95,6 +95,33 @@ describe("pages", () => {
     expect(await screen.findByText(/Reading only:/)).toBeInTheDocument();
   });
 
+  it("lessons: a story in our own words credits its author, has no PDF and ends with a question", async () => {
+    renderAt("/lessons/the-squiggly-career-creating-your-own-path");
+    expect(
+      await screen.findByRole("heading", { name: "The Squiggly Career – Creating Your Own Path" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/Vinayak K Ramachandran/)).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /Read PDF/ })).not.toBeInTheDocument();
+    expect(screen.getByText(/Have you ever felt disconnected from a role or project\?/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /study these 8 cards/i })).toBeInTheDocument();
+  });
+
+  it("lessons: career ladders studies the three meanings of render, with a credit and a question", async () => {
+    renderAt("/lessons/career-ladders-and-the-three-meanings-of-render");
+    expect(
+      await screen.findByRole("heading", { name: "Career Ladders and the Three Meanings of “Render”" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/Vinayak K Ramachandran/)).toBeInTheDocument();
+    const focus = screen.getByRole("region", { name: "Word focus: render" });
+    expect(within(focus).getByText(/^The heavy rain rendered the roads impassable\./)).toBeInTheDocument();
+    expect(within(focus).getByText(/rendered immediate assistance to the injured man/)).toBeInTheDocument();
+    expect(
+      within(focus).getByText("My computer is taking a long time to render the video."),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/more like a ladder or a squiggle\?/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /study these 15 cards/i })).toBeInTheDocument();
+  });
+
   it("lessons: the videos have a group of their own", async () => {
     renderAt("/lessons");
     expect(await screen.findByRole("heading", { name: "Videos" })).toBeInTheDocument();
