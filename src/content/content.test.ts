@@ -52,9 +52,10 @@ describe("content (npm run content)", () => {
     const ids = (story.items ?? []).map((i) => i.cardId);
     expect(ids).toHaveLength(15);
     expect(new Set(ids).size).toBe(15);
-    // climb the career ladder (the TED talk) and inadequate (a class): cards we had, not new ones
+    // cards we had, not new ones: climb the career ladder, conformity and redundant (the TED talk)
+    // and inadequate (a class)
     const shared = ids.filter((id) => cardById.get(id)!.sources.length > 1);
-    expect(shared).toHaveLength(2);
+    expect(shared).toHaveLength(4);
     for (const id of ids) expect(cardById.get(id)!.sources).toContain(`spoken-english:${story.slug}`);
   });
 

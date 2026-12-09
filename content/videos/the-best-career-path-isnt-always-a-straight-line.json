@@ -13,18 +13,33 @@
   "sections": [
     {
       "start": 13,
-      "title": "Duas amigas e uma carreira \"squiggly\"",
-      "summary": "Elas esperavam subir rápido na escada, mas o próximo cargo nem sempre era atraente. A carreira passou a ter curvas: \"squiggly\"."
+      "title": "Duas amigas e a escada",
+      "summary": "Elas queriam subir rápido na carreira, de cargo em cargo, mas o próximo passo nem sempre era atraente. A carreira passou a ter curvas: \"squiggly\"."
+    },
+    {
+      "start": 82,
+      "title": "Carreiras com curvas, na prática",
+      "summary": "O que é uma carreira \"squiggly\": cheia de incerteza e de possibilidades. Os exemplos das duas e a reação das pessoas à ideia."
     },
     {
       "start": 156,
       "title": "O legado da escada",
-      "summary": "Por que o modelo antigo de escada limita o aprendizado e as oportunidades, e não combina com o trabalho de hoje."
+      "summary": "A escada ainda está em toda parte: na pergunta da entrevista, em quem não quer ser promovido e no acesso ao aprendizado, que depende do nível hierárquico."
+    },
+    {
+      "start": 187,
+      "title": "Um modelo de outra época",
+      "summary": "A escada nasceu no início dos anos 1900, num mundo de conformidade e controle. Hoje ela limita o aprendizado e as oportunidades."
     },
     {
       "start": 251,
       "title": "Cada um cuida do próprio aprendizado",
-      "summary": "Aprender não depende mais do cargo nem de um departamento. Exemplo da MVF: colegas aprendendo uns com os outros."
+      "summary": "Você monta o seu próprio plano de aprendizado: palestras, livros, podcasts. Ninguém é dono do conhecimento."
+    },
+    {
+      "start": 298,
+      "title": "Aprender uns com os outros",
+      "summary": "O exemplo da MVF: funcionários formam pares para aprender uns com os outros, sem barreiras de cargo nem de contatos."
     },
     {
       "start": 327,
@@ -34,7 +49,7 @@
     {
       "start": 390,
       "title": "As empresas também precisam apoiar",
-      "summary": "A \"Dream Academy\" da Cook ajuda funcionários a explorar interesses e recuperar ambições abandonadas."
+      "summary": "A \"Dream Academy\" da Cook ajuda funcionários a explorar interesses e a retomar planos que haviam deixado de lado."
     },
     {
       "start": 437,
@@ -44,7 +59,7 @@
     {
       "start": 502,
       "title": "Um convite para agir",
-      "summary": "Mais do que repensar: refazer. Gestores e mentores podem ajudar as pessoas a sair da escada e entrar na \"squiggle\"."
+      "summary": "Mais do que repensar: refazer. Gestores e mentores podem ajudar as pessoas a deixar o modelo de subir de cargo em cargo e seguir uma carreira não linear."
     }
   ],
   "transcript": [
@@ -1169,7 +1184,7 @@
     {
       "term": "make for",
       "match": ["made for unlikely friends"],
-      "pt": "formar, ser (\"made for unlikely friends\" = éramos amigas improváveis)"
+      "pt": "acabar virando, resultar em (\"made for unlikely friends\" = acabamos virando amigas improváveis)"
     },
     {
       "term": "climb the ladder",
@@ -1179,12 +1194,12 @@
     {
       "term": "be all about",
       "match": ["all about promotions"],
-      "pt": "só pensar em, estar focado em"
+      "pt": "estar muito focado em, girar em torno de"
     },
     {
       "term": "pay rise",
       "match": ["pay rises"],
-      "pt": "aumento de salário (no inglês americano: raise)"
+      "pt": "aumento de salário · inglês britânico; no americano: raise"
     },
     {
       "term": "preoccupied by",
@@ -1204,12 +1219,12 @@
     {
       "term": "on track",
       "match": ["on track"],
-      "pt": "no caminho certo, dentro do plano"
+      "pt": "no caminho certo, conforme o planejado"
     },
     {
       "term": "get the sense",
       "match": ["get the sense"],
-      "pt": "ter a sensação, começar a perceber"
+      "pt": "começar a perceber, ter a impressão"
     },
     {
       "term": "hold someone back",
@@ -1229,7 +1244,7 @@
     {
       "term": "one-size-fits-all",
       "match": ["one-size-fits-all"],
-      "pt": "igual para todos, tamanho único"
+      "pt": "solução única que serve para todo mundo"
     },
     {
       "term": "catch on",
@@ -1269,7 +1284,7 @@
     {
       "term": "come someone's way",
       "match": ["come their way"],
-      "pt": "aparecer para alguém (oportunidades que aparecem)"
+      "pt": "surgir para alguém (oportunidades que surgem)"
     },
     {
       "term": "no longer",
@@ -1284,7 +1299,7 @@
     {
       "term": "no one has a monopoly on wisdom",
       "match": ["no one has a monopoly on wisdom"],
-      "pt": "ninguém é dono da sabedoria: todo mundo tem algo a ensinar"
+      "pt": "ninguém é dono do conhecimento; todo mundo tem algo a ensinar"
     },
     {
       "term": "get in the way",
@@ -1324,7 +1339,7 @@
     {
       "term": "intrigued by",
       "match": ["intrigued by"],
-      "pt": "intrigado com, curioso sobre"
+      "pt": "ter curiosidade ou interesse por"
     },
     {
       "term": "off the table",
@@ -1384,7 +1399,7 @@
     {
       "term": "step off the ladder",
       "match": ["step off the ladder"],
-      "pt": "sair da escada: deixar o caminho tradicional de promoções"
+      "pt": "deixar o modelo tradicional de subir de cargo em cargo"
     }
   ],
   "words": {
@@ -1435,7 +1450,7 @@
     "better": "melhor",
     "big": "grande",
     "bit": "pedaço (a bit = um pouco)",
-    "blind-match": "formar pares às cegas, sem saber quem é a outra pessoa",
+    "blind-match": "formar pares sem considerar cargo ou contatos prévios",
     "blogs": "blogs",
     "book": "livro",
     "books": "livros",
@@ -1484,7 +1499,7 @@
     "credit": "crédito",
     "curate": "selecionar com cuidado, fazer a curadoria",
     "curious": "curioso",
-    "curriculums": "programas de estudo",
+    "curriculums": "planos de aprendizado",
     "dad": "pai",
     "define": "definir",
     "department": "departamento",
@@ -1496,8 +1511,8 @@
     "differences": "diferenças",
     "different": "diferente",
     "direction": "direção",
-    "discounted": "descartado, desconsiderado",
-    "disrupted": "abalou, bagunçou",
+    "discounted": "deixou de lado, considerou inviável (um sonho, uma possibilidade)",
+    "disrupted": "mudou profundamente (a forma de trabalhar)",
     "do": "fazer",
     "doesn't": "não (ele/ela)",
     "don't": "não",
@@ -1553,8 +1568,8 @@
     "future": "futuro",
     "generation": "geração",
     "get": "conseguir; ficar; ter",
-    "gets": "fica (gets involved = se envolve)",
-    "getting": "ficando",
+    "gets": "fica, consegue (gets involved = se envolve)",
+    "getting": "ficando (getting involved = se envolvendo; getting in the way = atrapalhando)",
     "give": "dar",
     "gives": "dá",
     "global": "global",
@@ -1575,11 +1590,11 @@
     "holding": "segurando",
     "how": "como; quão",
     "i": "eu",
-    "i'd": "eu (costumava, iria)",
+    "i'd": "contração de I would (eu iria, eu faria) ou de I had (eu tinha); depende da frase",
     "i'm": "eu sou, eu estou",
-    "i've": "eu tenho, eu já",
+    "i've": "contração de I have: eu tenho, ou eu já (fiz algo); depende da frase",
     "idea": "ideia",
-    "ideas": "ideias (ideas person = pessoa de ideias)",
+    "ideas": "ideias (ideas person = pessoa cheia de ideias)",
     "identity": "identidade",
     "if": "se",
     "important": "importante",
@@ -1727,7 +1742,7 @@
     "redefining": "redefinir",
     "rediscover": "redescobrir",
     "redo": "refazer; um recomeço",
-    "redundant": "ultrapassado, que não serve mais",
+    "redundant": "desnecessário, que já não faz falta (em infraestrutura, redundância é ter uma reserva)",
     "relationship": "relação",
     "relevant": "relevante, útil",
     "resilience": "resiliência",
@@ -1814,7 +1829,7 @@
     "too": "demais; também",
     "took": "levou · take / took / taken",
     "top": "topo",
-    "track": "trilho, caminho",
+    "track": "rumo, caminho (on track = no caminho certo)",
     "try": "tentar, experimentar",
     "twice": "duas vezes",
     "two": "dois",
@@ -1827,7 +1842,7 @@
     "uniqueness": "jeito único, singularidade",
     "university": "universidade, faculdade",
     "unlikely": "improvável",
-    "unlocked": "liberado, desbloqueado",
+    "unlocked": "liberado, disponibilizado",
     "unrecognizable": "irreconhecível",
     "us": "nós, nos",
     "use": "usar",
@@ -1843,7 +1858,7 @@
     "way": "jeito, forma; caminho",
     "ways": "formas",
     "we": "nós",
-    "we'd": "nós tínhamos",
+    "we'd": "contração de we had (nós tínhamos) ou de we would (nós iríamos); depende da frase",
     "we're": "nós somos, nós estamos",
     "we've": "nós temos, nós já",
     "week": "semana",
@@ -1882,9 +1897,9 @@
   "vocabulary": [
     {
       "term": "make for (unlikely friends)",
-      "definition": "formar, ser; unlikely friends = amigos que não pareciam combinar",
+      "definition": "acabar virando, resultar em; unlikely friends = amigos que ninguém imaginaria juntos",
       "en": "Despite our differences, we made for unlikely friends.",
-      "pt": "Apesar das nossas diferenças, viramos amigos improváveis."
+      "pt": "Apesar das diferenças, acabamos virando amigas improváveis."
     },
     {
       "term": "climb the career ladder",
@@ -1902,13 +1917,13 @@
       "term": "appealing",
       "definition": "atraente, interessante",
       "en": "The obvious next step wasn't always appealing.",
-      "pt": "O próximo passo óbvio nem sempre parecia atraente."
+      "pt": "O próximo passo óbvio nem sempre era atraente."
     },
     {
       "term": "on track",
-      "definition": "no caminho ou no plano esperado",
+      "definition": "no caminho certo, conforme o planejado",
       "en": "My career seemed to be on track, but I wasn't satisfied.",
-      "pt": "Minha carreira parecia estar no rumo certo, mas eu não estava satisfeito."
+      "pt": "Minha carreira parecia estar no caminho certo, mas eu não estava satisfeito."
     },
     {
       "term": "hold someone back",
@@ -1926,31 +1941,121 @@
       "term": "be promoted",
       "definition": "ser promovido; ir bem não quer dizer querer subir de cargo",
       "en": "I don't want to be promoted just because I did a great job.",
-      "pt": "Não quero ser promovido só porque fiz um bom trabalho."
+      "pt": "Não quero ser promovido só por ter feito um ótimo trabalho."
     },
     {
       "term": "one-size-fits-all",
-      "definition": "igual para todos, uma solução única",
+      "definition": "solução única que serve para todo mundo",
       "en": "Learning isn't one-size-fits-all.",
-      "pt": "Nem todo mundo aprende da mesma maneira."
+      "pt": "Nem todo mundo aprende do mesmo jeito."
     },
     {
       "term": "come someone's way",
-      "definition": "aparecer, surgir para alguém",
+      "definition": "surgir para alguém",
       "en": "We need to be open to the opportunities that come our way.",
-      "pt": "Precisamos aproveitar as oportunidades que aparecem."
+      "pt": "Precisamos estar abertos às oportunidades que surgirem."
     },
     {
       "term": "hold a title",
       "definition": "ocupar um cargo; define your identity = definir quem você é",
       "en": "Don't let the job titles you've held define your identity.",
-      "pt": "Não deixe o cargo que você teve definir sua identidade."
+      "pt": "Não deixe os cargos que você ocupou definirem quem você é."
     },
     {
       "term": "step off the ladder",
-      "definition": "sair do caminho tradicional de promoções",
+      "definition": "deixar o modelo tradicional de subir de cargo em cargo",
       "en": "I want to step off the traditional ladder and build my own career path.",
-      "pt": "Quero sair do caminho tradicional e construir minha própria carreira."
+      "pt": "Quero deixar o modelo tradicional de promoções e construir meu próprio caminho profissional."
+    },
+    {
+      "term": "intimidating",
+      "definition": "intimidador, que assusta um pouco",
+      "en": "The first on-call shift can be intimidating, but the runbook helps.",
+      "pt": "O primeiro plantão pode ser intimidador, mas o runbook ajuda."
+    },
+    {
+      "term": "aspirations",
+      "definition": "aspirações: o que a pessoa quer alcançar",
+      "en": "In my one-on-one, I talked about my aspirations for next year.",
+      "pt": "Na minha reunião individual, falei das minhas aspirações para o próximo ano."
+    },
+    {
+      "term": "conformity",
+      "definition": "conformismo: pressão para seguir o mesmo padrão do grupo",
+      "en": "Too much conformity in code reviews can block new ideas.",
+      "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas."
+    },
+    {
+      "term": "unrecognizable",
+      "definition": "irreconhecível, de tão mudado",
+      "en": "After the migration, our old pipeline was unrecognizable.",
+      "pt": "Depois da migração, nosso pipeline antigo ficou irreconhecível."
+    },
+    {
+      "term": "redundant",
+      "definition": "desnecessário, que já não faz falta (em infraestrutura, redundância é outra coisa: ter uma reserva)",
+      "en": "Once we automated the deploy, the manual checklist became redundant.",
+      "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário."
+    },
+    {
+      "term": "curate",
+      "definition": "selecionar e organizar com cuidado",
+      "en": "I curate a short list of AWS articles for the team every week.",
+      "pt": "Toda semana eu seleciono uma lista curta de artigos da AWS para o time."
+    },
+    {
+      "term": "have a monopoly on",
+      "definition": "ter o monopólio de, ser o único que tem; no one has a monopoly on wisdom = ninguém é dono do conhecimento",
+      "en": "Senior engineers don't have a monopoly on good ideas.",
+      "pt": "Os engenheiros seniores não têm o monopólio das boas ideias."
+    },
+    {
+      "term": "blind-match",
+      "definition": "formar pares sem considerar cargo ou contatos prévios",
+      "en": "The mentoring program blind-matches developers from different teams.",
+      "pt": "O programa de mentoria forma pares entre desenvolvedores de times diferentes, sem considerar cargo ou contatos prévios."
+    },
+    {
+      "term": "progression",
+      "definition": "crescer na carreira, avançar",
+      "en": "For me, career progression means learning new skills, not only getting a new title.",
+      "pt": "Para mim, crescer na carreira é aprender coisas novas, não só ganhar um cargo novo."
+    },
+    {
+      "term": "resilience",
+      "definition": "resiliência: capacidade de se recuperar e se adaptar",
+      "en": "Learning different tools gave me resilience when my team was reorganized.",
+      "pt": "Aprender ferramentas diferentes me deu resiliência quando meu time foi reorganizado."
+    },
+    {
+      "term": "discount (an idea)",
+      "definition": "descartar, não levar a sério (uma ideia)",
+      "en": "Don't discount the intern's suggestion just because it's simple.",
+      "pt": "Não descarte a sugestão do estagiário só porque ela é simples."
+    },
+    {
+      "term": "embrace",
+      "definition": "acolher, aceitar de bom grado",
+      "en": "The whole team embraced the new on-call rotation.",
+      "pt": "O time todo aceitou de bom grado o novo rodízio de plantão."
+    },
+    {
+      "term": "uniqueness",
+      "definition": "singularidade, o que torna alguém único",
+      "en": "A good manager values each person's uniqueness.",
+      "pt": "Um bom gestor valoriza a singularidade de cada pessoa."
+    },
+    {
+      "term": "advocate",
+      "definition": "defensor de uma ideia (como verbo: defender)",
+      "en": "I became an advocate for infrastructure as code at my company.",
+      "pt": "Virei defensor de infraestrutura como código na minha empresa."
+    },
+    {
+      "term": "adaptable",
+      "definition": "adaptável, que se ajusta às mudanças",
+      "en": "We need adaptable engineers who can work across cloud and on-premises environments.",
+      "pt": "Precisamos de engenheiros adaptáveis, que saibam trabalhar tanto com nuvem quanto em ambientes locais."
     }
   ]
 }

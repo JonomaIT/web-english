@@ -133,10 +133,11 @@ describe("pages", () => {
   it("video: the whole transcript; a word or an expression shows its Portuguese; it can be hidden", async () => {
     const user = renderAt("/lessons/the-best-career-path-isnt-always-a-straight-line");
     const transcript = await screen.findByRole("region", { name: "Transcript" });
-    expect(within(transcript).getByRole("button", { name: "0:13 · Helen Tupper" })).toBeInTheDocument();
+    // Text queries, not role ones: the transcript has about 2,000 buttons and role queries are slow there.
+    expect(within(transcript).getByText("0:13 · Helen Tupper").tagName).toBe("BUTTON");
     expect(transcript.textContent).toContain("It's finally time for us all to step off the ladder");
 
-    await user.click(within(transcript).getAllByRole("button", { name: "intimidating" })[0]!);
+    await user.click(within(transcript).getAllByText("intimidating", { selector: "button" })[0]!);
     const gloss = screen.getByRole("complementary", { name: "Translation" });
     expect(gloss).toHaveTextContent("intimidador");
     expect(within(gloss).getByRole("link", { name: "Cambridge dictionary" })).toHaveAttribute(
@@ -144,15 +145,16 @@ describe("pages", () => {
       "https://dictionary.cambridge.org/dictionary/english-portuguese/intimidating",
     );
 
-    await user.click(within(transcript).getByRole("button", { name: "climb the ladder" }));
+    await user.click(within(transcript).getByText("climb the ladder", { selector: "button" }));
     expect(screen.getByRole("complementary", { name: "Translation" })).toHaveTextContent(
       "subir na carreira, de cargo em cargo",
     );
 
     await user.click(screen.getByRole("button", { name: /hide transcript/i }));
     expect(screen.getByText(/Transcript hidden/)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /study these 12 cards/i })).toBeInTheDocument();
-  });
+    expect(screen.getByText("Aprender uns com os outros")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /study these 27 cards/i })).toBeInTheDocument();
+  }, 15_000);
 
   it("classes: a menu to each part, and each practice button names what it hides", async () => {
     const slug = "class-2026-11-25";

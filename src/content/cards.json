@@ -2259,11 +2259,11 @@
   },
   {
     "id": "acd80b1f63",
-    "pt": "Apesar das nossas diferenças, viramos amigos improváveis.",
+    "pt": "Apesar das diferenças, acabamos virando amigas improváveis.",
     "en": "Despite our differences, we made for unlikely friends.",
     "notes": [
       "make for (unlikely friends)",
-      "formar, ser; unlikely friends = amigos que não pareciam combinar"
+      "acabar virando, resultar em; unlikely friends = amigos que ninguém imaginaria juntos"
     ],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
@@ -2289,7 +2289,7 @@
   },
   {
     "id": "68fc36bf71",
-    "pt": "O próximo passo óbvio nem sempre parecia atraente.",
+    "pt": "O próximo passo óbvio nem sempre era atraente.",
     "en": "The obvious next step wasn't always appealing.",
     "notes": ["appealing", "atraente, interessante"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
@@ -2297,9 +2297,9 @@
   },
   {
     "id": "cdd6974614",
-    "pt": "Minha carreira parecia estar no rumo certo, mas eu não estava satisfeito.",
+    "pt": "Minha carreira parecia estar no caminho certo, mas eu não estava satisfeito.",
     "en": "My career seemed to be on track, but I wasn't satisfied.",
-    "notes": ["on track", "no caminho ou no plano esperado"],
+    "notes": ["on track", "no caminho certo, conforme o planejado"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
   },
@@ -2321,7 +2321,7 @@
   },
   {
     "id": "9af754bca5",
-    "pt": "Não quero ser promovido só porque fiz um bom trabalho.",
+    "pt": "Não quero ser promovido só por ter feito um ótimo trabalho.",
     "en": "I don't want to be promoted just because I did a great job.",
     "notes": ["be promoted", "ser promovido; ir bem não quer dizer querer subir de cargo"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
@@ -2329,23 +2329,23 @@
   },
   {
     "id": "18a1284828",
-    "pt": "Nem todo mundo aprende da mesma maneira.",
+    "pt": "Nem todo mundo aprende do mesmo jeito.",
     "en": "Learning isn't one-size-fits-all.",
-    "notes": ["one-size-fits-all", "igual para todos, uma solução única"],
+    "notes": ["one-size-fits-all", "solução única que serve para todo mundo"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
   },
   {
     "id": "d9e18fec95",
-    "pt": "Precisamos aproveitar as oportunidades que aparecem.",
+    "pt": "Precisamos estar abertos às oportunidades que surgirem.",
     "en": "We need to be open to the opportunities that come our way.",
-    "notes": ["come someone's way", "aparecer, surgir para alguém"],
+    "notes": ["come someone's way", "surgir para alguém"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
   },
   {
     "id": "50f282d199",
-    "pt": "Não deixe o cargo que você teve definir sua identidade.",
+    "pt": "Não deixe os cargos que você ocupou definirem quem você é.",
     "en": "Don't let the job titles you've held define your identity.",
     "notes": ["hold a title", "ocupar um cargo; define your identity = definir quem você é"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
@@ -2353,9 +2353,25 @@
   },
   {
     "id": "d0f9ffdf6d",
-    "pt": "Quero sair do caminho tradicional e construir minha própria carreira.",
+    "pt": "Quero deixar o modelo tradicional de promoções e construir meu próprio caminho profissional.",
     "en": "I want to step off the traditional ladder and build my own career path.",
-    "notes": ["step off the ladder", "sair do caminho tradicional de promoções"],
+    "notes": ["step off the ladder", "deixar o modelo tradicional de subir de cargo em cargo"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "683bbc1395",
+    "pt": "O primeiro plantão pode ser intimidador, mas o runbook ajuda.",
+    "en": "The first on-call shift can be intimidating, but the runbook helps.",
+    "notes": ["intimidating", "intimidador, que assusta um pouco"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "fe4c8c03ff",
+    "pt": "Na minha reunião individual, falei das minhas aspirações para o próximo ano.",
+    "en": "In my one-on-one, I talked about my aspirations for next year.",
+    "notes": ["aspirations", "aspirações: o que a pessoa quer alcançar"],
     "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
   },
@@ -2363,8 +2379,116 @@
     "id": "93f73fc567",
     "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas.",
     "en": "Too much conformity in code reviews can block new ideas.",
-    "notes": ["conformity", "conformismo: seguir as regras e o padrão do grupo"],
-    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "notes": ["conformity", "conformismo: pressão para seguir o mesmo padrão do grupo"],
+    "sources": [
+      "video:the-best-career-path-isnt-always-a-straight-line",
+      "spoken-english:career-ladders-and-the-three-meanings-of-render"
+    ],
+    "audio": false
+  },
+  {
+    "id": "20ba270c3a",
+    "pt": "Depois da migração, nosso pipeline antigo ficou irreconhecível.",
+    "en": "After the migration, our old pipeline was unrecognizable.",
+    "notes": ["unrecognizable", "irreconhecível, de tão mudado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "559918602b",
+    "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+    "en": "Once we automated the deploy, the manual checklist became redundant.",
+    "notes": [
+      "redundant",
+      "desnecessário, que já não faz falta (em infraestrutura, redundância é outra coisa: ter uma reserva)"
+    ],
+    "sources": [
+      "video:the-best-career-path-isnt-always-a-straight-line",
+      "spoken-english:career-ladders-and-the-three-meanings-of-render"
+    ],
+    "audio": false
+  },
+  {
+    "id": "2ed1689991",
+    "pt": "Toda semana eu seleciono uma lista curta de artigos da AWS para o time.",
+    "en": "I curate a short list of AWS articles for the team every week.",
+    "notes": ["curate", "selecionar e organizar com cuidado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "1300988724",
+    "pt": "Os engenheiros seniores não têm o monopólio das boas ideias.",
+    "en": "Senior engineers don't have a monopoly on good ideas.",
+    "notes": [
+      "have a monopoly on",
+      "ter o monopólio de, ser o único que tem; no one has a monopoly on wisdom = ninguém é dono do conhecimento"
+    ],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "de956e90da",
+    "pt": "O programa de mentoria forma pares entre desenvolvedores de times diferentes, sem considerar cargo ou contatos prévios.",
+    "en": "The mentoring program blind-matches developers from different teams.",
+    "notes": ["blind-match", "formar pares sem considerar cargo ou contatos prévios"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "612ae7bd03",
+    "pt": "Para mim, crescer na carreira é aprender coisas novas, não só ganhar um cargo novo.",
+    "en": "For me, career progression means learning new skills, not only getting a new title.",
+    "notes": ["progression", "crescer na carreira, avançar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d47affd194",
+    "pt": "Aprender ferramentas diferentes me deu resiliência quando meu time foi reorganizado.",
+    "en": "Learning different tools gave me resilience when my team was reorganized.",
+    "notes": ["resilience", "resiliência: capacidade de se recuperar e se adaptar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "65cb5a8eb6",
+    "pt": "Não descarte a sugestão do estagiário só porque ela é simples.",
+    "en": "Don't discount the intern's suggestion just because it's simple.",
+    "notes": ["discount (an idea)", "descartar, não levar a sério (uma ideia)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "26d7c6e21b",
+    "pt": "O time todo aceitou de bom grado o novo rodízio de plantão.",
+    "en": "The whole team embraced the new on-call rotation.",
+    "notes": ["embrace", "acolher, aceitar de bom grado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "cdf1acba20",
+    "pt": "Um bom gestor valoriza a singularidade de cada pessoa.",
+    "en": "A good manager values each person's uniqueness.",
+    "notes": ["uniqueness", "singularidade, o que torna alguém único"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "f26e0cbff2",
+    "pt": "Virei defensor de infraestrutura como código na minha empresa.",
+    "en": "I became an advocate for infrastructure as code at my company.",
+    "notes": ["advocate", "defensor de uma ideia (como verbo: defender)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "04275848ff",
+    "pt": "Precisamos de engenheiros adaptáveis, que saibam trabalhar tanto com nuvem quanto em ambientes locais.",
+    "en": "We need adaptable engineers who can work across cloud and on-premises environments.",
+    "notes": ["adaptable", "adaptável, que se ajusta às mudanças"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
     "audio": false
   },
   {
@@ -2402,14 +2526,6 @@
       "render (+ something + adjective)",
       "deixar algo de certo jeito; fazer algo se tornar (formal)"
     ],
-    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
-    "audio": false
-  },
-  {
-    "id": "559918602b",
-    "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
-    "en": "Once we automated the deploy, the manual checklist became redundant.",
-    "notes": ["redundant", "desnecessário, que já não faz falta"],
     "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
     "audio": false
   },
