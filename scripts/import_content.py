@@ -13,6 +13,12 @@ Sources
   content/classes/<date>.json   my own classes, reviewed from their recordings: what I said and how to
              say it better, pronunciation, what I didn't understand, the teacher's tips and the class's
              vocabulary (each example a card). Written by the english-class-review skill.
+  content/stories/<slug>.json   course lessons told in our own words (a summary, no PDF or audio): the
+             story's paragraphs, its credit, questions to talk about and its vocabulary (each example a
+             card; an example that is already a card is shared, not repeated).
+  content/videos/<slug>.json    videos to study: the YouTube id and credit, the transcript (start, end,
+             speaker, text), a map of its parts, its expressions and a gloss of every word (Portuguese),
+             and its vocabulary (each example a card).
 
 Output
   src/content/cards.json     every card: id, pt, en, notes, sources, audio (whether the file exists)
@@ -205,6 +211,45 @@ def classes():
     return lessons, cards
 
 
+# ------------------------------------------------------------------ videos
+VIDEO_FIELDS = ("speakers", "summary", "video", "sections", "transcript", "expressions", "words")
+
+
+def videos():
+    lessons, cards = [], []
+    for path in sorted((ROOT / "content" / "videos").glob("*.json")):
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        slug = path.stem
+        lesson = {"slug": slug, "kind": "video", "title": meta["title"], "pdf": None}
+        for key in VIDEO_FIELDS:
+            if key in meta:
+                lesson[key] = meta[key]
+        lesson["items"], video_cards = item_cards(meta.get("vocabulary", []), f"video:{slug}")
+        cards += video_cards
+        lessons.append(lesson)
+    return lessons, cards
+
+
+# ------------------------------------------------------------------ stories in our own words
+def own_stories():
+    """Course lessons told in our own words (content/stories/<slug>.json): a summary, not the PDF's
+    text, so no PDF and no audio. A vocabulary item whose English is already a card adds this lesson to
+    that card's sources (no second card). "focus" (optional) studies one word: its meanings, with examples."""
+    lessons, cards = [], []
+    for path in sorted((ROOT / "content" / "stories").glob("*.json")):
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        slug = path.stem
+        lesson = {"slug": slug, "kind": "story", "title": meta["title"], "paragraphs": meta["paragraphs"], "audio": [], "pdf": None}
+        for key in ("credit", "focus", "questions", "related"):
+            if key in meta:
+                lesson[key] = meta[key]
+        if "vocabulary" in meta:
+            lesson["items"], story_cards = item_cards(meta["vocabulary"], f"spoken-english:{slug}")
+            cards += story_cards
+        lessons.append(lesson)
+    return lessons, cards
+
+
 # ------------------------------------------------------------------ output
 def merge(raw_cards):
     """One card per English sentence; a sentence in two sources keeps both."""
@@ -232,15 +277,21 @@ def main(argv=None):
     if not story_lessons:
         # Without the course files every story (and its cards) would be dropped from the site.
         raise SystemExit(f"{args.spoken}: no story found (<Title>.pdf with <Title>.mp3). Is it the Spoken English folder? Nothing was written.")
+    own_lessons, own_cards = own_stories()
+    story_lessons += own_lessons
     vocab_lessons, vocab_cards = vocabulary(args.spoken)
     vocab_cards = story_cards + vocab_cards
     class_lessons, class_cards = classes()
-    cards = merge(quiz + vocab_cards + class_cards)
+    video_lessons, video_cards = videos()
+    # Our own stories last: a card they share keeps the notes of where it came from first.
+    cards = merge(quiz + vocab_cards + class_cards + video_cards + own_cards)
+    vocab_cards += own_cards
 
     out = ROOT / "src" / "content"
     out.mkdir(parents=True, exist_ok=True)
     (out / "cards.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (out / "lessons.json").write_text(json.dumps(story_lessons + vocab_lessons + class_lessons, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    all_lessons = story_lessons + vocab_lessons + class_lessons + video_lessons
+    (out / "lessons.json").write_text(json.dumps(all_lessons, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     todo = [c for c in cards if not c["audio"]]
     with open(ROOT / "audio-todo.csv", "w", newline="", encoding="utf-8") as f:
@@ -249,9 +300,9 @@ def main(argv=None):
         for c in todo:
             w.writerow([c["id"], c["en"]])
 
-    raw = len(quiz) + len(vocab_cards) + len(class_cards)
-    print(f"cards: {len(cards)} ({len(quiz)} from the quiz, {len(vocab_cards)} from Spoken English, {len(class_cards)} from my classes, {raw - len(cards)} shared)")
-    print(f"lessons: {len(story_lessons)} stories, {len(vocab_lessons)} vocabulary exercises, {len(class_lessons)} classes")
+    raw = len(quiz) + len(vocab_cards) + len(class_cards) + len(video_cards)
+    print(f"cards: {len(cards)} ({len(quiz)} from the quiz, {len(vocab_cards)} from Spoken English, {len(class_cards)} from my classes, {len(video_cards)} from videos, {raw - len(cards)} shared)")
+    print(f"lessons: {len(story_lessons)} stories, {len(vocab_lessons)} vocabulary exercises, {len(class_lessons)} classes, {len(video_lessons)} videos")
     print(f"audio: {len(cards) - len(todo)} recorded, {len(todo)} missing (audio-todo.csv)")
     return 0
 

@@ -2179,7 +2179,7 @@
     "pt": "A explicação foi insuficiente para a equipe entender o risco.",
     "en": "The explanation was inadequate for the team to understand the risk.",
     "notes": ["inadequate / adequate", "insuficiente · adequate = suficiente"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:career-ladders-and-the-three-meanings-of-render"],
     "audio": false
   },
   {
@@ -2195,7 +2195,7 @@
     "pt": "Quando a primeira estratégia falhou, o time mudou rapidamente para outra.",
     "en": "When the first strategy failed, the team quickly pivoted to a new one.",
     "notes": ["pivot", "mudar de estratégia · pivot / pivoted / pivoted"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2203,7 +2203,7 @@
     "pt": "Mesmo depois de todo o esforço, a meta continuou fora do meu alcance.",
     "en": "Even after all that effort, the goal remained out of reach.",
     "notes": ["out of reach", "fora do alcance"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2211,7 +2211,7 @@
     "pt": "Fiquei intrigado com a ideia e quis saber mais.",
     "en": "I was intrigued by the idea and wanted to learn more.",
     "notes": ["intrigued by", "intrigado com, curioso com"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2219,7 +2219,7 @@
     "pt": "Depois de rever as restrições, a Dinamarca saiu das opções para a viagem.",
     "en": "After reviewing the constraints, Denmark was off the table for the trip.",
     "notes": ["off the table", "fora das opções"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2227,7 +2227,7 @@
     "pt": "O prazo foi uma restrição que limitou nossas opções.",
     "en": "The deadline was a constraint that limited our options.",
     "notes": ["constraint", "restrição · verbo: constrain / constrained / constrained"],
-    "sources": ["class:class-2026-12-03"],
+    "sources": ["class:class-2026-12-03", "spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   },
   {
@@ -2255,6 +2255,361 @@
       "egoísta, não considera as necessidades dos outros (diferente de full of yourself = convencido/arrogante)"
     ],
     "sources": ["class:class-2026-12-03"],
+    "audio": false
+  },
+  {
+    "id": "acd80b1f63",
+    "pt": "Apesar das diferenças, acabamos virando amigas improváveis.",
+    "en": "Despite our differences, we made for unlikely friends.",
+    "notes": [
+      "make for (unlikely friends)",
+      "acabar virando, resultar em; unlikely friends = amigos que ninguém imaginaria juntos"
+    ],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "79d59c7dd4",
+    "pt": "No começo, eu queria subir na carreira o mais rápido possível.",
+    "en": "At first, I wanted to climb the career ladder as quickly as possible.",
+    "notes": ["climb the career ladder", "subir na hierarquia, de cargo em cargo"],
+    "sources": [
+      "video:the-best-career-path-isnt-always-a-straight-line",
+      "spoken-english:career-ladders-and-the-three-meanings-of-render"
+    ],
+    "audio": false
+  },
+  {
+    "id": "418da48ad1",
+    "pt": "Eu estava muito concentrado nas posições que ocupava.",
+    "en": "I was preoccupied with the positions I held.",
+    "notes": ["preoccupied with", "muito preocupado ou absorvido por algo (o vídeo usa \"preoccupied by\")"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "68fc36bf71",
+    "pt": "O próximo passo óbvio nem sempre era atraente.",
+    "en": "The obvious next step wasn't always appealing.",
+    "notes": ["appealing", "atraente, interessante"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "cdd6974614",
+    "pt": "Minha carreira parecia estar no caminho certo, mas eu não estava satisfeito.",
+    "en": "My career seemed to be on track, but I wasn't satisfied.",
+    "notes": ["on track", "no caminho certo, conforme o planejado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "8a25b85be3",
+    "pt": "A escada corporativa estava me impedindo de explorar outras opções.",
+    "en": "The corporate ladder was holding me back from exploring other options.",
+    "notes": ["hold someone back", "impedir alguém de avançar · hold / held / held"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "125c39858b",
+    "pt": "Essa ideia pegou rápido entre as pessoas do time.",
+    "en": "The idea quickly stuck with people on the team.",
+    "notes": ["an idea sticks", "uma ideia pega, fica na memória · stick / stuck / stuck"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "9af754bca5",
+    "pt": "Não quero ser promovido só por ter feito um ótimo trabalho.",
+    "en": "I don't want to be promoted just because I did a great job.",
+    "notes": ["be promoted", "ser promovido; ir bem não quer dizer querer subir de cargo"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "18a1284828",
+    "pt": "Nem todo mundo aprende do mesmo jeito.",
+    "en": "Learning isn't one-size-fits-all.",
+    "notes": ["one-size-fits-all", "solução única que serve para todo mundo"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d9e18fec95",
+    "pt": "Precisamos estar abertos às oportunidades que surgirem.",
+    "en": "We need to be open to the opportunities that come our way.",
+    "notes": ["come someone's way", "surgir para alguém"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "50f282d199",
+    "pt": "Não deixe os cargos que você ocupou definirem quem você é.",
+    "en": "Don't let the job titles you've held define your identity.",
+    "notes": ["hold a title", "ocupar um cargo; define your identity = definir quem você é"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d0f9ffdf6d",
+    "pt": "Quero deixar o modelo tradicional de promoções e construir meu próprio caminho profissional.",
+    "en": "I want to step off the traditional ladder and build my own career path.",
+    "notes": ["step off the ladder", "deixar o modelo tradicional de subir de cargo em cargo"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "683bbc1395",
+    "pt": "O primeiro plantão pode ser intimidador, mas o runbook ajuda.",
+    "en": "The first on-call shift can be intimidating, but the runbook helps.",
+    "notes": ["intimidating", "intimidador, que assusta um pouco"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "fe4c8c03ff",
+    "pt": "Na minha reunião individual, falei das minhas aspirações para o próximo ano.",
+    "en": "In my one-on-one, I talked about my aspirations for next year.",
+    "notes": ["aspirations", "aspirações: o que a pessoa quer alcançar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "93f73fc567",
+    "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas.",
+    "en": "Too much conformity in code reviews can block new ideas.",
+    "notes": ["conformity", "conformismo: pressão para seguir o mesmo padrão do grupo"],
+    "sources": [
+      "video:the-best-career-path-isnt-always-a-straight-line",
+      "spoken-english:career-ladders-and-the-three-meanings-of-render"
+    ],
+    "audio": false
+  },
+  {
+    "id": "20ba270c3a",
+    "pt": "Depois da migração, nosso pipeline antigo ficou irreconhecível.",
+    "en": "After the migration, our old pipeline was unrecognizable.",
+    "notes": ["unrecognizable", "irreconhecível, de tão mudado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "559918602b",
+    "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+    "en": "Once we automated the deploy, the manual checklist became redundant.",
+    "notes": [
+      "redundant",
+      "desnecessário, que já não faz falta (em infraestrutura, redundância é outra coisa: ter uma reserva)"
+    ],
+    "sources": [
+      "video:the-best-career-path-isnt-always-a-straight-line",
+      "spoken-english:career-ladders-and-the-three-meanings-of-render"
+    ],
+    "audio": false
+  },
+  {
+    "id": "2ed1689991",
+    "pt": "Toda semana eu seleciono uma lista curta de artigos da AWS para o time.",
+    "en": "I curate a short list of AWS articles for the team every week.",
+    "notes": ["curate", "selecionar e organizar com cuidado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "1300988724",
+    "pt": "Os engenheiros seniores não têm o monopólio das boas ideias.",
+    "en": "Senior engineers don't have a monopoly on good ideas.",
+    "notes": [
+      "have a monopoly on",
+      "ter o monopólio de, ser o único que tem; no one has a monopoly on wisdom = ninguém é dono do conhecimento"
+    ],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "de956e90da",
+    "pt": "O programa de mentoria forma pares entre desenvolvedores de times diferentes, sem considerar cargo ou contatos prévios.",
+    "en": "The mentoring program blind-matches developers from different teams.",
+    "notes": ["blind-match", "formar pares sem considerar cargo ou contatos prévios"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "612ae7bd03",
+    "pt": "Para mim, crescer na carreira é aprender coisas novas, não só ganhar um cargo novo.",
+    "en": "For me, career progression means learning new skills, not only getting a new title.",
+    "notes": ["progression", "crescer na carreira, avançar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "d47affd194",
+    "pt": "Aprender ferramentas diferentes me deu resiliência quando meu time foi reorganizado.",
+    "en": "Learning different tools gave me resilience when my team was reorganized.",
+    "notes": ["resilience", "resiliência: capacidade de se recuperar e se adaptar"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "65cb5a8eb6",
+    "pt": "Não descarte a sugestão do estagiário só porque ela é simples.",
+    "en": "Don't discount the intern's suggestion just because it's simple.",
+    "notes": ["discount (an idea)", "descartar, não levar a sério (uma ideia)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "26d7c6e21b",
+    "pt": "O time todo aceitou de bom grado o novo rodízio de plantão.",
+    "en": "The whole team embraced the new on-call rotation.",
+    "notes": ["embrace", "acolher, aceitar de bom grado"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "cdf1acba20",
+    "pt": "Um bom gestor valoriza a singularidade de cada pessoa.",
+    "en": "A good manager values each person's uniqueness.",
+    "notes": ["uniqueness", "singularidade, o que torna alguém único"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "f26e0cbff2",
+    "pt": "Virei defensor de infraestrutura como código na minha empresa.",
+    "en": "I became an advocate for infrastructure as code at my company.",
+    "notes": ["advocate", "defensor de uma ideia (como verbo: defender)"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "04275848ff",
+    "pt": "Precisamos de engenheiros adaptáveis, que saibam trabalhar tanto com nuvem quanto em ambientes locais.",
+    "en": "We need adaptable engineers who can work across cloud and on-premises environments.",
+    "notes": ["adaptable", "adaptável, que se ajusta às mudanças"],
+    "sources": ["video:the-best-career-path-isnt-always-a-straight-line"],
+    "audio": false
+  },
+  {
+    "id": "3dd51d9e1b",
+    "pt": "Este curso é pensado para iniciantes.",
+    "en": "This course caters to beginners.",
+    "notes": [
+      "cater to",
+      "atender às necessidades de; ser voltado para um público (cater / catered / catered)"
+    ],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "f3a73c74e0",
+    "pt": "O checklist antigo cumpriu seu papel, mas agora o pipeline faz esse trabalho.",
+    "en": "The old checklist fulfilled its purpose, but now the pipeline does that job.",
+    "notes": ["fulfill a purpose", "cumprir um propósito, servir ao objetivo (no inglês britânico: fulfil)"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "b3ac661878",
+    "pt": "Nosso tempo de deploy caiu drasticamente depois que adicionamos cache.",
+    "en": "Our deploy time dropped drastically after we added caching.",
+    "notes": ["drastically", "drasticamente: muito e de forma marcante"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "78ff9cddb0",
+    "pt": "A queda deixou o painel inútil por uma hora.",
+    "en": "The outage rendered the dashboard useless for an hour.",
+    "notes": [
+      "render (+ something + adjective)",
+      "deixar algo de certo jeito; fazer algo se tornar (formal)"
+    ],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "dd48fdc258",
+    "pt": "Não trabalho em horário comercial fixo: meus plantões mudam toda semana.",
+    "en": "I don't work a 9-to-5: my on-call shifts change every week.",
+    "notes": ["9-to-5 (nine-to-five)", "emprego com horário comercial fixo, das 9h às 17h"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "63839ad0c2",
+    "pt": "A empresa fez uma pesquisa para perguntar aos engenheiros sobre trabalho remoto.",
+    "en": "The company ran a survey to ask engineers about remote work.",
+    "notes": ["survey", "pesquisa, levantamento (conduct / run a survey = fazer uma pesquisa)"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "81629f7cce",
+    "pt": "A maioria das pessoas vai mudar de emprego muitas vezes ao longo da vida.",
+    "en": "Most people will change jobs many times in their lifetime.",
+    "notes": ["lifetime (in your lifetime)", "a vida inteira; ao longo da vida"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "976c393f90",
+    "pt": "A equipe de suporte prestou assistência aos clientes durante a queda.",
+    "en": "The support team rendered assistance to customers during the outage.",
+    "notes": [
+      "render assistance",
+      "prestar ajuda, socorro ou assistência (formal; render a service = prestar um serviço)"
+    ],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "f47057a8e2",
+    "pt": "Depois da tempestade, a estrada para o escritório ficou intransitável.",
+    "en": "After the storm, the road to the office was impassable.",
+    "notes": ["impassable", "intransitável, por onde não dá para passar"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "12a75b323e",
+    "pt": "Meu PC levou vinte minutos para renderizar o vídeo de melhores momentos.",
+    "en": "My PC took twenty minutes to render the highlight video.",
+    "notes": ["render a video", "renderizar: gerar o vídeo ou a imagem final no computador"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "91a4153a1e",
+    "pt": "Sem os logs, a reunião sobre o incidente não fazia sentido.",
+    "en": "Without logs, the meeting about the incident was pointless.",
+    "notes": ["pointless", "sem sentido, inútil"],
+    "sources": ["spoken-english:career-ladders-and-the-three-meanings-of-render"],
+    "audio": false
+  },
+  {
+    "id": "59ec8fce6c",
+    "pt": "Um processo inflexível pode atrasar a resposta a incidentes.",
+    "en": "A rigid process can slow down incident response.",
+    "notes": ["rigid", "rígido, inflexível"],
+    "sources": ["spoken-english:the-squiggly-career-creating-your-own-path"],
+    "audio": false
+  },
+  {
+    "id": "9ec412e1a5",
+    "pt": "Senti que perdi a ligação com o projeto depois que a equipe mudou.",
+    "en": "I felt disconnected from the project after the team changed.",
+    "notes": ["disconnected from", "desconectado de; sem sentir ligação com algo"],
+    "sources": ["spoken-english:the-squiggly-career-creating-your-own-path"],
+    "audio": false
+  },
+  {
+    "id": "310d0a34d4",
+    "pt": "Um dos meus objetivos é liderar um projeto de confiabilidade.",
+    "en": "One of my ambitions is to lead a reliability project.",
+    "notes": ["ambition", "ambição, objetivo importante que se quer alcançar"],
+    "sources": ["spoken-english:the-squiggly-career-creating-your-own-path"],
     "audio": false
   }
 ]

@@ -231,6 +231,255 @@
     "related": ["vocabulary-3"]
   },
   {
+    "slug": "career-ladders-and-the-three-meanings-of-render",
+    "kind": "story",
+    "title": "Career Ladders and the Three Meanings of “Render”",
+    "paragraphs": [
+      "A career ladder is the classic picture of a career: you start at the bottom and climb, one promotion at a time, until you reach the top.",
+      "The idea is about a hundred years old. In the early 1900s, companies wanted workers who followed the rules, so conformity and control were seen as important values. The ladder catered to the workers of that time: it gave them a clear goal, and it gave managers a simple way to motivate and organize them. For its time, it fulfilled its purpose.",
+      "Since then, the way we work has changed drastically. People change jobs, change fields and work at all kinds of hours. For many of them, a single fixed ladder is now an inadequate model, and sometimes a redundant one.",
+      "The lesson gives two numbers to show this. According to a 2018 YouGov survey of UK workers, only 6% work a “normal” 9-to-5 day. And McCrindle, an Australian social research agency, says the average Australian will have 17 employers and 5 different careers in their lifetime.",
+      "The lesson also teaches one useful verb: render. It has three meanings, with examples below."
+    ],
+    "audio": [],
+    "pdf": null,
+    "credit": "Our summary of the Spoken English lesson by Vinayak K Ramachandran. The numbers are the lesson's claims, credited to YouGov (2018) and McCrindle.",
+    "focus": {
+      "word": "render",
+      "senses": [
+        {
+          "meaning": "To make someone or something become a certain way (render + something + adjective). It sounds formal.",
+          "examples": [
+            {
+              "en": "His behaviour rendered the situation even more complicated.",
+              "plain": "His behaviour made the situation more complicated."
+            },
+            {
+              "en": "The heavy rain rendered the roads impassable.",
+              "plain": "The heavy rain made the roads impossible to use."
+            },
+            {
+              "en": "His explanation rendered the whole discussion pointless.",
+              "plain": "His explanation made the discussion seem pointless."
+            }
+          ]
+        },
+        {
+          "meaning": "To provide or give a service or help.",
+          "examples": [
+            {
+              "en": "The company rendered excellent services to its customers.",
+              "plain": "The company provided excellent services."
+            },
+            {
+              "en": "The doctor rendered immediate assistance to the injured man.",
+              "plain": "The doctor provided immediate help."
+            }
+          ]
+        },
+        {
+          "meaning": "In technology and design: to create or display an image, a video or other visual output.",
+          "examples": [
+            {
+              "en": "My computer is taking a long time to render the video."
+            },
+            {
+              "en": "The 3D designer rendered a realistic image of the building."
+            }
+          ]
+        }
+      ]
+    },
+    "questions": [
+      "Does your career look more like a ladder or a squiggle? Answer in two or three sentences and use “render” in one of them."
+    ],
+    "items": [
+      {
+        "term": "career ladder (climb the career ladder)",
+        "definition": "a carreira como uma escada de promoções; subir de cargo em cargo",
+        "en": "At first, I wanted to climb the career ladder as quickly as possible.",
+        "pt": "No começo, eu queria subir na carreira o mais rápido possível.",
+        "cardId": "79d59c7dd4"
+      },
+      {
+        "term": "conformity",
+        "definition": "conformismo: seguir as regras e o padrão do grupo",
+        "en": "Too much conformity in code reviews can block new ideas.",
+        "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas.",
+        "cardId": "93f73fc567"
+      },
+      {
+        "term": "cater to",
+        "definition": "atender às necessidades de; ser voltado para um público (cater / catered / catered)",
+        "en": "This course caters to beginners.",
+        "pt": "Este curso é pensado para iniciantes.",
+        "cardId": "3dd51d9e1b"
+      },
+      {
+        "term": "fulfill a purpose",
+        "definition": "cumprir um propósito, servir ao objetivo (no inglês britânico: fulfil)",
+        "en": "The old checklist fulfilled its purpose, but now the pipeline does that job.",
+        "pt": "O checklist antigo cumpriu seu papel, mas agora o pipeline faz esse trabalho.",
+        "cardId": "f3a73c74e0"
+      },
+      {
+        "term": "drastically",
+        "definition": "drasticamente: muito e de forma marcante",
+        "en": "Our deploy time dropped drastically after we added caching.",
+        "pt": "Nosso tempo de deploy caiu drasticamente depois que adicionamos cache.",
+        "cardId": "b3ac661878"
+      },
+      {
+        "term": "render (+ something + adjective)",
+        "definition": "deixar algo de certo jeito; fazer algo se tornar (formal)",
+        "en": "The outage rendered the dashboard useless for an hour.",
+        "pt": "A queda deixou o painel inútil por uma hora.",
+        "cardId": "78ff9cddb0"
+      },
+      {
+        "term": "inadequate",
+        "definition": "insuficiente, que não atende ao que se precisa",
+        "en": "The explanation was inadequate for the team to understand the risk.",
+        "pt": "A explicação foi insuficiente para a equipe entender o risco.",
+        "cardId": "32ec286b3b"
+      },
+      {
+        "term": "redundant",
+        "definition": "desnecessário, que já não faz falta",
+        "en": "Once we automated the deploy, the manual checklist became redundant.",
+        "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+        "cardId": "559918602b"
+      },
+      {
+        "term": "9-to-5 (nine-to-five)",
+        "definition": "emprego com horário comercial fixo, das 9h às 17h",
+        "en": "I don't work a 9-to-5: my on-call shifts change every week.",
+        "pt": "Não trabalho em horário comercial fixo: meus plantões mudam toda semana.",
+        "cardId": "dd48fdc258"
+      },
+      {
+        "term": "survey",
+        "definition": "pesquisa, levantamento (conduct / run a survey = fazer uma pesquisa)",
+        "en": "The company ran a survey to ask engineers about remote work.",
+        "pt": "A empresa fez uma pesquisa para perguntar aos engenheiros sobre trabalho remoto.",
+        "cardId": "63839ad0c2"
+      },
+      {
+        "term": "lifetime (in your lifetime)",
+        "definition": "a vida inteira; ao longo da vida",
+        "en": "Most people will change jobs many times in their lifetime.",
+        "pt": "A maioria das pessoas vai mudar de emprego muitas vezes ao longo da vida.",
+        "cardId": "81629f7cce"
+      },
+      {
+        "term": "render assistance",
+        "definition": "prestar ajuda, socorro ou assistência (formal; render a service = prestar um serviço)",
+        "en": "The support team rendered assistance to customers during the outage.",
+        "pt": "A equipe de suporte prestou assistência aos clientes durante a queda.",
+        "cardId": "976c393f90"
+      },
+      {
+        "term": "impassable",
+        "definition": "intransitável, por onde não dá para passar",
+        "en": "After the storm, the road to the office was impassable.",
+        "pt": "Depois da tempestade, a estrada para o escritório ficou intransitável.",
+        "cardId": "f47057a8e2"
+      },
+      {
+        "term": "render a video",
+        "definition": "renderizar: gerar o vídeo ou a imagem final no computador",
+        "en": "My PC took twenty minutes to render the highlight video.",
+        "pt": "Meu PC levou vinte minutos para renderizar o vídeo de melhores momentos.",
+        "cardId": "12a75b323e"
+      },
+      {
+        "term": "pointless",
+        "definition": "sem sentido, inútil",
+        "en": "Without logs, the meeting about the incident was pointless.",
+        "pt": "Sem os logs, a reunião sobre o incidente não fazia sentido.",
+        "cardId": "91a4153a1e"
+      }
+    ]
+  },
+  {
+    "slug": "the-squiggly-career-creating-your-own-path",
+    "kind": "story",
+    "title": "The Squiggly Career – Creating Your Own Path",
+    "paragraphs": [
+      "When Daniel left university, his plan was simple: get a good job, move up the corporate ladder and one day become a senior leader. For him, success meant going up, one promotion at a time.",
+      "At first, the plan worked. He started as a junior analyst and became a senior analyst. But the new title didn't make him happy. He felt disconnected from his job: managing people didn't interest him. What intrigued him was the creative part of the business – finding out what people need and building new ideas.",
+      "Then he met a former colleague who had pivoted from marketing to product development. She told him that her interests had changed, and she didn't want to chase a job that no longer excited her. Her story made Daniel think again about his own ambitions.",
+      "Changing careers wasn't easy. He had real constraints: bills to pay, little experience outside his field and almost no free time to study. Some jobs felt out of reach, and others were off the table because he didn't have the right qualifications.",
+      "So, instead of one big jump, he took small steps. He joined projects in other teams, went to workshops, learned about product management and talked to people from other industries. One of them gave him an idea he never forgot: you can move forward without moving up.",
+      "About a year later, he got a place on the product team. It wasn't a promotion, and the salary was almost the same. Some friends didn't understand his choice, but Daniel was excited about his work again.",
+      "Looking back, he saw that his first plan had been too rigid. His career wasn't a straight line, but he hadn't lost his direction. He had simply found a different road."
+    ],
+    "audio": [],
+    "pdf": null,
+    "credit": "Our summary of the Spoken English lesson by Vinayak K Ramachandran.",
+    "questions": [
+      "Have you ever felt disconnected from a role or project? What interested you more, and what constraints did you have?"
+    ],
+    "items": [
+      {
+        "term": "pivot",
+        "definition": "mudar de rumo ou de estratégia",
+        "en": "When the first strategy failed, the team quickly pivoted to a new one.",
+        "pt": "Quando a primeira estratégia falhou, o time mudou rapidamente para outra.",
+        "cardId": "6f2bf13567"
+      },
+      {
+        "term": "constraint",
+        "definition": "limitação ou restrição",
+        "en": "The deadline was a constraint that limited our options.",
+        "pt": "O prazo foi uma restrição que limitou nossas opções.",
+        "cardId": "fbcba67597"
+      },
+      {
+        "term": "out of reach",
+        "definition": "fora do alcance; difícil de conseguir",
+        "en": "Even after all that effort, the goal remained out of reach.",
+        "pt": "Mesmo depois de todo o esforço, a meta continuou fora do meu alcance.",
+        "cardId": "15b892362c"
+      },
+      {
+        "term": "off the table",
+        "definition": "fora de cogitação, indisponível como opção",
+        "en": "After reviewing the constraints, Denmark was off the table for the trip.",
+        "pt": "Depois de rever as restrições, a Dinamarca saiu das opções para a viagem.",
+        "cardId": "a489264bbd"
+      },
+      {
+        "term": "intrigue (be intrigued by)",
+        "definition": "despertar curiosidade ou interesse",
+        "en": "I was intrigued by the idea and wanted to learn more.",
+        "pt": "Fiquei intrigado com a ideia e quis saber mais.",
+        "cardId": "d0a5ec2798"
+      },
+      {
+        "term": "rigid",
+        "definition": "rígido, inflexível",
+        "en": "A rigid process can slow down incident response.",
+        "pt": "Um processo inflexível pode atrasar a resposta a incidentes.",
+        "cardId": "59ec8fce6c"
+      },
+      {
+        "term": "disconnected from",
+        "definition": "desconectado de; sem sentir ligação com algo",
+        "en": "I felt disconnected from the project after the team changed.",
+        "pt": "Senti que perdi a ligação com o projeto depois que a equipe mudou.",
+        "cardId": "9ec412e1a5"
+      },
+      {
+        "term": "ambition",
+        "definition": "ambição, objetivo importante que se quer alcançar",
+        "en": "One of my ambitions is to lead a reliability project.",
+        "pt": "Um dos meus objetivos é liderar um projeto de confiabilidade.",
+        "cardId": "310d0a34d4"
+      }
+    ]
+  },
+  {
     "slug": "vocabulary-1",
     "kind": "vocabulary",
     "title": "Vocabulary Reciting Exercise 1",
@@ -405,7 +654,7 @@
         "cardId": "b61c9a9a9a"
       }
     ],
-    "pdf": "/lessons/speaking-practice-1/speaking-practice-1.pdf"
+    "pdf": null
   },
   {
     "slug": "class-2026-12-03",
@@ -1482,6 +1731,2097 @@
         "en": "From now onwards, every change goes through the pipeline.",
         "pt": "A partir de agora, toda mudança passa pelo pipeline.",
         "cardId": "50c40e5bed"
+      }
+    ]
+  },
+  {
+    "slug": "the-best-career-path-isnt-always-a-straight-line",
+    "kind": "video",
+    "title": "The best career path isn't always a straight line",
+    "pdf": null,
+    "speakers": "Sarah Ellis and Helen Tupper",
+    "summary": "A TED talk on \"squiggly careers\": why the career ladder holds people back, and how to explore your own path, keep learning and help others do the same.",
+    "video": {
+      "youtubeId": "1ALfKWG2nmw",
+      "url": "https://www.youtube.com/watch?v=1ALfKWG2nmw",
+      "ted": "https://www.ted.com/talks/sarah_ellis_and_helen_tupper_the_best_career_path_isn_t_always_a_straight_line",
+      "credit": "TED Talk by Sarah Ellis and Helen Tupper. Transcript: TED's English subtitles.",
+      "license": "CC BY-NC-ND 4.0",
+      "duration": 571
+    },
+    "sections": [
+      {
+        "start": 13,
+        "title": "Duas amigas e a escada",
+        "summary": "Elas queriam subir rápido na carreira, de cargo em cargo, mas o próximo passo nem sempre era atraente. A carreira passou a ter curvas: \"squiggly\"."
+      },
+      {
+        "start": 82,
+        "title": "Carreiras com curvas, na prática",
+        "summary": "O que é uma carreira \"squiggly\": cheia de incerteza e de possibilidades. Os exemplos das duas e a reação das pessoas à ideia."
+      },
+      {
+        "start": 156,
+        "title": "O legado da escada",
+        "summary": "A escada ainda está em toda parte: na pergunta da entrevista, em quem não quer ser promovido e no acesso ao aprendizado, que depende do nível hierárquico."
+      },
+      {
+        "start": 187,
+        "title": "Um modelo de outra época",
+        "summary": "A escada nasceu no início dos anos 1900, num mundo de conformidade e controle. Hoje ela limita o aprendizado e as oportunidades."
+      },
+      {
+        "start": 251,
+        "title": "Cada um cuida do próprio aprendizado",
+        "summary": "Você monta o seu próprio plano de aprendizado: palestras, livros, podcasts. Ninguém é dono do conhecimento."
+      },
+      {
+        "start": 298,
+        "title": "Aprender uns com os outros",
+        "summary": "O exemplo da MVF: funcionários formam pares para aprender uns com os outros, sem barreiras de cargo nem de contatos."
+      },
+      {
+        "start": 327,
+        "title": "Progresso não é só promoção",
+        "summary": "Explorar possibilidades, usar as habilidades de novas formas e criar conexões aumenta a resiliência."
+      },
+      {
+        "start": 390,
+        "title": "As empresas também precisam apoiar",
+        "summary": "A \"Dream Academy\" da Cook ajuda funcionários a explorar interesses e a retomar planos que haviam deixado de lado."
+      },
+      {
+        "start": 437,
+        "title": "Talentos, não títulos",
+        "summary": "A identidade não deve ser o cargo. Há espaço para todos terem sucesso, cada um do seu jeito."
+      },
+      {
+        "start": 502,
+        "title": "Um convite para agir",
+        "summary": "Mais do que repensar: refazer. Gestores e mentores podem ajudar as pessoas a deixar o modelo de subir de cargo em cargo e seguir uma carreira não linear."
+      }
+    ],
+    "transcript": [
+      {
+        "start": 13.16,
+        "end": 16.04,
+        "speaker": "Helen Tupper",
+        "text": "When we met at university 20 years ago,"
+      },
+      {
+        "start": 16.04,
+        "end": 18.2,
+        "speaker": "Helen Tupper",
+        "text": "we made for unlikely friends."
+      },
+      {
+        "start": 18.2,
+        "end": 21.0,
+        "speaker": "Helen Tupper",
+        "text": "I'm an extrovert who gets involved in everything"
+      },
+      {
+        "start": 21.0,
+        "end": 23.12,
+        "speaker": "Helen Tupper",
+        "text": "and talks to anyone,"
+      },
+      {
+        "start": 23.12,
+        "end": 25.56,
+        "speaker": "Sarah Ellis",
+        "text": "and I'm an introverted ideas person"
+      },
+      {
+        "start": 25.56,
+        "end": 29.2,
+        "speaker": "Sarah Ellis",
+        "text": "who finds extroverts energizing but a bit intimidating."
+      },
+      {
+        "start": 29.2,
+        "end": 33.56,
+        "speaker": "Helen Tupper",
+        "text": "Despite our differences, we both had an ambition to climb the ladder"
+      },
+      {
+        "start": 33.56,
+        "end": 36.16,
+        "speaker": "Helen Tupper",
+        "text": "and have a successful career."
+      },
+      {
+        "start": 36.16,
+        "end": 39.96,
+        "speaker": "Sarah Ellis",
+        "text": "We were motivated by how far and how fast we could progress,"
+      },
+      {
+        "start": 39.96,
+        "end": 44.56,
+        "speaker": "Sarah Ellis",
+        "text": "and we thought that our route to the top would look something a bit like this."
+      },
+      {
+        "start": 44.56,
+        "end": 46.4,
+        "speaker": "Sarah Ellis",
+        "text": "And in those first few years of work,"
+      },
+      {
+        "start": 46.4,
+        "end": 48.92,
+        "speaker": "Sarah Ellis",
+        "text": "we were all about promotions and pay rises."
+      },
+      {
+        "start": 48.92,
+        "end": 51.56,
+        "speaker": "Sarah Ellis",
+        "text": "We were preoccupied by the positions that we held"
+      },
+      {
+        "start": 51.56,
+        "end": 54.48,
+        "speaker": "Sarah Ellis",
+        "text": "and how senior our job titles sounded."
+      },
+      {
+        "start": 54.48,
+        "end": 57.64,
+        "speaker": "Sarah Ellis",
+        "text": "And on the surface, everything seemed to be on track."
+      },
+      {
+        "start": 57.64,
+        "end": 59.64,
+        "speaker": "Sarah Ellis",
+        "text": "But we started to get the sense"
+      },
+      {
+        "start": 59.64,
+        "end": 62.92,
+        "speaker": "Sarah Ellis",
+        "text": "that the ladder might actually be holding us back."
+      },
+      {
+        "start": 62.92,
+        "end": 66.16,
+        "speaker": "Sarah Ellis",
+        "text": "The obvious next step wasn't always the most appealing,"
+      },
+      {
+        "start": 66.16,
+        "end": 68.92,
+        "speaker": "Sarah Ellis",
+        "text": "and we were both excited about exploring opportunities"
+      },
+      {
+        "start": 68.92,
+        "end": 72.8,
+        "speaker": "Sarah Ellis",
+        "text": "that weren't necessarily based on what we'd done before."
+      },
+      {
+        "start": 72.8,
+        "end": 75.04,
+        "speaker": "Sarah Ellis",
+        "text": "It wasn't what we'd anticipated,"
+      },
+      {
+        "start": 75.04,
+        "end": 80.68,
+        "speaker": "Sarah Ellis",
+        "text": "but our careers had started to look and feel much more like this."
+      },
+      {
+        "start": 80.68,
+        "end": 82.24,
+        "speaker": "Sarah Ellis",
+        "text": "Squiggly."
+      },
+      {
+        "start": 82.24,
+        "end": 85.92,
+        "speaker": "Helen Tupper",
+        "text": "A squiggly career is both full of uncertainty"
+      },
+      {
+        "start": 85.92,
+        "end": 88.0,
+        "speaker": "Helen Tupper",
+        "text": "and full of possibility."
+      },
+      {
+        "start": 88.0,
+        "end": 90.28,
+        "speaker": "Helen Tupper",
+        "text": "Change is happening all of the time."
+      },
+      {
+        "start": 90.28,
+        "end": 91.76,
+        "speaker": "Helen Tupper",
+        "text": "Some of it is in our control,"
+      },
+      {
+        "start": 91.76,
+        "end": 93.36,
+        "speaker": "Helen Tupper",
+        "text": "and some of it's not."
+      },
+      {
+        "start": 93.36,
+        "end": 96.2,
+        "speaker": "Helen Tupper",
+        "text": "Success isn't one-size-fits-all."
+      },
+      {
+        "start": 96.2,
+        "end": 99.16,
+        "speaker": "Helen Tupper",
+        "text": "Our squiggles are as individual as we are."
+      },
+      {
+        "start": 99.16,
+        "end": 101.12,
+        "speaker": "Helen Tupper",
+        "text": "And for me, that's meant a career"
+      },
+      {
+        "start": 101.12,
+        "end": 104.88,
+        "speaker": "Helen Tupper",
+        "text": "where I've moved from working on foldable credit cards in one company --"
+      },
+      {
+        "start": 104.88,
+        "end": 106.4,
+        "speaker": "Helen Tupper",
+        "text": "they didn't catch on --"
+      },
+      {
+        "start": 106.4,
+        "end": 108.88,
+        "speaker": "Helen Tupper",
+        "text": "to building and launching a loyalty app for another."
+      },
+      {
+        "start": 108.88,
+        "end": 111.08,
+        "speaker": "Helen Tupper",
+        "text": "And that one is still going."
+      },
+      {
+        "start": 111.08,
+        "end": 113.4,
+        "speaker": "Sarah Ellis",
+        "text": "And I've moved from making magazines"
+      },
+      {
+        "start": 113.4,
+        "end": 115.4,
+        "speaker": "Sarah Ellis",
+        "text": "to working on food waste,"
+      },
+      {
+        "start": 115.4,
+        "end": 117.0,
+        "speaker": "Sarah Ellis",
+        "text": "from a five- to a four-day week"
+      },
+      {
+        "start": 117.0,
+        "end": 121.28,
+        "speaker": "Sarah Ellis",
+        "text": "so I could spend more time on personal projects and volunteering."
+      },
+      {
+        "start": 121.28,
+        "end": 125.04,
+        "speaker": "Sarah Ellis",
+        "text": "I've already had more jobs and worked in more organizations"
+      },
+      {
+        "start": 125.04,
+        "end": 126.24,
+        "speaker": "Sarah Ellis",
+        "text": "than my dad,"
+      },
+      {
+        "start": 126.24,
+        "end": 129.36,
+        "speaker": "Sarah Ellis",
+        "text": "and he's been working for twice as long as I have."
+      },
+      {
+        "start": 129.36,
+        "end": 132.16,
+        "speaker": "Sarah Ellis",
+        "text": "And I'm the rule, not the exception."
+      },
+      {
+        "start": 132.16,
+        "end": 136.04,
+        "speaker": "Helen Tupper",
+        "text": "When we started to share the idea of squiggly careers with people,"
+      },
+      {
+        "start": 136.04,
+        "end": 138.28,
+        "speaker": "Helen Tupper",
+        "text": "we were surprised by how much it stuck."
+      },
+      {
+        "start": 138.28,
+        "end": 140.16,
+        "speaker": "Helen Tupper",
+        "text": "It seemed to give people something"
+      },
+      {
+        "start": 140.16,
+        "end": 143.04,
+        "speaker": "Helen Tupper",
+        "text": "that perhaps they didn't even know that they needed,"
+      },
+      {
+        "start": 143.04,
+        "end": 147.96,
+        "speaker": "Helen Tupper",
+        "text": "a way of describing both their experiences and their aspirations."
+      },
+      {
+        "start": 147.96,
+        "end": 150.12,
+        "speaker": "Helen Tupper",
+        "text": "Someone even told us that they took our book,"
+      },
+      {
+        "start": 150.12,
+        "end": 152.2,
+        "speaker": "Helen Tupper",
+        "text": "which has a big squiggle on the front of it,"
+      },
+      {
+        "start": 152.2,
+        "end": 153.4,
+        "speaker": "Helen Tupper",
+        "text": "into a job interview,"
+      },
+      {
+        "start": 153.4,
+        "end": 156.48,
+        "speaker": "Helen Tupper",
+        "text": "as a way of describing their career so far."
+      },
+      {
+        "start": 156.48,
+        "end": 159.6,
+        "speaker": "Helen Tupper",
+        "text": "But we underestimated one big problem:"
+      },
+      {
+        "start": 159.6,
+        "end": 162.4,
+        "speaker": "Helen Tupper",
+        "text": "the legacy of the ladder is all around us."
+      },
+      {
+        "start": 162.4,
+        "end": 166.36,
+        "speaker": "Helen Tupper",
+        "text": "It's in the companies that we work in and the conversations that we have."
+      },
+      {
+        "start": 166.36,
+        "end": 169.0,
+        "speaker": "Helen Tupper",
+        "text": "It sounds like being asked in a job interview,"
+      },
+      {
+        "start": 169.0,
+        "end": 172.08,
+        "speaker": "Helen Tupper",
+        "text": "\"Where do you see yourself in five years' time?\""
+      },
+      {
+        "start": 172.08,
+        "end": 176.4,
+        "speaker": "Helen Tupper",
+        "text": "It's the uncomfortable question of how we reward and motivate people"
+      },
+      {
+        "start": 176.4,
+        "end": 180.16,
+        "speaker": "Helen Tupper",
+        "text": "who do a great job but don't want to be promoted."
+      },
+      {
+        "start": 180.16,
+        "end": 183.48,
+        "speaker": "Helen Tupper",
+        "text": "And it's the unfairness of our learning being unlocked"
+      },
+      {
+        "start": 183.48,
+        "end": 187.12,
+        "speaker": "Helen Tupper",
+        "text": "by the level that we reach in an organization."
+      },
+      {
+        "start": 187.12,
+        "end": 191.28,
+        "speaker": "Sarah Ellis",
+        "text": "Career ladders were created as a way to manage and motivate"
+      },
+      {
+        "start": 191.28,
+        "end": 193.76,
+        "speaker": "Sarah Ellis",
+        "text": "a whole new generation of workers --"
+      },
+      {
+        "start": 193.76,
+        "end": 196.08,
+        "speaker": "Sarah Ellis",
+        "text": "in the early 1900s."
+      },
+      {
+        "start": 196.08,
+        "end": 200.48,
+        "speaker": "Sarah Ellis",
+        "text": "And that world of conformity and control from over 100 years ago"
+      },
+      {
+        "start": 200.48,
+        "end": 202.88,
+        "speaker": "Sarah Ellis",
+        "text": "is unrecognizable today,"
+      },
+      {
+        "start": 202.88,
+        "end": 204.2,
+        "speaker": "Sarah Ellis",
+        "text": "especially when we consider"
+      },
+      {
+        "start": 204.2,
+        "end": 207.44,
+        "speaker": "Sarah Ellis",
+        "text": "only six percent of people in the UK now work nine-to-five."
+      },
+      {
+        "start": 207.44,
+        "end": 211.88,
+        "speaker": "Sarah Ellis",
+        "text": "We can all expect to have five different types of career."
+      },
+      {
+        "start": 211.88,
+        "end": 213.76,
+        "speaker": "Sarah Ellis",
+        "text": "And the World Economic Forum estimates"
+      },
+      {
+        "start": 213.76,
+        "end": 216.88,
+        "speaker": "Sarah Ellis",
+        "text": "that 50 percent of the skills that we have right now"
+      },
+      {
+        "start": 216.88,
+        "end": 220.04,
+        "speaker": "Sarah Ellis",
+        "text": "won't be relevant by 2025."
+      },
+      {
+        "start": 220.04,
+        "end": 222.32,
+        "speaker": "Helen Tupper",
+        "text": "Ladders are limiting."
+      },
+      {
+        "start": 222.32,
+        "end": 225.44,
+        "speaker": "Helen Tupper",
+        "text": "They limit learning and they limit opportunity,"
+      },
+      {
+        "start": 225.44,
+        "end": 227.64,
+        "speaker": "Helen Tupper",
+        "text": "and if organizations don't lose the ladder,"
+      },
+      {
+        "start": 227.64,
+        "end": 230.0,
+        "speaker": "Helen Tupper",
+        "text": "they will lose their people,"
+      },
+      {
+        "start": 230.0,
+        "end": 232.48,
+        "speaker": "Helen Tupper",
+        "text": "the people that are always adapting,"
+      },
+      {
+        "start": 232.48,
+        "end": 234.12,
+        "speaker": "Helen Tupper",
+        "text": "that never stop learning"
+      },
+      {
+        "start": 234.12,
+        "end": 238.36,
+        "speaker": "Helen Tupper",
+        "text": "and who are open to the opportunities that come their way."
+      },
+      {
+        "start": 238.36,
+        "end": 241.84,
+        "speaker": "Helen Tupper",
+        "text": "2020 disrupted the way that all of us work,"
+      },
+      {
+        "start": 241.84,
+        "end": 244.4,
+        "speaker": "Helen Tupper",
+        "text": "and none of us know what will happen next."
+      },
+      {
+        "start": 244.4,
+        "end": 246.84,
+        "speaker": "Helen Tupper",
+        "text": "But one thing we can be confident about"
+      },
+      {
+        "start": 246.84,
+        "end": 251.36,
+        "speaker": "Helen Tupper",
+        "text": "is that the ladder is a redundant concept of careers."
+      },
+      {
+        "start": 251.36,
+        "end": 254.04,
+        "speaker": "Sarah Ellis",
+        "text": "Losing the ladder starts with redefining"
+      },
+      {
+        "start": 254.04,
+        "end": 256.96,
+        "speaker": "Sarah Ellis",
+        "text": "our relationship with learning at work."
+      },
+      {
+        "start": 256.96,
+        "end": 260.6,
+        "speaker": "Sarah Ellis",
+        "text": "We all now have the chance to curate our own curriculums,"
+      },
+      {
+        "start": 260.6,
+        "end": 263.48,
+        "speaker": "Sarah Ellis",
+        "text": "and we can be really creative about what that looks like,"
+      },
+      {
+        "start": 263.48,
+        "end": 265.8,
+        "speaker": "Sarah Ellis",
+        "text": "whether it's the TED Talks that you're watching,"
+      },
+      {
+        "start": 265.8,
+        "end": 267.52,
+        "speaker": "Sarah Ellis",
+        "text": "the books and blogs you're reading,"
+      },
+      {
+        "start": 267.52,
+        "end": 269.12,
+        "speaker": "Sarah Ellis",
+        "text": "the podcasts you're listening to."
+      },
+      {
+        "start": 269.12,
+        "end": 271.28,
+        "speaker": "Sarah Ellis",
+        "text": "Your learning is personal to you."
+      },
+      {
+        "start": 271.28,
+        "end": 276.48,
+        "speaker": "Sarah Ellis",
+        "text": "And the good news is, your development is no longer dependent on other people."
+      },
+      {
+        "start": 276.48,
+        "end": 281.28,
+        "speaker": "Helen Tupper",
+        "text": "Our learning can't be limited by the level we reach in an organization"
+      },
+      {
+        "start": 281.28,
+        "end": 284.4,
+        "speaker": "Helen Tupper",
+        "text": "or only available to the fortunate few."
+      },
+      {
+        "start": 284.4,
+        "end": 287.4,
+        "speaker": "Helen Tupper",
+        "text": "It's not the responsibility of a single department,"
+      },
+      {
+        "start": 287.4,
+        "end": 290.72,
+        "speaker": "Helen Tupper",
+        "text": "and it doesn't just happen when you go on a course."
+      },
+      {
+        "start": 290.72,
+        "end": 293.76,
+        "speaker": "Helen Tupper",
+        "text": "No one has a monopoly on wisdom."
+      },
+      {
+        "start": 293.76,
+        "end": 296.16,
+        "speaker": "Helen Tupper",
+        "text": "In squiggly careers, everybody is a learner,"
+      },
+      {
+        "start": 296.16,
+        "end": 298.88,
+        "speaker": "Helen Tupper",
+        "text": "and everybody is a teacher."
+      },
+      {
+        "start": 298.88,
+        "end": 301.04,
+        "speaker": "Helen Tupper",
+        "text": "We've been inspired by MVF,"
+      },
+      {
+        "start": 301.04,
+        "end": 304.76,
+        "speaker": "Helen Tupper",
+        "text": "a global technology and marketing company who've introduced a program"
+      },
+      {
+        "start": 304.76,
+        "end": 306.56,
+        "speaker": "Helen Tupper",
+        "text": "called \"Connected Learning.\""
+      },
+      {
+        "start": 306.56,
+        "end": 310.96,
+        "speaker": "Helen Tupper",
+        "text": "They blind-match their employees so that people can learn from each other"
+      },
+      {
+        "start": 310.96,
+        "end": 313.92,
+        "speaker": "Helen Tupper",
+        "text": "without barriers like what job they do or who they know"
+      },
+      {
+        "start": 313.92,
+        "end": 315.6,
+        "speaker": "Helen Tupper",
+        "text": "getting in the way."
+      },
+      {
+        "start": 315.6,
+        "end": 318.44,
+        "speaker": "Helen Tupper",
+        "text": "Their CEO, Michael Teixeira, told us,"
+      },
+      {
+        "start": 318.44,
+        "end": 321.48,
+        "speaker": "Helen Tupper",
+        "text": "\"Everybody is in charge of their own learning here."
+      },
+      {
+        "start": 321.48,
+        "end": 324.28,
+        "speaker": "Helen Tupper",
+        "text": "We all learn from each other and with each other,"
+      },
+      {
+        "start": 324.28,
+        "end": 327.68,
+        "speaker": "Helen Tupper",
+        "text": "and we're much better off as a result.\""
+      },
+      {
+        "start": 327.68,
+        "end": 332.52,
+        "speaker": "Sarah Ellis",
+        "text": "In squiggly careers, we need to change our perspective on progression."
+      },
+      {
+        "start": 332.52,
+        "end": 335.88,
+        "speaker": "Sarah Ellis",
+        "text": "The problem with career ladders is that they only go in one direction,"
+      },
+      {
+        "start": 335.88,
+        "end": 338.88,
+        "speaker": "Sarah Ellis",
+        "text": "and you can only take one step at a time."
+      },
+      {
+        "start": 338.88,
+        "end": 341.64,
+        "speaker": "Sarah Ellis",
+        "text": "If progression purely means promotion,"
+      },
+      {
+        "start": 341.64,
+        "end": 343.68,
+        "speaker": "Sarah Ellis",
+        "text": "we miss out on so many of the opportunities"
+      },
+      {
+        "start": 343.68,
+        "end": 345.56,
+        "speaker": "Sarah Ellis",
+        "text": "that are all around us."
+      },
+      {
+        "start": 345.56,
+        "end": 348.8,
+        "speaker": "Sarah Ellis",
+        "text": "We need to stop asking only, \"What job comes next?\""
+      },
+      {
+        "start": 348.8,
+        "end": 353.76,
+        "speaker": "Sarah Ellis",
+        "text": "and start asking, \"What career possibilities am I curious about?\""
+      },
+      {
+        "start": 353.76,
+        "end": 358.2,
+        "speaker": "Helen Tupper",
+        "text": "Exploring our career possibilities increases our resilience."
+      },
+      {
+        "start": 358.2,
+        "end": 360.08,
+        "speaker": "Helen Tupper",
+        "text": "It gives us more options,"
+      },
+      {
+        "start": 360.08,
+        "end": 362.44,
+        "speaker": "Helen Tupper",
+        "text": "and you create more connections."
+      },
+      {
+        "start": 362.44,
+        "end": 365.24,
+        "speaker": "Helen Tupper",
+        "text": "We see how we can use our strengths in new ways"
+      },
+      {
+        "start": 365.24,
+        "end": 368.72,
+        "speaker": "Helen Tupper",
+        "text": "and spot the skills that might be useful for our future."
+      },
+      {
+        "start": 368.72,
+        "end": 372.68,
+        "speaker": "Helen Tupper",
+        "text": "We can all start exploring our career possibilities."
+      },
+      {
+        "start": 372.68,
+        "end": 376.8,
+        "speaker": "Helen Tupper",
+        "text": "It might be an ambitious possibility that you don't feel ready for yet."
+      },
+      {
+        "start": 376.8,
+        "end": 380.12,
+        "speaker": "Helen Tupper",
+        "text": "Or perhaps it's a pivot that feels interesting,"
+      },
+      {
+        "start": 380.12,
+        "end": 381.96,
+        "speaker": "Helen Tupper",
+        "text": "but just that bit out of reach."
+      },
+      {
+        "start": 381.96,
+        "end": 385.08,
+        "speaker": "Helen Tupper",
+        "text": "Or maybe it's a dream that you've discounted."
+      },
+      {
+        "start": 385.08,
+        "end": 386.64,
+        "speaker": "Helen Tupper",
+        "text": "The most important thing"
+      },
+      {
+        "start": 386.64,
+        "end": 390.96,
+        "speaker": "Helen Tupper",
+        "text": "is that you give yourself the permission to explore."
+      },
+      {
+        "start": 390.96,
+        "end": 392.88,
+        "speaker": "Sarah Ellis",
+        "text": "And this is not a one-way street."
+      },
+      {
+        "start": 392.88,
+        "end": 396.04,
+        "speaker": "Sarah Ellis",
+        "text": "We need support from the people that we work for"
+      },
+      {
+        "start": 396.04,
+        "end": 398.68,
+        "speaker": "Sarah Ellis",
+        "text": "and the organizations that we work in."
+      },
+      {
+        "start": 398.68,
+        "end": 401.04,
+        "speaker": "Sarah Ellis",
+        "text": "And we've seen how this can work in practice"
+      },
+      {
+        "start": 401.04,
+        "end": 403.56,
+        "speaker": "Sarah Ellis",
+        "text": "at a food manufacturer called Cook."
+      },
+      {
+        "start": 403.56,
+        "end": 406.6,
+        "speaker": "Sarah Ellis",
+        "text": "They have something called the \"Dream Academy.\""
+      },
+      {
+        "start": 406.6,
+        "end": 410.2,
+        "speaker": "Sarah Ellis",
+        "text": "And in this academy, their colleagues can explore any career"
+      },
+      {
+        "start": 410.2,
+        "end": 411.68,
+        "speaker": "Sarah Ellis",
+        "text": "that they're intrigued by,"
+      },
+      {
+        "start": 411.68,
+        "end": 414.04,
+        "speaker": "Sarah Ellis",
+        "text": "in or out of the organization,"
+      },
+      {
+        "start": 414.04,
+        "end": 416.76,
+        "speaker": "Sarah Ellis",
+        "text": "and even rediscover abandoned ambitions."
+      },
+      {
+        "start": 416.76,
+        "end": 419.24,
+        "speaker": "Sarah Ellis",
+        "text": "It could be to try stand-up comedy,"
+      },
+      {
+        "start": 419.24,
+        "end": 421.08,
+        "speaker": "Sarah Ellis",
+        "text": "to write their first children's book,"
+      },
+      {
+        "start": 421.08,
+        "end": 423.08,
+        "speaker": "Sarah Ellis",
+        "text": "to move from marketing to finance,"
+      },
+      {
+        "start": 423.08,
+        "end": 424.64,
+        "speaker": "Sarah Ellis",
+        "text": "become the CEO."
+      },
+      {
+        "start": 424.64,
+        "end": 426.88,
+        "speaker": "Sarah Ellis",
+        "text": "Nothing is off the table."
+      },
+      {
+        "start": 426.88,
+        "end": 428.8,
+        "speaker": "Sarah Ellis",
+        "text": "One employee said,"
+      },
+      {
+        "start": 428.8,
+        "end": 432.16,
+        "speaker": "Sarah Ellis",
+        "text": "\"The Dream Academy didn't open doors for me."
+      },
+      {
+        "start": 432.16,
+        "end": 437.16,
+        "speaker": "Sarah Ellis",
+        "text": "It helped me to have the confidence to open them for myself.\""
+      },
+      {
+        "start": 437.16,
+        "end": 438.6,
+        "speaker": "Sarah Ellis",
+        "text": "In career ladders,"
+      },
+      {
+        "start": 438.6,
+        "end": 442.24,
+        "speaker": "Sarah Ellis",
+        "text": "our identity can become about the titles that we've held,"
+      },
+      {
+        "start": 442.24,
+        "end": 444.76,
+        "speaker": "Sarah Ellis",
+        "text": "rather than the talents that we have."
+      },
+      {
+        "start": 444.76,
+        "end": 446.36,
+        "speaker": "Sarah Ellis",
+        "text": "Everyone is talented,"
+      },
+      {
+        "start": 446.36,
+        "end": 448.72,
+        "speaker": "Sarah Ellis",
+        "text": "and we can use those talents in many ways."
+      },
+      {
+        "start": 448.72,
+        "end": 451.2,
+        "speaker": "Sarah Ellis",
+        "text": "We don't need to constrain our careers."
+      },
+      {
+        "start": 451.2,
+        "end": 455.8,
+        "speaker": "Sarah Ellis",
+        "text": "In the words of my favorite band, Fleetwood Mac, \"You can go your own way.\""
+      },
+      {
+        "start": 455.8,
+        "end": 459.4,
+        "speaker": "Helen Tupper",
+        "text": "One of the things that sticks with me from my time at Microsoft"
+      },
+      {
+        "start": 459.4,
+        "end": 462.44,
+        "speaker": "Helen Tupper",
+        "text": "is that I'd go into the office, and I'd see a sign that said,"
+      },
+      {
+        "start": 462.44,
+        "end": 464.88,
+        "speaker": "Helen Tupper",
+        "text": "\"Come as you are and do what you love.\""
+      },
+      {
+        "start": 464.88,
+        "end": 467.64,
+        "speaker": "Helen Tupper",
+        "text": "And this was more than just words on a wall."
+      },
+      {
+        "start": 467.64,
+        "end": 470.8,
+        "speaker": "Helen Tupper",
+        "text": "As a non-techie with a podcast on the side,"
+      },
+      {
+        "start": 470.8,
+        "end": 473.96,
+        "speaker": "Helen Tupper",
+        "text": "I certainly brought something different to the organization."
+      },
+      {
+        "start": 473.96,
+        "end": 476.2,
+        "speaker": "Helen Tupper",
+        "text": "But my uniqueness was embraced,"
+      },
+      {
+        "start": 476.2,
+        "end": 479.64,
+        "speaker": "Helen Tupper",
+        "text": "and there was no pressure to fit a perfect mold."
+      },
+      {
+        "start": 479.64,
+        "end": 482.2,
+        "speaker": "Helen Tupper",
+        "text": "I felt like I could be open about what I wanted to do"
+      },
+      {
+        "start": 482.2,
+        "end": 483.84,
+        "speaker": "Helen Tupper",
+        "text": "and where I wanted to go,"
+      },
+      {
+        "start": 483.84,
+        "end": 487.16,
+        "speaker": "Helen Tupper",
+        "text": "even if that was different to everybody else."
+      },
+      {
+        "start": 487.16,
+        "end": 491.08,
+        "speaker": "Helen Tupper",
+        "text": "In squiggly careers, there is room for everybody to succeed."
+      },
+      {
+        "start": 491.08,
+        "end": 493.96,
+        "speaker": "Helen Tupper",
+        "text": "And no two squiggles are the same."
+      },
+      {
+        "start": 493.96,
+        "end": 497.84,
+        "speaker": "Helen Tupper",
+        "text": "The ladder has been holding us back for far too long."
+      },
+      {
+        "start": 497.84,
+        "end": 502.84,
+        "speaker": "Helen Tupper",
+        "text": "But it's not easy to change something that's been around for over 100 years."
+      },
+      {
+        "start": 502.84,
+        "end": 506.12,
+        "speaker": "Helen Tupper",
+        "text": "What we need now is more than a radical rethink."
+      },
+      {
+        "start": 506.12,
+        "end": 508.36,
+        "speaker": "Helen Tupper",
+        "text": "We need a radical redo,"
+      },
+      {
+        "start": 508.36,
+        "end": 511.36,
+        "speaker": "Helen Tupper",
+        "text": "and change comes from action."
+      },
+      {
+        "start": 511.36,
+        "end": 516.16,
+        "speaker": "Sarah Ellis",
+        "text": "Together, we have an ambition to make careers better for everyone."
+      },
+      {
+        "start": 516.16,
+        "end": 520.0,
+        "speaker": "Sarah Ellis",
+        "text": "And we've seen just what's possible when people let go of the ladder."
+      },
+      {
+        "start": 520.0,
+        "end": 524.56,
+        "speaker": "Sarah Ellis",
+        "text": "We see people who define their own success and take control of their careers."
+      },
+      {
+        "start": 524.56,
+        "end": 526.56,
+        "speaker": "Sarah Ellis",
+        "text": "And we see organizations who benefit"
+      },
+      {
+        "start": 526.56,
+        "end": 532.76,
+        "speaker": "Sarah Ellis",
+        "text": "from adaptable employees who are curious, confident and continually learning."
+      },
+      {
+        "start": 532.76,
+        "end": 537.56,
+        "speaker": "Helen Tupper",
+        "text": "We want to ask you to become an advocate for squiggly careers."
+      },
+      {
+        "start": 537.56,
+        "end": 540.92,
+        "speaker": "Helen Tupper",
+        "text": "You might be a manager who could help somebody to explore"
+      },
+      {
+        "start": 540.92,
+        "end": 542.96,
+        "speaker": "Helen Tupper",
+        "text": "their career possibilities."
+      },
+      {
+        "start": 542.96,
+        "end": 546.6,
+        "speaker": "Helen Tupper",
+        "text": "Or maybe you’re a mentor and you can give someone the confidence"
+      },
+      {
+        "start": 546.6,
+        "end": 549.76,
+        "speaker": "Helen Tupper",
+        "text": "to see how they can use their talents in new ways."
+      },
+      {
+        "start": 549.76,
+        "end": 552.28,
+        "speaker": "Helen Tupper",
+        "text": "And now that we're all teachers,"
+      },
+      {
+        "start": 552.28,
+        "end": 556.8,
+        "speaker": "Helen Tupper",
+        "text": "let's share what we know so that everybody can succeed."
+      },
+      {
+        "start": 556.8,
+        "end": 560.56,
+        "speaker": "Sarah Ellis",
+        "text": "It's finally time for us all to step off the ladder"
+      },
+      {
+        "start": 560.56,
+        "end": 562.24,
+        "speaker": "Sarah Ellis",
+        "text": "and into the squiggle."
+      }
+    ],
+    "expressions": [
+      {
+        "term": "make for",
+        "match": ["made for unlikely friends"],
+        "pt": "acabar virando, resultar em (\"made for unlikely friends\" = acabamos virando amigas improváveis)"
+      },
+      {
+        "term": "climb the ladder",
+        "match": ["climb the ladder"],
+        "pt": "subir na carreira, de cargo em cargo"
+      },
+      {
+        "term": "be all about",
+        "match": ["all about promotions"],
+        "pt": "estar muito focado em, girar em torno de"
+      },
+      {
+        "term": "pay rise",
+        "match": ["pay rises"],
+        "pt": "aumento de salário · inglês britânico; no americano: raise"
+      },
+      {
+        "term": "preoccupied by",
+        "match": ["preoccupied by"],
+        "pt": "absorvido por, muito preocupado com"
+      },
+      {
+        "term": "hold a position",
+        "match": ["positions that we held", "titles that we've held"],
+        "pt": "ocupar um cargo · hold / held / held"
+      },
+      {
+        "term": "on the surface",
+        "match": ["on the surface"],
+        "pt": "à primeira vista, por fora"
+      },
+      {
+        "term": "on track",
+        "match": ["on track"],
+        "pt": "no caminho certo, conforme o planejado"
+      },
+      {
+        "term": "get the sense",
+        "match": ["get the sense"],
+        "pt": "começar a perceber, ter a impressão"
+      },
+      {
+        "term": "hold someone back",
+        "match": ["holding us back"],
+        "pt": "impedir alguém de avançar"
+      },
+      {
+        "term": "squiggly career",
+        "match": ["squiggly careers", "squiggly career"],
+        "pt": "carreira com curvas, não linear"
+      },
+      {
+        "term": "full of",
+        "match": ["full of uncertainty", "full of possibility"],
+        "pt": "cheio de"
+      },
+      {
+        "term": "one-size-fits-all",
+        "match": ["one-size-fits-all"],
+        "pt": "solução única que serve para todo mundo"
+      },
+      {
+        "term": "catch on",
+        "match": ["catch on"],
+        "pt": "pegar, fazer sucesso (\"they didn't catch on\" = não pegaram)"
+      },
+      {
+        "term": "twice as long as",
+        "match": ["twice as long as"],
+        "pt": "o dobro do tempo de"
+      },
+      {
+        "term": "the rule, not the exception",
+        "match": ["the rule, not the exception"],
+        "pt": "a regra, não a exceção: o normal hoje"
+      },
+      {
+        "term": "an idea sticks",
+        "match": ["it stuck"],
+        "pt": "uma ideia pega, fica na cabeça das pessoas · stick / stuck / stuck"
+      },
+      {
+        "term": "so far",
+        "match": ["so far"],
+        "pt": "até agora"
+      },
+      {
+        "term": "in five years' time",
+        "match": ["in five years' time"],
+        "pt": "daqui a cinco anos"
+      },
+      {
+        "term": "be promoted",
+        "match": ["be promoted"],
+        "pt": "ser promovido"
+      },
+      {
+        "term": "come someone's way",
+        "match": ["come their way"],
+        "pt": "surgir para alguém (oportunidades que surgem)"
+      },
+      {
+        "term": "no longer",
+        "match": ["no longer"],
+        "pt": "não mais, já não"
+      },
+      {
+        "term": "go on a course",
+        "match": ["go on a course"],
+        "pt": "fazer um curso"
+      },
+      {
+        "term": "no one has a monopoly on wisdom",
+        "match": ["no one has a monopoly on wisdom"],
+        "pt": "ninguém é dono do conhecimento; todo mundo tem algo a ensinar"
+      },
+      {
+        "term": "get in the way",
+        "match": ["getting in the way"],
+        "pt": "atrapalhar, ficar no caminho"
+      },
+      {
+        "term": "in charge of",
+        "match": ["in charge of"],
+        "pt": "responsável por"
+      },
+      {
+        "term": "better off",
+        "match": ["better off"],
+        "pt": "em melhor situação"
+      },
+      {
+        "term": "miss out on",
+        "match": ["miss out on"],
+        "pt": "deixar passar, perder (uma oportunidade)"
+      },
+      {
+        "term": "out of reach",
+        "match": ["out of reach"],
+        "pt": "fora do alcance"
+      },
+      {
+        "term": "one-way street",
+        "match": ["one-way street"],
+        "pt": "via de mão única: algo que depende de um lado só"
+      },
+      {
+        "term": "in practice",
+        "match": ["in practice"],
+        "pt": "na prática"
+      },
+      {
+        "term": "intrigued by",
+        "match": ["intrigued by"],
+        "pt": "ter curiosidade ou interesse por"
+      },
+      {
+        "term": "off the table",
+        "match": ["off the table"],
+        "pt": "descartado, fora de cogitação (\"nothing is off the table\" = tudo é possível)"
+      },
+      {
+        "term": "open doors",
+        "match": ["open doors"],
+        "pt": "abrir portas, criar oportunidades"
+      },
+      {
+        "term": "rather than",
+        "match": ["rather than"],
+        "pt": "em vez de"
+      },
+      {
+        "term": "go your own way",
+        "match": ["go your own way"],
+        "pt": "seguir o seu próprio caminho"
+      },
+      {
+        "term": "stick with someone",
+        "match": ["sticks with me"],
+        "pt": "ficar na memória de alguém"
+      },
+      {
+        "term": "on the side",
+        "match": ["on the side"],
+        "pt": "por fora, em paralelo ao trabalho principal"
+      },
+      {
+        "term": "fit the mold",
+        "match": ["fit a perfect mold"],
+        "pt": "seguir o molde, encaixar no padrão"
+      },
+      {
+        "term": "far too long",
+        "match": ["far too long"],
+        "pt": "tempo demais"
+      },
+      {
+        "term": "radical rethink",
+        "match": ["radical rethink"],
+        "pt": "repensar por completo"
+      },
+      {
+        "term": "let go of",
+        "match": ["let go of"],
+        "pt": "largar, soltar, abrir mão de"
+      },
+      {
+        "term": "take control of",
+        "match": ["take control of"],
+        "pt": "assumir o controle de"
+      },
+      {
+        "term": "step off the ladder",
+        "match": ["step off the ladder"],
+        "pt": "deixar o modelo tradicional de subir de cargo em cargo"
+      }
+    ],
+    "words": {
+      "a": "um, uma",
+      "abandoned": "abandonado",
+      "about": "sobre",
+      "academy": "academia, escola",
+      "action": "ação",
+      "actually": "na verdade (não é \"atualmente\")",
+      "adaptable": "adaptável",
+      "adapting": "se adaptando",
+      "advocate": "defensor(a)",
+      "ago": "atrás (20 years ago = há 20 anos)",
+      "all": "todo(s), tudo",
+      "already": "já",
+      "always": "sempre",
+      "am": "sou, estou",
+      "ambition": "ambição",
+      "ambitions": "ambições",
+      "ambitious": "ambicioso",
+      "an": "um, uma",
+      "and": "e",
+      "another": "outro(a)",
+      "anticipated": "previsto, esperado",
+      "any": "qualquer",
+      "anyone": "qualquer pessoa",
+      "app": "aplicativo",
+      "appealing": "atraente",
+      "are": "são, estão",
+      "around": "ao redor; (be around) existir",
+      "as": "como; tão",
+      "ask": "perguntar, pedir",
+      "asked": "perguntado",
+      "asking": "perguntando",
+      "aspirations": "aspirações",
+      "at": "em, a",
+      "available": "disponível",
+      "back": "de volta",
+      "band": "banda",
+      "barriers": "barreiras",
+      "based": "baseado",
+      "be": "ser, estar",
+      "become": "tornar-se, virar",
+      "been": "sido, estado",
+      "before": "antes",
+      "being": "sendo",
+      "benefit": "beneficiar-se",
+      "better": "melhor",
+      "big": "grande",
+      "bit": "pedaço (a bit = um pouco)",
+      "blind-match": "formar pares sem considerar cargo ou contatos prévios",
+      "blogs": "blogs",
+      "book": "livro",
+      "books": "livros",
+      "both": "ambos, os dois",
+      "brought": "trouxe · bring / brought / brought",
+      "building": "construindo, criando",
+      "but": "mas",
+      "by": "por; até (by 2025 = até 2025)",
+      "called": "chamado",
+      "can": "pode, consegue",
+      "can't": "não pode",
+      "cards": "cartões",
+      "career": "carreira",
+      "careers": "carreiras",
+      "catch": "pegar",
+      "ceo": "CEO, diretor(a)-executivo(a)",
+      "certainly": "certamente",
+      "chance": "chance, oportunidade",
+      "change": "mudança; mudar",
+      "charge": "cargo, responsabilidade",
+      "children's": "infantil, das crianças",
+      "climb": "subir, escalar",
+      "colleagues": "colegas",
+      "come": "vir",
+      "comedy": "comédia",
+      "comes": "vem",
+      "companies": "empresas",
+      "company": "empresa",
+      "concept": "conceito",
+      "confidence": "confiança",
+      "confident": "confiante",
+      "conformity": "conformidade, seguir o padrão",
+      "connected": "conectado",
+      "connections": "conexões",
+      "consider": "considerar",
+      "constrain": "restringir, limitar",
+      "continually": "continuamente",
+      "control": "controle",
+      "conversations": "conversas",
+      "cook": "Cook, nome da empresa (cook = cozinhar)",
+      "could": "poderia, podia",
+      "course": "curso",
+      "create": "criar",
+      "created": "criado",
+      "creative": "criativo",
+      "credit": "crédito",
+      "curate": "selecionar com cuidado, fazer a curadoria",
+      "curious": "curioso",
+      "curriculums": "planos de aprendizado",
+      "dad": "pai",
+      "define": "definir",
+      "department": "departamento",
+      "dependent": "dependente",
+      "describing": "descrevendo",
+      "despite": "apesar de",
+      "development": "desenvolvimento",
+      "didn't": "não (passado)",
+      "differences": "diferenças",
+      "different": "diferente",
+      "direction": "direção",
+      "discounted": "deixou de lado, considerou inviável (um sonho, uma possibilidade)",
+      "disrupted": "mudou profundamente (a forma de trabalhar)",
+      "do": "fazer",
+      "doesn't": "não (ele/ela)",
+      "don't": "não",
+      "done": "feito",
+      "doors": "portas",
+      "dream": "sonho",
+      "each": "cada (each other = um ao outro)",
+      "early": "início (the early 1900s = o início dos anos 1900)",
+      "easy": "fácil",
+      "economic": "econômico",
+      "else": "outro (everybody else = todos os outros)",
+      "embraced": "acolhido, aceito",
+      "employee": "funcionário(a)",
+      "employees": "funcionários",
+      "energizing": "que dá energia",
+      "especially": "especialmente",
+      "estimates": "estima, calcula",
+      "even": "até, mesmo",
+      "everybody": "todo mundo",
+      "everyone": "todos",
+      "everything": "tudo",
+      "exception": "exceção",
+      "excited": "animado",
+      "expect": "esperar, prever",
+      "experiences": "experiências",
+      "explore": "explorar",
+      "exploring": "explorando",
+      "extrovert": "extrovertido(a)",
+      "extroverts": "extrovertidos",
+      "far": "longe",
+      "fast": "rápido",
+      "favorite": "favorito",
+      "feel": "sentir; parecer",
+      "feels": "parece, soa",
+      "felt": "senti · feel / felt / felt",
+      "few": "poucos (a few = alguns)",
+      "finally": "finalmente",
+      "finance": "finanças",
+      "finds": "acha, considera",
+      "first": "primeiro",
+      "fit": "encaixar-se",
+      "five": "cinco",
+      "foldable": "dobrável",
+      "food": "comida, alimento",
+      "for": "para, por",
+      "fortunate": "afortunado, sortudo",
+      "forum": "fórum",
+      "four-day": "de quatro dias",
+      "friends": "amigos",
+      "from": "de",
+      "front": "frente (on the front = na capa)",
+      "full": "cheio",
+      "future": "futuro",
+      "generation": "geração",
+      "get": "conseguir; ficar; ter",
+      "gets": "fica, consegue (gets involved = se envolve)",
+      "getting": "ficando (getting involved = se envolvendo; getting in the way = atrapalhando)",
+      "give": "dar",
+      "gives": "dá",
+      "global": "global",
+      "go": "ir",
+      "going": "indo (still going = ainda funciona)",
+      "good": "bom",
+      "great": "ótimo",
+      "had": "tivemos, tinha · have / had / had",
+      "happen": "acontecer",
+      "happening": "acontecendo",
+      "has": "tem",
+      "have": "ter",
+      "he's": "ele tem, ele está",
+      "held": "ocupou (um cargo) · hold / held / held",
+      "help": "ajudar",
+      "helped": "ajudou",
+      "here": "aqui",
+      "holding": "segurando",
+      "how": "como; quão",
+      "i": "eu",
+      "i'd": "contração de I would (eu iria, eu faria) ou de I had (eu tinha); depende da frase",
+      "i'm": "eu sou, eu estou",
+      "i've": "contração de I have: eu tenho, ou eu já (fiz algo); depende da frase",
+      "idea": "ideia",
+      "ideas": "ideias (ideas person = pessoa cheia de ideias)",
+      "identity": "identidade",
+      "if": "se",
+      "important": "importante",
+      "in": "em",
+      "increases": "aumenta",
+      "individual": "individual, único",
+      "inspired": "inspirado (inspired by = inspirado em)",
+      "interesting": "interessante",
+      "interview": "entrevista",
+      "intimidating": "intimidador",
+      "into": "para dentro de",
+      "intrigued": "intrigado, curioso",
+      "introduced": "criou, lançou",
+      "introverted": "introvertido",
+      "involved": "envolvido",
+      "is": "é, está",
+      "isn't": "não é",
+      "it": "isso; ele, ela",
+      "it's": "é, está",
+      "job": "trabalho, emprego",
+      "jobs": "empregos",
+      "just": "só, apenas",
+      "know": "saber, conhecer",
+      "ladder": "escada (a carreira de degrau em degrau)",
+      "ladders": "escadas",
+      "launching": "lançando",
+      "learn": "aprender",
+      "learner": "aprendiz, quem aprende",
+      "learning": "aprendizado",
+      "legacy": "legado, herança",
+      "let": "deixar",
+      "let's": "vamos",
+      "level": "nível",
+      "like": "como; gostar",
+      "limit": "limitar",
+      "limited": "limitado",
+      "limiting": "limitante",
+      "listening": "ouvindo",
+      "long": "longo; muito tempo",
+      "longer": "mais longo",
+      "look": "parecer; olhar",
+      "looks": "parece",
+      "lose": "perder",
+      "losing": "perder, abandonar",
+      "love": "amar",
+      "loyalty": "fidelidade (loyalty app = app de fidelidade)",
+      "made": "fez · make / made / made",
+      "magazines": "revistas",
+      "make": "fazer, tornar",
+      "making": "fazendo",
+      "manage": "gerenciar",
+      "manager": "gerente, gestor(a)",
+      "manufacturer": "fabricante",
+      "many": "muitos",
+      "marketing": "marketing",
+      "maybe": "talvez",
+      "me": "mim, me",
+      "means": "significa",
+      "meant": "significou",
+      "mentor": "mentor(a)",
+      "met": "nos conhecemos · meet / met / met",
+      "might": "pode, talvez",
+      "miss": "perder",
+      "mold": "molde",
+      "monopoly": "monopólio",
+      "more": "mais",
+      "most": "o mais",
+      "motivate": "motivar",
+      "motivated": "motivado",
+      "move": "mudar, passar",
+      "moved": "mudei, passei",
+      "much": "muito",
+      "my": "meu, minha",
+      "myself": "mim mesmo",
+      "necessarily": "necessariamente",
+      "need": "precisar",
+      "needed": "precisavam",
+      "never": "nunca",
+      "new": "novo",
+      "news": "notícia (the good news = a boa notícia)",
+      "next": "próximo",
+      "nine-to-five": "horário comercial, das 9 às 17h",
+      "no": "não, nenhum",
+      "non-techie": "quem não é da área de tecnologia",
+      "none": "nenhum",
+      "not": "não",
+      "nothing": "nada",
+      "now": "agora",
+      "obvious": "óbvio",
+      "of": "de",
+      "off": "fora",
+      "office": "escritório",
+      "on": "em, sobre",
+      "one": "um, uma",
+      "one-size-fits-all": "igual para todos",
+      "one-way": "de mão única",
+      "only": "só, apenas",
+      "open": "abrir; aberto",
+      "opportunities": "oportunidades",
+      "opportunity": "oportunidade",
+      "options": "opções",
+      "or": "ou",
+      "organization": "organização, empresa",
+      "organizations": "organizações",
+      "other": "outro",
+      "our": "nosso(a)",
+      "out": "fora",
+      "over": "mais de; há (over 100 years ago)",
+      "own": "próprio",
+      "pay": "salário",
+      "people": "pessoas",
+      "percent": "por cento",
+      "perfect": "perfeito",
+      "perhaps": "talvez",
+      "permission": "permissão",
+      "person": "pessoa",
+      "personal": "pessoal",
+      "perspective": "perspectiva",
+      "pivot": "mudança de rumo",
+      "podcast": "podcast",
+      "podcasts": "podcasts",
+      "positions": "cargos, posições",
+      "possibilities": "possibilidades",
+      "possibility": "possibilidade",
+      "possible": "possível",
+      "practice": "prática",
+      "preoccupied": "absorvido, preocupado",
+      "pressure": "pressão",
+      "problem": "problema",
+      "program": "programa",
+      "progress": "progredir, avançar",
+      "progression": "crescimento na carreira",
+      "projects": "projetos",
+      "promoted": "promovido",
+      "promotion": "promoção",
+      "promotions": "promoções",
+      "purely": "apenas, puramente",
+      "question": "pergunta, questão",
+      "radical": "radical, profundo",
+      "rather": "(rather than) em vez de",
+      "reach": "alcançar",
+      "reading": "lendo",
+      "ready": "pronto",
+      "really": "realmente, bem",
+      "redefining": "redefinir",
+      "rediscover": "redescobrir",
+      "redo": "refazer; um recomeço",
+      "redundant": "desnecessário, que já não faz falta (em infraestrutura, redundância é ter uma reserva)",
+      "relationship": "relação",
+      "relevant": "relevante, útil",
+      "resilience": "resiliência",
+      "responsibility": "responsabilidade",
+      "result": "resultado (as a result = por isso)",
+      "rethink": "repensar",
+      "reward": "recompensar",
+      "right": "(right now) agora mesmo",
+      "rises": "aumentos",
+      "room": "espaço",
+      "route": "caminho, rota",
+      "rule": "regra",
+      "said": "disse",
+      "same": "mesmo, igual",
+      "see": "ver",
+      "seemed": "parecia",
+      "seen": "visto",
+      "senior": "sênior, de alto nível",
+      "sense": "sensação",
+      "share": "compartilhar",
+      "side": "lado",
+      "sign": "placa, aviso",
+      "single": "único",
+      "six": "seis",
+      "skills": "habilidades",
+      "so": "então; para que (so that)",
+      "some": "algum, alguns",
+      "somebody": "alguém",
+      "someone": "alguém",
+      "something": "algo",
+      "sounded": "soavam",
+      "sounds": "soa, parece",
+      "spend": "passar (tempo), gastar",
+      "spot": "identificar, notar",
+      "squiggle": "rabisco, linha sinuosa",
+      "squiggles": "rabiscos: as trajetórias com curvas",
+      "squiggly": "sinuoso, com curvas",
+      "stand-up": "stand-up (comédia)",
+      "start": "começar",
+      "started": "começamos",
+      "starts": "começa",
+      "step": "passo; dar um passo",
+      "sticks": "fica (na memória)",
+      "still": "ainda",
+      "stop": "parar",
+      "street": "rua",
+      "strengths": "pontos fortes",
+      "stuck": "pegou, ficou na memória · stick / stuck / stuck",
+      "succeed": "ter sucesso",
+      "success": "sucesso",
+      "successful": "bem-sucedido",
+      "support": "apoio",
+      "surface": "superfície",
+      "surprised": "surpresos",
+      "table": "mesa",
+      "take": "levar; assumir",
+      "talented": "talentoso",
+      "talents": "talentos",
+      "talks": "fala; palestras",
+      "teacher": "professor(a)",
+      "teachers": "professores",
+      "technology": "tecnologia",
+      "ted": "TED, as palestras",
+      "than": "do que",
+      "that": "que; aquele",
+      "that's": "isso é; isso tem",
+      "the": "o, a, os, as",
+      "their": "deles, delas",
+      "them": "eles, elas",
+      "there": "lá (there is = há)",
+      "they": "eles, elas",
+      "they're": "eles são, eles estão",
+      "thing": "coisa",
+      "things": "coisas",
+      "this": "isto, este",
+      "those": "aqueles",
+      "thought": "pensamos · think / thought / thought",
+      "time": "tempo; vez",
+      "titles": "cargos, títulos",
+      "to": "para, a",
+      "today": "hoje",
+      "together": "juntos",
+      "told": "disse · tell / told / told",
+      "too": "demais; também",
+      "took": "levou · take / took / taken",
+      "top": "topo",
+      "track": "rumo, caminho (on track = no caminho certo)",
+      "try": "tentar, experimentar",
+      "twice": "duas vezes",
+      "two": "dois",
+      "types": "tipos",
+      "uk": "Reino Unido",
+      "uncertainty": "incerteza",
+      "uncomfortable": "desconfortável",
+      "underestimated": "subestimamos",
+      "unfairness": "injustiça",
+      "uniqueness": "jeito único, singularidade",
+      "university": "universidade, faculdade",
+      "unlikely": "improvável",
+      "unlocked": "liberado, disponibilizado",
+      "unrecognizable": "irreconhecível",
+      "us": "nós, nos",
+      "use": "usar",
+      "useful": "útil",
+      "volunteering": "trabalho voluntário",
+      "wall": "parede",
+      "want": "querer",
+      "wanted": "queria",
+      "was": "era, estava",
+      "wasn't": "não era",
+      "waste": "desperdício (food waste = desperdício de comida)",
+      "watching": "assistindo",
+      "way": "jeito, forma; caminho",
+      "ways": "formas",
+      "we": "nós",
+      "we'd": "contração de we had (nós tínhamos) ou de we would (nós iríamos); depende da frase",
+      "we're": "nós somos, nós estamos",
+      "we've": "nós temos, nós já",
+      "week": "semana",
+      "were": "éramos, estávamos",
+      "weren't": "não eram",
+      "what": "o que",
+      "what's": "o que é",
+      "when": "quando",
+      "where": "onde",
+      "whether": "seja (whether it's = seja)",
+      "which": "que, o qual",
+      "who": "quem, que",
+      "who've": "que têm",
+      "whole": "inteiro (a whole new = toda uma nova)",
+      "will": "vai (futuro)",
+      "wisdom": "sabedoria",
+      "with": "com",
+      "without": "sem",
+      "won't": "não vai",
+      "words": "palavras",
+      "work": "trabalho; trabalhar",
+      "worked": "trabalhei",
+      "workers": "trabalhadores",
+      "working": "trabalhando",
+      "world": "mundo",
+      "would": "iria, seria",
+      "write": "escrever",
+      "years": "anos",
+      "yet": "ainda (not ready yet = ainda não está pronto)",
+      "you": "você",
+      "you're": "você é, você está",
+      "you've": "você tem, você já",
+      "your": "seu, sua",
+      "yourself": "você mesmo"
+    },
+    "items": [
+      {
+        "term": "make for (unlikely friends)",
+        "definition": "acabar virando, resultar em; unlikely friends = amigos que ninguém imaginaria juntos",
+        "en": "Despite our differences, we made for unlikely friends.",
+        "pt": "Apesar das diferenças, acabamos virando amigas improváveis.",
+        "cardId": "acd80b1f63"
+      },
+      {
+        "term": "climb the career ladder",
+        "definition": "subir na hierarquia, de cargo em cargo",
+        "en": "At first, I wanted to climb the career ladder as quickly as possible.",
+        "pt": "No começo, eu queria subir na carreira o mais rápido possível.",
+        "cardId": "79d59c7dd4"
+      },
+      {
+        "term": "preoccupied with",
+        "definition": "muito preocupado ou absorvido por algo (o vídeo usa \"preoccupied by\")",
+        "en": "I was preoccupied with the positions I held.",
+        "pt": "Eu estava muito concentrado nas posições que ocupava.",
+        "cardId": "418da48ad1"
+      },
+      {
+        "term": "appealing",
+        "definition": "atraente, interessante",
+        "en": "The obvious next step wasn't always appealing.",
+        "pt": "O próximo passo óbvio nem sempre era atraente.",
+        "cardId": "68fc36bf71"
+      },
+      {
+        "term": "on track",
+        "definition": "no caminho certo, conforme o planejado",
+        "en": "My career seemed to be on track, but I wasn't satisfied.",
+        "pt": "Minha carreira parecia estar no caminho certo, mas eu não estava satisfeito.",
+        "cardId": "cdd6974614"
+      },
+      {
+        "term": "hold someone back",
+        "definition": "impedir alguém de avançar · hold / held / held",
+        "en": "The corporate ladder was holding me back from exploring other options.",
+        "pt": "A escada corporativa estava me impedindo de explorar outras opções.",
+        "cardId": "8a25b85be3"
+      },
+      {
+        "term": "an idea sticks",
+        "definition": "uma ideia pega, fica na memória · stick / stuck / stuck",
+        "en": "The idea quickly stuck with people on the team.",
+        "pt": "Essa ideia pegou rápido entre as pessoas do time.",
+        "cardId": "125c39858b"
+      },
+      {
+        "term": "be promoted",
+        "definition": "ser promovido; ir bem não quer dizer querer subir de cargo",
+        "en": "I don't want to be promoted just because I did a great job.",
+        "pt": "Não quero ser promovido só por ter feito um ótimo trabalho.",
+        "cardId": "9af754bca5"
+      },
+      {
+        "term": "one-size-fits-all",
+        "definition": "solução única que serve para todo mundo",
+        "en": "Learning isn't one-size-fits-all.",
+        "pt": "Nem todo mundo aprende do mesmo jeito.",
+        "cardId": "18a1284828"
+      },
+      {
+        "term": "come someone's way",
+        "definition": "surgir para alguém",
+        "en": "We need to be open to the opportunities that come our way.",
+        "pt": "Precisamos estar abertos às oportunidades que surgirem.",
+        "cardId": "d9e18fec95"
+      },
+      {
+        "term": "hold a title",
+        "definition": "ocupar um cargo; define your identity = definir quem você é",
+        "en": "Don't let the job titles you've held define your identity.",
+        "pt": "Não deixe os cargos que você ocupou definirem quem você é.",
+        "cardId": "50f282d199"
+      },
+      {
+        "term": "step off the ladder",
+        "definition": "deixar o modelo tradicional de subir de cargo em cargo",
+        "en": "I want to step off the traditional ladder and build my own career path.",
+        "pt": "Quero deixar o modelo tradicional de promoções e construir meu próprio caminho profissional.",
+        "cardId": "d0f9ffdf6d"
+      },
+      {
+        "term": "intimidating",
+        "definition": "intimidador, que assusta um pouco",
+        "en": "The first on-call shift can be intimidating, but the runbook helps.",
+        "pt": "O primeiro plantão pode ser intimidador, mas o runbook ajuda.",
+        "cardId": "683bbc1395"
+      },
+      {
+        "term": "aspirations",
+        "definition": "aspirações: o que a pessoa quer alcançar",
+        "en": "In my one-on-one, I talked about my aspirations for next year.",
+        "pt": "Na minha reunião individual, falei das minhas aspirações para o próximo ano.",
+        "cardId": "fe4c8c03ff"
+      },
+      {
+        "term": "conformity",
+        "definition": "conformismo: pressão para seguir o mesmo padrão do grupo",
+        "en": "Too much conformity in code reviews can block new ideas.",
+        "pt": "Excesso de conformismo nas revisões de código pode bloquear ideias novas.",
+        "cardId": "93f73fc567"
+      },
+      {
+        "term": "unrecognizable",
+        "definition": "irreconhecível, de tão mudado",
+        "en": "After the migration, our old pipeline was unrecognizable.",
+        "pt": "Depois da migração, nosso pipeline antigo ficou irreconhecível.",
+        "cardId": "20ba270c3a"
+      },
+      {
+        "term": "redundant",
+        "definition": "desnecessário, que já não faz falta (em infraestrutura, redundância é outra coisa: ter uma reserva)",
+        "en": "Once we automated the deploy, the manual checklist became redundant.",
+        "pt": "Depois que automatizamos o deploy, o checklist manual ficou desnecessário.",
+        "cardId": "559918602b"
+      },
+      {
+        "term": "curate",
+        "definition": "selecionar e organizar com cuidado",
+        "en": "I curate a short list of AWS articles for the team every week.",
+        "pt": "Toda semana eu seleciono uma lista curta de artigos da AWS para o time.",
+        "cardId": "2ed1689991"
+      },
+      {
+        "term": "have a monopoly on",
+        "definition": "ter o monopólio de, ser o único que tem; no one has a monopoly on wisdom = ninguém é dono do conhecimento",
+        "en": "Senior engineers don't have a monopoly on good ideas.",
+        "pt": "Os engenheiros seniores não têm o monopólio das boas ideias.",
+        "cardId": "1300988724"
+      },
+      {
+        "term": "blind-match",
+        "definition": "formar pares sem considerar cargo ou contatos prévios",
+        "en": "The mentoring program blind-matches developers from different teams.",
+        "pt": "O programa de mentoria forma pares entre desenvolvedores de times diferentes, sem considerar cargo ou contatos prévios.",
+        "cardId": "de956e90da"
+      },
+      {
+        "term": "progression",
+        "definition": "crescer na carreira, avançar",
+        "en": "For me, career progression means learning new skills, not only getting a new title.",
+        "pt": "Para mim, crescer na carreira é aprender coisas novas, não só ganhar um cargo novo.",
+        "cardId": "612ae7bd03"
+      },
+      {
+        "term": "resilience",
+        "definition": "resiliência: capacidade de se recuperar e se adaptar",
+        "en": "Learning different tools gave me resilience when my team was reorganized.",
+        "pt": "Aprender ferramentas diferentes me deu resiliência quando meu time foi reorganizado.",
+        "cardId": "d47affd194"
+      },
+      {
+        "term": "discount (an idea)",
+        "definition": "descartar, não levar a sério (uma ideia)",
+        "en": "Don't discount the intern's suggestion just because it's simple.",
+        "pt": "Não descarte a sugestão do estagiário só porque ela é simples.",
+        "cardId": "65cb5a8eb6"
+      },
+      {
+        "term": "embrace",
+        "definition": "acolher, aceitar de bom grado",
+        "en": "The whole team embraced the new on-call rotation.",
+        "pt": "O time todo aceitou de bom grado o novo rodízio de plantão.",
+        "cardId": "26d7c6e21b"
+      },
+      {
+        "term": "uniqueness",
+        "definition": "singularidade, o que torna alguém único",
+        "en": "A good manager values each person's uniqueness.",
+        "pt": "Um bom gestor valoriza a singularidade de cada pessoa.",
+        "cardId": "cdf1acba20"
+      },
+      {
+        "term": "advocate",
+        "definition": "defensor de uma ideia (como verbo: defender)",
+        "en": "I became an advocate for infrastructure as code at my company.",
+        "pt": "Virei defensor de infraestrutura como código na minha empresa.",
+        "cardId": "f26e0cbff2"
+      },
+      {
+        "term": "adaptable",
+        "definition": "adaptável, que se ajusta às mudanças",
+        "en": "We need adaptable engineers who can work across cloud and on-premises environments.",
+        "pt": "Precisamos de engenheiros adaptáveis, que saibam trabalhar tanto com nuvem quanto em ambientes locais.",
+        "cardId": "04275848ff"
       }
     ]
   }

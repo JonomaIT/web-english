@@ -35,6 +35,30 @@ describe("content (npm run content)", () => {
     }
   });
 
+  it("a story in our own words shares the cards a class already has, instead of repeating them", () => {
+    const story = lessons.find((l) => l.slug === "the-squiggly-career-creating-your-own-path")!;
+    const ids = (story.items ?? []).map((i) => i.cardId);
+    expect(ids).toHaveLength(8);
+    const shared = ids.filter((id) => cardById.get(id)!.sources.some((s) => s.startsWith("class:")));
+    expect(shared).toHaveLength(5); // pivot, constraint, out of reach, off the table, intrigued by
+    for (const id of ids) expect(cardById.get(id)!.sources).toContain(`spoken-english:${story.slug}`);
+  });
+
+  it("career ladders and render: three meanings with examples, and the cards we had are shared", () => {
+    const story = lessons.find((l) => l.slug === "career-ladders-and-the-three-meanings-of-render")!;
+    expect(story.focus?.word).toBe("render");
+    expect(story.focus?.senses).toHaveLength(3);
+    for (const s of story.focus!.senses) expect(s.examples.length).toBeGreaterThan(0);
+    const ids = (story.items ?? []).map((i) => i.cardId);
+    expect(ids).toHaveLength(15);
+    expect(new Set(ids).size).toBe(15);
+    // cards we had, not new ones: climb the career ladder, conformity and redundant (the TED talk)
+    // and inadequate (a class)
+    const shared = ids.filter((id) => cardById.get(id)!.sources.length > 1);
+    expect(shared).toHaveLength(4);
+    for (const id of ids) expect(cardById.get(id)!.sources).toContain(`spoken-english:${story.slug}`);
+  });
+
   it("every class has a date and complete fixes", () => {
     for (const l of lessons.filter((x) => x.kind === "class")) {
       expect(l.date, l.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
