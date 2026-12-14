@@ -122,7 +122,7 @@
   {
     "id": "a065ef9915",
     "pt": "A reunião foi cancelada, então escrevi documentação em vez disso.",
-    "en": "The meeting was canceled, so I wrote docs instead.",
+    "en": "The meeting was canceled, so I wrote some documentation instead.",
     "notes": [],
     "sources": ["obsidian:16"],
     "audio": false
@@ -258,7 +258,7 @@
   {
     "id": "d427f07526",
     "pt": "Não consigo me livrar da sensação de que deixamos passar algo.",
-    "en": "I can't shake off the feeling that we missed something.",
+    "en": "I have a feeling we missed something.",
     "notes": ["shake / shook / shaken"],
     "sources": ["obsidian:33"],
     "audio": false
