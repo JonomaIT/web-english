@@ -120,7 +120,7 @@
     "audio": false
   },
   {
-    "id": "a065ef9915",
+    "id": "e3a1fd6d43",
     "pt": "A reunião foi cancelada, então escrevi documentação em vez disso.",
     "en": "The meeting was canceled, so I wrote some documentation instead.",
     "notes": [],
@@ -256,10 +256,10 @@
     "audio": false
   },
   {
-    "id": "d427f07526",
-    "pt": "Não consigo me livrar da sensação de que deixamos passar algo.",
+    "id": "cbdf591e5a",
+    "pt": "Tenho a sensação de que deixamos passar algo.",
     "en": "I have a feeling we missed something.",
-    "notes": ["shake / shook / shaken"],
+    "notes": [],
     "sources": ["obsidian:33"],
     "audio": false
   },
