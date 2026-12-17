@@ -1216,6 +1216,15 @@ kbd {
   font-weight: 400;
 }
 
+/* Groups the fix for the practice button (aria-controls) without changing the list's spacing. */
+.mistake__fix {
+  display: contents;
+}
+
+.mistake__fix[hidden] {
+  display: none;
+}
+
 .mistake__why {
   color: var(--text-muted);
   font-size: var(--text-sm);

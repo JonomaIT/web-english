@@ -207,6 +207,33 @@ describe("pages", () => {
     expect(screen.getByText("I was inspired by you.")).toBeInTheDocument();
   });
 
+  it("mistakes: in practice, the keyboard reveals a fix and keeps its place in the list", async () => {
+    const user = renderAt("/mistakes");
+    await user.type(await screen.findByRole("searchbox", { name: "Search the mistakes" }), "inspired");
+    const practice = screen.getByRole("button", { name: /hide the fixes/i });
+    practice.focus();
+    await user.keyboard("{Enter}");
+    expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
+
+    const item = within(screen.getByRole("list", { name: "Mistakes" })).getAllByRole("listitem")[0]!;
+    const reveal = within(item).getByRole("button", { name: /say it better, then reveal/i });
+    expect(reveal).toHaveAttribute("aria-expanded", "false");
+    reveal.focus();
+    await user.keyboard("{Enter}");
+
+    // The fix shows, the focus stays on the same button, and Tab goes on to the next thing in this item.
+    expect(screen.getByText("I was inspired by you.")).toBeVisible();
+    expect(reveal).toHaveFocus();
+    expect(reveal).toHaveAttribute("aria-expanded", "true");
+    expect(reveal).toHaveAccessibleName(/hide the fix/i);
+    await user.tab();
+    expect(within(item).getByRole("link", { name: /^Class of/ })).toHaveFocus();
+
+    await user.keyboard("{Shift>}{Tab}{/Shift}{Enter}");
+    expect(reveal).toHaveFocus();
+    expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
+  });
+
   it("review: a way to my mistakes, with how many there are", async () => {
     renderAt("/");
     expect(await screen.findByRole("link", { name: `My mistakes · ${allMistakes.length}` })).toHaveAttribute(

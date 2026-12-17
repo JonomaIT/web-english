@@ -1,6 +1,6 @@
 // Every mistake of my reviewed classes in one place: the ones I keep making first, a filter by kind, a
 // search, and a practice mode that hides the fix until I say it.
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { Link } from "react-router";
 import { Icon } from "../components/Icon";
 import { classDate, lessonPath } from "../content/content";
@@ -117,6 +117,7 @@ export default function MistakesPage() {
 
 function Entry({ mistake: m, hidden }: { mistake: MistakeEntry; hidden: boolean }) {
   const [open, setOpen] = useState(!hidden);
+  const fixId = useId();
   const sound = m.part === "pronunciation";
   const where = `${classDate(m.lesson.date)}${m.time ? ` · ${m.time}` : ""}`;
   return (
@@ -135,22 +136,33 @@ function Entry({ mistake: m, hidden }: { mistake: MistakeEntry; hidden: boolean 
           <span className="mistake__tag">Said</span> {m.said}
         </p>
       )}
-      {open ? (
-        <>
-          {sound ? (
-            <p className="mistake__heard">sounded like “{m.better}”</p>
-          ) : (
-            <p className="mistake__better">
-              <span className="mistake__tag">Better</span> {m.better}
-            </p>
-          )}
-          <p className="mistake__why">{m.why}</p>
-        </>
-      ) : (
-        <button type="button" className="link-btn" onClick={() => setOpen(true)}>
-          <Icon name="eye" size={16} /> {sound ? "Say it, then reveal" : "Say it better, then reveal"}
+      {/* In practice the button stays where it is after a reveal, so the keyboard focus is not lost. */}
+      {hidden ? (
+        <button
+          type="button"
+          className="link-btn"
+          aria-expanded={open}
+          aria-controls={fixId}
+          onClick={() => setOpen(!open)}
+        >
+          <Icon name="eye" size={16} />{" "}
+          {open ? "Hide the fix" : sound ? "Say it, then reveal" : "Say it better, then reveal"}
         </button>
-      )}
+      ) : null}
+      <div className="mistake__fix" id={fixId} hidden={!open}>
+        {open ? (
+          <>
+            {sound ? (
+              <p className="mistake__heard">sounded like “{m.better}”</p>
+            ) : (
+              <p className="mistake__better">
+                <span className="mistake__tag">Better</span> {m.better}
+              </p>
+            )}
+            <p className="mistake__why">{m.why}</p>
+          </>
+        ) : null}
+      </div>
       <p className="mistake__from">
         <Link to={`${lessonPath(m.lesson)}#class-${m.part}`}>Class of {where}</Link>
       </p>
