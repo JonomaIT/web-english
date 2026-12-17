@@ -371,17 +371,6 @@ kbd {
   color: var(--text-subtle);
 }
 
-.streak-line {
-  margin-top: var(--space-5);
-  color: var(--text-muted);
-  font-size: var(--text-sm);
-}
-
-.streak-line__value {
-  color: var(--text);
-  font-weight: 600;
-}
-
 /* Practice graph, as GitHub's contributions: a square per day, greener with more cards. */
 .practice {
   --cell: 0.75rem;

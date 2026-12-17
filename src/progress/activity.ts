@@ -1,6 +1,6 @@
 // Practice days and the week's goal. A day counts when at least DAY_GOAL cards were answered on it, in
 // this browser's time zone; the goal is WEEK_GOAL such days a week (Sunday to Saturday, as the
-// graph's columns), so a busy day does not undo the week. The streak (days in a row) is a bonus.
+// graph's columns), so a busy day does not undo the week.
 // The answers come from this browser's log and, signed in, from the API (GET /api/activity), which
 // keeps every answer of every device.
 import type { ReviewEntry } from "./store";
@@ -13,22 +13,14 @@ export const WEEK_GOAL = 5;
 /** Answers per day: { "2026-12-03": 42 }. */
 export type Days = Record<string, number>;
 
-export interface Streak {
-  /** Days in a row that met the goal, up to today, or up to yesterday while today is still open. */
-  current: number;
-  longest: number;
-  /** Today already met the day's goal. */
-  doneToday: boolean;
-  /** Days that met the goal in the graph's range. */
-  activeDays: number;
-}
-
 export interface Week {
   /** Sunday to Saturday: the day, its cards, and whether it met the goal. */
   days: { day: string; count: number; done: boolean; today: boolean; future: boolean }[];
   /** Days of this week that met the goal. */
   done: number;
   todayCount: number;
+  /** Today already met the day's goal. */
+  doneToday: boolean;
 }
 
 export interface Cell {
@@ -95,32 +87,15 @@ export function weekOf(days: Days, now: Date): Week {
     const count = days[day] ?? 0;
     return { day, count, done: metGoal(count), today: day === today, future: day > today };
   });
-  return { days: week, done: week.filter((d) => d.done).length, todayCount: days[today] ?? 0 };
+  const todayCount = days[today] ?? 0;
+  return { days: week, done: week.filter((d) => d.done).length, todayCount, doneToday: metGoal(todayCount) };
 }
 
-export function streakOf(days: Days, now: Date, weeks = WEEKS): Streak {
-  const done = (d: Date) => metGoal(days[dayOf(d)] ?? 0);
-  const doneToday = done(now);
-
-  let current = 0;
-  for (let d = doneToday ? parseDay(dayOf(now)) : addDays(now, -1); done(d); d = addDays(d, -1)) current++;
-
-  let longest = 0;
-  let run = 0;
-  let previous: Date | null = null;
-  for (const day of Object.keys(days)
-    .filter((k) => metGoal(days[k]!))
-    .sort()) {
-    const d = parseDay(day);
-    run = previous && dayOf(addDays(previous, 1)) === day ? run + 1 : 1;
-    longest = Math.max(longest, run);
-    previous = d;
-  }
-
+/** Days that met the goal in the graph's range, up to today. */
+export function activeDaysOf(days: Days, now: Date, weeks = WEEKS): number {
   const first = dayOf(gridStart(now, weeks));
   const today = dayOf(now);
-  const activeDays = Object.keys(days).filter((k) => metGoal(days[k]!) && k >= first && k <= today).length;
-  return { current, longest, doneToday, activeDays };
+  return Object.keys(days).filter((k) => metGoal(days[k]!) && k >= first && k <= today).length;
 }
 
 export const WEEKS = 53;

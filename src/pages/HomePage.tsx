@@ -4,7 +4,7 @@ import { useStudy } from "../app/studyContext";
 import { PracticeGraph } from "../components/PracticeGraph";
 import { cards, lessons } from "../content/content";
 import { allMistakes } from "../content/mistakes";
-import { DAY_GOAL, WEEK_GOAL, streakOf, weekOf, type Week } from "../progress/activity";
+import { DAY_GOAL, WEEK_GOAL, activeDaysOf, weekOf, type Week } from "../progress/activity";
 import { formatInterval } from "../srs/scheduler";
 import { buildQueue, newIntroducedToday } from "../study/queue";
 
@@ -13,8 +13,10 @@ const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 const days = (n: number) => `${n} day${n === 1 ? "" : "s"}`;
 
-function goalStatus(week: Week, doneToday: boolean) {
-  const today = doneToday ? "today done" : `${Math.min(week.todayCount, DAY_GOAL)}/${DAY_GOAL} cards today`;
+function goalStatus(week: Week) {
+  const today = week.doneToday
+    ? "today done"
+    : `${Math.min(week.todayCount, DAY_GOAL)}/${DAY_GOAL} cards today`;
   return `${today} · ${week.done}/${WEEK_GOAL} days this week`;
 }
 
@@ -24,8 +26,8 @@ function weekHint(week: Week) {
   return `${days(left)} to go. A day counts with ${DAY_GOAL} cards answered, about 5 minutes.`;
 }
 
-// Today's review and the week's goal (5 days of 5 cards), with the streak as a bonus. Settings, the
-// sign-in and the backup are on their own page (/settings).
+// Today's review and the week's goal (5 days of 5 cards), and the year's practice. Settings, the sign-in
+// and the backup are on their own page (/settings).
 export default function HomePage() {
   const { progress, activity, settings } = useStudy();
   const [now] = useState(() => new Date());
@@ -36,15 +38,13 @@ export default function HomePage() {
   );
   const studied = Object.keys(progress.cards).length;
   const week = useMemo(() => weekOf(activity, now), [activity, now]);
-  const streak = useMemo(() => streakOf(activity, now), [activity, now]);
+  const activeDays = useMemo(() => activeDaysOf(activity, now), [activity, now]);
   const toStudy = queue.due + queue.newLeft;
 
   return (
     <>
       <section className="hero">
-        <span className={`status${streak.doneToday ? "" : " status--warn"}`}>
-          {goalStatus(week, streak.doneToday)}
-        </span>
+        <span className={`status${week.doneToday ? "" : " status--warn"}`}>{goalStatus(week)}</span>
         <h1 className="page-title">
           Say it in <span className="gradient-text">English</span>.
         </h1>
@@ -123,15 +123,10 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
-        <p className="streak-line">
-          Bonus: <strong className="streak-line__value">{days(streak.current)}</strong> in a row
-          {streak.current > 0 && !streak.doneToday ? " (today still open)" : ""} · longest{" "}
-          {days(streak.longest)} · {days(streak.activeDays)} in the last year
-        </p>
         <PracticeGraph
           days={activity}
           now={now}
-          summary={`Practice in the last year: ${days(streak.activeDays)} with ${DAY_GOAL} cards or more, the longest streak ${days(streak.longest)}.`}
+          summary={`Practice in the last year: ${days(activeDays)} with ${DAY_GOAL} cards or more.`}
         />
       </section>
 

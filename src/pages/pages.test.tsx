@@ -26,7 +26,7 @@ describe("pages", () => {
     expect(screen.getByRole("link", { name: "Settings" })).toHaveAttribute("href", "/settings");
   });
 
-  it("review: the week's goal first (5 cards make a day), the streak as a bonus, the year's graph", async () => {
+  it("review: the week's goal first (5 cards make a day), the year's graph, no streak", async () => {
     const now = Date.now();
     const answers = (n: number, at: string) =>
       Array.from({ length: n }, (_, i) => ({ cardId: `c${i}`, rating: 3, at }));
@@ -45,9 +45,9 @@ describe("pages", () => {
     expect(await screen.findByRole("heading", { name: "1/5 days this week" })).toBeInTheDocument();
     expect(screen.getByText("today done · 1/5 days this week")).toBeInTheDocument();
     expect(screen.getByText(/4 days to go/)).toBeInTheDocument();
-    expect(screen.getByText(/in a row/).textContent).toMatch(/^Bonus: 1 day in a row · longest 1 day/);
+    expect(screen.queryByText(/in a row|streak/i)).not.toBeInTheDocument();
     expect(
-      screen.getByRole("img", { name: /Practice in the last year: 1 day with 5 cards/ }),
+      screen.getByRole("img", { name: "Practice in the last year: 1 day with 5 cards or more." }),
     ).toBeInTheDocument();
   });
 
