@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routes } from "../app/router";
 import { StudyProvider } from "../app/study";
 import { cards, lessonBySlug } from "../content/content";
+import { allMistakes } from "../content/mistakes";
 import { emptyProgress, KEY } from "../progress/store";
 
 function renderAt(path: string) {
@@ -172,5 +173,45 @@ describe("pages", () => {
     expect(links[0]).toHaveAttribute("href", "#class-corrections");
     expect(screen.getByRole("button", { name: /hide the corrections/i })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /hide the reading fixes/i })).toBeInTheDocument();
+  });
+
+  it("mistakes: every class's mistakes, again first, a filter, a search and a practice mode", async () => {
+    const user = renderAt("/mistakes");
+    expect(await screen.findByRole("heading", { name: "My mistakes" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Mistakes" })).toHaveAttribute("href", "/mistakes");
+
+    const items = () => within(screen.getByRole("list", { name: "Mistakes" })).queryAllByRole("listitem");
+    const total = allMistakes.length;
+    expect(items()).toHaveLength(total);
+    // The ones I keep making come first.
+    expect(within(items()[0]!).getByText(/^Again/)).toBeInTheDocument();
+    expect(within(items()[0]!).getByRole("link", { name: /^Class of/ })).toHaveAttribute(
+      "href",
+      expect.stringMatching(/^\/classes\/class-[\d-]+#class-corrections$/),
+    );
+
+    const filter = screen.getByRole("group", { name: "Filter the mistakes" });
+    await user.click(within(filter).getByRole("button", { name: "pronunciation" }));
+    const sounds = allMistakes.filter((m) => m.kind === "pronunciation").length;
+    expect(items()).toHaveLength(sounds);
+    expect(screen.getByText(`${sounds} of ${total} mistakes`)).toBeInTheDocument();
+    await user.click(within(filter).getByRole("button", { name: "All" }));
+
+    await user.type(screen.getByRole("searchbox", { name: "Search the mistakes" }), "inspired");
+    expect(screen.getByText("I was inspired by you.")).toBeInTheDocument();
+    expect(items().length).toBeLessThan(total);
+
+    await user.click(screen.getByRole("button", { name: /hide the fixes/i }));
+    expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
+    await user.click(screen.getAllByRole("button", { name: /say it better, then reveal/i })[0]!);
+    expect(screen.getByText("I was inspired by you.")).toBeInTheDocument();
+  });
+
+  it("review: a way to my mistakes, with how many there are", async () => {
+    renderAt("/");
+    expect(await screen.findByRole("link", { name: `My mistakes · ${allMistakes.length}` })).toHaveAttribute(
+      "href",
+      "/mistakes",
+    );
   });
 });

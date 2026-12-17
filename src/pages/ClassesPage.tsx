@@ -1,17 +1,7 @@
 import { Link } from "react-router";
-import { lessonPath, lessons, type Lesson } from "../content/content";
+import { classDate, lessonPath, lessons, type Lesson } from "../content/content";
 
 const classes = lessons.filter((l) => l.kind === "class");
-
-function formatDate(date: string | undefined): string {
-  if (!date) return "class";
-  const [y = 0, m = 1, d = 1] = date.split("-").map(Number);
-  return new Date(y, m - 1, d).toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-  });
-}
 
 function meta(l: Lesson): string {
   return [
@@ -41,7 +31,7 @@ export default function ClassesPage() {
           {classes.map((l) => (
             <li key={l.slug}>
               <Link className="card lesson-card" to={lessonPath(l)}>
-                <span className="lesson-card__kind mono">{formatDate(l.date)}</span>
+                <span className="lesson-card__kind mono">{classDate(l.date)}</span>
                 <span className="lesson-card__title">{l.title}</span>
                 <span className="lesson-card__meta mono">{meta(l)}</span>
               </Link>

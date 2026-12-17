@@ -138,6 +138,17 @@ export function sourceLabel(source: string): string {
 /** Where a lesson lives on the site: my classes have their own section. */
 export const lessonPath = (l: Lesson) => (l.kind === "class" ? `/classes/${l.slug}` : `/lessons/${l.slug}`);
 
+/** A class's date as "25 Nov 2026". */
+export function classDate(date: string | undefined): string {
+  if (!date) return "class";
+  const [y = 0, m = 1, d = 1] = date.split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  });
+}
+
 /** Cards a lesson teaches (its vocabulary items), in the lesson's order. */
 export function lessonCardIds(lesson: Lesson): string[] {
   return (lesson.items ?? []).map((i) => i.cardId);
