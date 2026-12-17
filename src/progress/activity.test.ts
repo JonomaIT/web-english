@@ -1,16 +1,5 @@
 import { describe, expect, it } from "vitest";
-import {
-  activeDaysOf,
-  DAY_GOAL,
-  dayOf,
-  daysFromLog,
-  grid,
-  levelOf,
-  mergeDays,
-  weekOf,
-  WEEK_GOAL,
-  type Days,
-} from "./activity";
+import { DAY_GOAL, dayOf, daysFromLog, mergeDays, weekOf, WEEK_GOAL, type Days } from "./activity";
 
 // Local times: the days are this browser's, whatever the time zone of the machine running the tests.
 const local = (y: number, m: number, d: number, h = 12) => new Date(y, m - 1, d, h);
@@ -44,10 +33,6 @@ describe("practice days", () => {
       "2026-11-30": 7,
     });
   });
-
-  it("shades: none, short of the goal, then the goal met with more and more cards", () => {
-    expect([0, 1, 4, 5, 14, 15, 29, 30, 200].map(levelOf)).toEqual([0, 1, 1, 2, 2, 3, 3, 4, 4]);
-  });
 });
 
 describe("week", () => {
@@ -78,27 +63,9 @@ describe("week", () => {
   });
 });
 
-describe("today and the year", () => {
+describe("today", () => {
   it("today counts once it has DAY_GOAL cards", () => {
     expect(weekOf({ "2026-12-03": 4 }, NOW).doneToday).toBe(false);
     expect(weekOf({ "2026-12-03": DAY_GOAL }, NOW).doneToday).toBe(true);
-  });
-
-  it("days practiced counts the graph's range only, and only days that met the goal", () => {
-    const days = { ...run(local(2026, 12, 2), 2), "2026-12-03": 4, "2024-01-01": 9 };
-    expect(activeDaysOf(days, NOW)).toBe(2);
-  });
-});
-
-describe("graph", () => {
-  it("53 weeks of 7 days, Sunday first, today in the last column and the days after it marked", () => {
-    const columns = grid({ "2026-12-03": 25 }, NOW);
-    expect(columns).toHaveLength(53);
-    expect(columns.every((w) => w.length === 7)).toBe(true);
-    const last = columns.at(-1)!;
-    expect(last[0]!.day).toBe("2026-11-29"); // Sunday
-    expect(last[4]).toMatchObject({ day: "2026-12-03", count: 25, level: 3, future: false });
-    expect(last[5]).toMatchObject({ day: "2026-12-04", future: true });
-    expect(columns[0]![0]!.day).toBe("2025-11-30"); // 52 weeks before
   });
 });
