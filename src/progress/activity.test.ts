@@ -1,12 +1,12 @@
 import { describe, expect, it } from "vitest";
 import {
+  activeDaysOf,
   DAY_GOAL,
   dayOf,
   daysFromLog,
   grid,
   levelOf,
   mergeDays,
-  streakOf,
   weekOf,
   WEEK_GOAL,
   type Days,
@@ -78,24 +78,15 @@ describe("week", () => {
   });
 });
 
-describe("streak (the bonus)", () => {
-  it("counts the days in a row that met the goal, up to today", () => {
-    expect(streakOf(run(NOW, 4), NOW)).toMatchObject({ current: 4, longest: 4, doneToday: true });
+describe("today and the year", () => {
+  it("today counts once it has DAY_GOAL cards", () => {
+    expect(weekOf({ "2026-12-03": 4 }, NOW).doneToday).toBe(false);
+    expect(weekOf({ "2026-12-03": DAY_GOAL }, NOW).doneToday).toBe(true);
   });
 
-  it("today still open: the streak up to yesterday stays alive", () => {
-    const yesterday = local(2026, 12, 2);
-    expect(streakOf(run(yesterday, 3), NOW)).toMatchObject({ current: 3, doneToday: false });
-  });
-
-  it("a day short of the goal breaks it like a missed one; the longest run is kept", () => {
-    const days = { ...run(local(2026, 11, 20), 6), ...run(NOW, 3), "2026-12-01": 4 };
-    expect(streakOf(days, NOW)).toMatchObject({ current: 2, longest: 6, doneToday: true });
-  });
-
-  it("4 cards today do not count yet; days practiced counts the graph's range only", () => {
+  it("days practiced counts the graph's range only, and only days that met the goal", () => {
     const days = { ...run(local(2026, 12, 2), 2), "2026-12-03": 4, "2024-01-01": 9 };
-    expect(streakOf(days, NOW)).toMatchObject({ current: 2, longest: 2, doneToday: false, activeDays: 2 });
+    expect(activeDaysOf(days, NOW)).toBe(2);
   });
 });
 
