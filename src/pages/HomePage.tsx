@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { useStudy } from "../app/studyContext";
 import { PracticeGraph } from "../components/PracticeGraph";
 import { cards, lessons } from "../content/content";
+import { allMistakes } from "../content/mistakes";
 import { DAY_GOAL, WEEK_GOAL, streakOf, weekOf, type Week } from "../progress/activity";
 import { formatInterval } from "../srs/scheduler";
 import { buildQueue, newIntroducedToday } from "../study/queue";
@@ -68,6 +69,11 @@ export default function HomePage() {
           <Link className="btn btn--secondary" to="/lessons">
             Spoken English lessons
           </Link>
+          {allMistakes.length > 0 ? (
+            <Link className="btn btn--secondary" to="/mistakes">
+              My mistakes · {allMistakes.length}
+            </Link>
+          ) : null}
         </div>
       </section>
 

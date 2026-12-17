@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routes } from "../app/router";
 import { StudyProvider } from "../app/study";
 import { cards, lessonBySlug } from "../content/content";
+import { allMistakes } from "../content/mistakes";
 import { emptyProgress, KEY } from "../progress/store";
 
 function renderAt(path: string) {
@@ -172,5 +173,72 @@ describe("pages", () => {
     expect(links[0]).toHaveAttribute("href", "#class-corrections");
     expect(screen.getByRole("button", { name: /hide the corrections/i })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /hide the reading fixes/i })).toBeInTheDocument();
+  });
+
+  it("mistakes: every class's mistakes, again first, a filter, a search and a practice mode", async () => {
+    const user = renderAt("/mistakes");
+    expect(await screen.findByRole("heading", { name: "My mistakes" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Mistakes" })).toHaveAttribute("href", "/mistakes");
+
+    const items = () => within(screen.getByRole("list", { name: "Mistakes" })).queryAllByRole("listitem");
+    const total = allMistakes.length;
+    expect(items()).toHaveLength(total);
+    // The ones I keep making come first.
+    expect(within(items()[0]!).getByText(/^Again/)).toBeInTheDocument();
+    expect(within(items()[0]!).getByRole("link", { name: /^Class of/ })).toHaveAttribute(
+      "href",
+      expect.stringMatching(/^\/classes\/class-[\d-]+#class-corrections$/),
+    );
+
+    const filter = screen.getByRole("group", { name: "Filter the mistakes" });
+    await user.click(within(filter).getByRole("button", { name: "pronunciation" }));
+    const sounds = allMistakes.filter((m) => m.kind === "pronunciation").length;
+    expect(items()).toHaveLength(sounds);
+    expect(screen.getByText(`${sounds} of ${total} mistakes`)).toBeInTheDocument();
+    await user.click(within(filter).getByRole("button", { name: "All" }));
+
+    await user.type(screen.getByRole("searchbox", { name: "Search the mistakes" }), "inspired");
+    expect(screen.getByText("I was inspired by you.")).toBeInTheDocument();
+    expect(items().length).toBeLessThan(total);
+
+    await user.click(screen.getByRole("button", { name: /hide the fixes/i }));
+    expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
+    await user.click(screen.getAllByRole("button", { name: /say it better, then reveal/i })[0]!);
+    expect(screen.getByText("I was inspired by you.")).toBeInTheDocument();
+  });
+
+  it("mistakes: in practice, the keyboard reveals a fix and keeps its place in the list", async () => {
+    const user = renderAt("/mistakes");
+    await user.type(await screen.findByRole("searchbox", { name: "Search the mistakes" }), "inspired");
+    const practice = screen.getByRole("button", { name: /hide the fixes/i });
+    practice.focus();
+    await user.keyboard("{Enter}");
+    expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
+
+    const item = within(screen.getByRole("list", { name: "Mistakes" })).getAllByRole("listitem")[0]!;
+    const reveal = within(item).getByRole("button", { name: /say it better, then reveal/i });
+    expect(reveal).toHaveAttribute("aria-expanded", "false");
+    reveal.focus();
+    await user.keyboard("{Enter}");
+
+    // The fix shows, the focus stays on the same button, and Tab goes on to the next thing in this item.
+    expect(screen.getByText("I was inspired by you.")).toBeVisible();
+    expect(reveal).toHaveFocus();
+    expect(reveal).toHaveAttribute("aria-expanded", "true");
+    expect(reveal).toHaveAccessibleName(/hide the fix/i);
+    await user.tab();
+    expect(within(item).getByRole("link", { name: /^Class of/ })).toHaveFocus();
+
+    await user.keyboard("{Shift>}{Tab}{/Shift}{Enter}");
+    expect(reveal).toHaveFocus();
+    expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
+  });
+
+  it("review: a way to my mistakes, with how many there are", async () => {
+    renderAt("/");
+    expect(await screen.findByRole("link", { name: `My mistakes · ${allMistakes.length}` })).toHaveAttribute(
+      "href",
+      "/mistakes",
+    );
   });
 });

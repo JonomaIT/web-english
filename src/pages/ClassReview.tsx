@@ -1,6 +1,7 @@
 // A class of mine, reviewed from its recording: what I said and how to say it better, what I misread
 // and mispronounced, what I didn't understand, the teacher's tips. The class's vocabulary are cards.
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useLocation } from "react-router";
 import { Items } from "../components/Items";
 import { Icon } from "../components/Icon";
 import type { Lesson, Mistake } from "../content/content";
@@ -90,6 +91,13 @@ function Fix({ mistake: m, hidden }: { mistake: Mistake; hidden: boolean }) {
 }
 
 export function ClassReview({ lesson }: { lesson: Lesson }) {
+  const { hash } = useLocation();
+  // My mistakes (/mistakes) link to a part of the class: #class-corrections, #class-reading…
+  useEffect(() => {
+    if (!hash.startsWith("#class-")) return;
+    document.getElementById(hash.slice(1))?.scrollIntoView?.({ block: "start" });
+  }, [hash]);
+
   // A long page: a menu to jump to each part of the class.
   const sections = [
     { id: "corrections", label: "Corrections", has: lesson.mistakes?.length },

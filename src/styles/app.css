@@ -1216,6 +1216,15 @@ kbd {
   font-weight: 400;
 }
 
+/* Groups the fix for the practice button (aria-controls) without changing the list's spacing. */
+.mistake__fix {
+  display: contents;
+}
+
+.mistake__fix[hidden] {
+  display: none;
+}
+
 .mistake__why {
   color: var(--text-muted);
   font-size: var(--text-sm);
@@ -1224,4 +1233,10 @@ kbd {
 .badge--known {
   margin-left: var(--space-2);
   color: var(--metric-4);
+}
+
+/* My mistakes (/mistakes): the class each one comes from. */
+.mistake__from {
+  font-size: var(--text-xs);
+  color: var(--text-subtle);
 }
