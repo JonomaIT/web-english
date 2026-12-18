@@ -788,7 +788,7 @@
         "said": "I need to do some change to have a better class.",
         "better": "I need to make some changes to have a better class.",
         "why": "Mudança se faz com \"make\", e no plural: make some changes.",
-        "rules": ["make, não do"]
+        "rules": ["make, não do / have"]
       },
       {
         "time": "03:07",
@@ -1034,7 +1034,7 @@
         "said": "I had a mistake. I leave of the class.",
         "better": "I made a mistake and left the call.",
         "why": "Erro se \"make\"; passado de leave é left (sem \"of\").",
-        "rules": ["make, não do", "passado irregular (bought, left)"]
+        "rules": ["make, não do / have", "passado irregular (bought, left)"]
       },
       {
         "time": "27:43",
@@ -1123,8 +1123,7 @@
         "type": "grammar",
         "said": "Your Portuguese is a little different if I compared with a native speaker.",
         "better": "Your Portuguese is a little different compared to a native speaker's.",
-        "why": "Basta \"compared to\", sem \"if I\".",
-        "rules": ["preposição que acompanha a palavra (by, for, until…)"]
+        "why": "Basta \"compared to\", sem \"if I\"."
       },
       {
         "time": "37:34",
