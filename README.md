@@ -52,6 +52,8 @@ npm run content -- --quiz "<vault>/English/vocabulary quiz.md" --spoken "<folder
 | `content/videos/<slug>.json` (a talk: YouTube id and credit, the timed transcript, the part-by-part map, expressions and word glosses, vocabulary) | a video lesson with a tap-to-translate transcript, its vocabulary as cards              |
 | `content/stories/<slug>.json` (a course lesson told in our own words: the summary, its credit, an optional word focus, questions, vocabulary)      | a story without PDF or audio; an example that is already a card is shared, not repeated |
 
+In a class file, each fix (and each mispronounced word) may list the rules it breaks, in a few words: `"rules": ["to antes do verbo"]`. Every `grammar` fix needs one (a test checks it); a `word choice` fix gets one only when it breaks a rule (an article, a preposition), not when it's just a new word. A rule broken in 2 or more fixes, in any class, tags those fixes **⚠ Frequente · N×** on `/mistakes` (first in the list, with its own filter) and on the class's page. A class still to confirm (e.g. a transcript that doesn't say who spoke) has `"pending": true`: it stays off the site and out of that count until the flag is removed.
+
 A card's id is a hash of its English: its recording is `public/audio/cards/<id>.mp3`. The ones still to record are listed in `audio-todo.csv` (id, English); after adding recordings, run `npm run content` again.
 
 ## Develop

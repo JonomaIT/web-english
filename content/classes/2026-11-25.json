@@ -10,7 +10,8 @@
       "type": "grammar",
       "said": "I think I'm inspired in you.",
       "better": "I was inspired by you.",
-      "why": "Inspirado em alguém = inspired by."
+      "why": "Inspirado em alguém = inspired by.",
+      "rules": ["preposição que acompanha a palavra (by, for, until…)"]
     },
     {
       "time": "01:33",
@@ -25,28 +26,32 @@
       "type": "word choice",
       "said": "I need to do some change to have a better class.",
       "better": "I need to make some changes to have a better class.",
-      "why": "Mudança se faz com \"make\", e no plural: make some changes."
+      "why": "Mudança se faz com \"make\", e no plural: make some changes.",
+      "rules": ["make, não do / have"]
     },
     {
       "time": "03:07",
       "type": "grammar",
       "said": "I think you don't need to use ring lights.",
       "better": "I don't think you need the ring light.",
-      "why": "Em inglês a negação fica no \"think\": I don't think..."
+      "why": "Em inglês a negação fica no \"think\": I don't think...",
+      "rules": ["negação no think (I don't think…)"]
     },
     {
       "time": "03:28",
       "type": "grammar",
       "said": "Take, turn off your ring light now and I think I can see you.",
       "better": "Turn off your ring light. I think I can still see you.",
-      "why": "Comece direto pelo verbo; \"still\" deixa claro que ainda dá para ver."
+      "why": "Comece direto pelo verbo; \"still\" deixa claro que ainda dá para ver.",
+      "rules": ["ordem: comece pelo verbo (turn off…)"]
     },
     {
       "time": "07:16",
       "type": "grammar",
       "said": "In Brazil is very common that people use glasses to protect the eyes.",
       "better": "In Brazil, it's very common for people to wear glasses to protect their eyes.",
-      "why": "Faltou o \"it\" (it's common); a estrutura é \"for people to\"; óculos se \"wear\"; e \"their eyes\", não \"the eyes\"."
+      "why": "Faltou o \"it\" (it's common); a estrutura é \"for people to\"; óculos se \"wear\"; e \"their eyes\", não \"the eyes\".",
+      "rules": ["it como sujeito (it's…)"]
     },
     {
       "time": "07:53",
@@ -54,119 +59,136 @@
       "said": "This week I both glasses... will arrive.",
       "better": "This week I bought glasses. They'll probably arrive on Thursday or Friday.",
       "why": "Passado de buy é bought; e a frase precisa de sujeito: they'll arrive.",
-      "known": true
+      "known": true,
+      "rules": ["passado irregular (bought, left)"]
     },
     {
       "time": "08:39",
       "type": "grammar",
       "said": "I know this word but I don't use a lot.",
       "better": "I know this word, but I don't use it a lot.",
-      "why": "O verbo \"use\" precisa do objeto: use it."
+      "why": "O verbo \"use\" precisa do objeto: use it.",
+      "rules": ["objeto depois do verbo (use it)"]
     },
     {
       "time": "09:09",
       "type": "grammar",
       "said": "For us Brazilian is more common we separate the words.",
       "better": "For us Brazilians, it's more common to split words into syllables.",
-      "why": "Brazilians no plural; \"it's more common to\"; e a palavra que faltou foi \"syllables\"."
+      "why": "Brazilians no plural; \"it's more common to\"; e a palavra que faltou foi \"syllables\".",
+      "rules": ["it como sujeito (it's…)"]
     },
     {
       "time": "09:21",
       "type": "grammar",
       "said": "Every word in Portuguese we separated the word.",
       "better": "In Portuguese, we split every word into syllables.",
-      "why": "Fato geral pede presente (split), não passado (separated)."
+      "why": "Fato geral pede presente (split), não passado (separated).",
+      "rules": ["presente para rotina e fatos"]
     },
     {
       "time": "09:40",
       "type": "grammar",
       "said": "It's more easy for us say pro-ba-bly.",
       "better": "It's easier for us to say pro-ba-bly.",
-      "why": "Adjetivo curto: easier, não \"more easy\"; e faltou o \"to\" antes do verbo."
+      "why": "Adjetivo curto: easier, não \"more easy\"; e faltou o \"to\" antes do verbo.",
+      "rules": ["adjetivo curto: -er / -est", "to antes do verbo"]
     },
     {
       "time": "13:15",
       "type": "grammar",
       "said": "I did the first seven sounds, seven tongue twisters.",
       "better": "I did the first seven tongue twisters.",
-      "why": "Você não lembrava o nome: tongue twister = trava-língua."
+      "why": "Você não lembrava o nome: tongue twister = trava-língua.",
+      "rules": ["palavra que faltou: tongue twister"]
     },
     {
       "time": "13:40",
       "type": "word choice",
       "said": "I read the final of the PDF.",
       "better": "I read the end of the PDF.",
-      "why": "\"Final\" como substantivo é \"the end\". \"The final\" é final de campeonato."
+      "why": "\"Final\" como substantivo é \"the end\". \"The final\" é final de campeonato.",
+      "rules": ["the end, não the final"]
     },
     {
       "time": "13:48",
       "type": "grammar",
       "said": "It's talking about my daily routine.",
       "better": "It talks about daily routines.",
-      "why": "O PDF fala sobre rotinas em geral; e para textos o comum é o presente simples."
+      "why": "O PDF fala sobre rotinas em geral; e para textos o comum é o presente simples.",
+      "rules": ["presente para rotina e fatos"]
     },
     {
       "time": "14:40",
       "type": "grammar",
       "said": "Every day I try wake up early to go to the gym.",
       "better": "Every day I try to wake up early to go to the gym.",
-      "why": "\"Try\" pede \"to\" antes do verbo."
+      "why": "\"Try\" pede \"to\" antes do verbo.",
+      "rules": ["to antes do verbo"]
     },
     {
       "time": "14:53",
       "type": "grammar",
       "said": "In the last last week I didn't know to do that.",
       "better": "Last week I didn't manage to do that.",
-      "why": "\"Last week\" sem \"in the\"; conseguir = manage to (\"know to\" não existe nesse sentido)."
+      "why": "\"Last week\" sem \"in the\"; conseguir = manage to (\"know to\" não existe nesse sentido).",
+      "rules": ["artigo a / the", "conseguir = manage to"]
     },
     {
       "time": "15:04",
       "type": "grammar",
       "said": "Normally this week I wake up at around eight or nine.",
       "better": "This week I've usually been waking up at around eight or nine.",
-      "why": "Para algo que está acontecendo nesta semana, use o present perfect continuous."
+      "why": "Para algo que está acontecendo nesta semana, use o present perfect continuous.",
+      "rules": ["present perfect continuous (this week)"]
     },
     {
       "time": "15:30",
       "type": "word choice",
       "said": "Take a coffee on the kitchen.",
       "better": "Have a coffee in the kitchen.",
-      "why": "Café se toma com \"have\"; dentro de um cômodo é \"in\"."
+      "why": "Café se toma com \"have\"; dentro de um cômodo é \"in\".",
+      "rules": ["tempo e lugar: at / on / in"]
     },
     {
       "time": "15:39",
       "type": "grammar",
       "said": "And I started my work. I opened my laptop to start my work.",
       "better": "Then I start work. I open my laptop and start working.",
-      "why": "Rotina usa o presente simples. Você contou no passado."
+      "why": "Rotina usa o presente simples. Você contou no passado.",
+      "rules": ["presente para rotina e fatos"]
     },
     {
       "time": "15:45",
       "type": "grammar",
       "said": "And 9 a.m. I have a daily stand up daily with my team.",
       "better": "At 9 a.m., I have a daily stand-up with my team.",
-      "why": "Horário pede \"at\"; e \"daily\" duas vezes ficou repetido."
+      "why": "Horário pede \"at\"; e \"daily\" duas vezes ficou repetido.",
+      "rules": ["tempo e lugar: at / on / in"]
     },
     {
       "time": "15:59",
       "type": "grammar",
       "said": "After that I started my work, my activities.",
       "better": "After that, I start working on my tasks.",
-      "why": "De novo o passado numa rotina; \"tasks\" soa mais natural que \"activities\"."
+      "why": "De novo o passado numa rotina; \"tasks\" soa mais natural que \"activities\".",
+      "rules": ["presente para rotina e fatos"]
     },
     {
       "time": "15:59",
       "type": "word choice",
       "said": "After around 11 and a half.",
       "better": "At around half past eleven / eleven thirty.",
-      "why": "\"And a half\" é para quantidades. Para hora: half past eleven ou eleven thirty."
+      "why": "\"And a half\" é para quantidades. Para hora: half past eleven ou eleven thirty.",
+      "rules": ["tempo e lugar: at / on / in", "hora: half past / eleven thirty"]
     },
     {
       "time": "16:40",
       "type": "grammar",
       "said": "When I didn't go to the gym in the morning, I go to the gym in the afternoon.",
       "better": "If I don't go to the gym in the morning, I go in the afternoon.",
-      "why": "Misturou passado e presente. Hábito: presente nos dois lados."
+      "why": "Misturou passado e presente. Hábito: presente nos dois lados.",
+      "rules": ["presente para rotina e fatos"]
     },
     {
       "time": "17:02",
@@ -180,7 +202,8 @@
       "type": "grammar",
       "said": "Just they is full for you?",
       "better": "Is Tuesday full for you?",
-      "why": "Em pergunta, o verbo vem antes: Is Tuesday...?"
+      "why": "Em pergunta, o verbo vem antes: Is Tuesday...?",
+      "rules": ["pergunta: verbo antes do sujeito"]
     },
     {
       "time": "19:44",
@@ -194,14 +217,16 @@
       "type": "grammar",
       "said": "Because my plan need to...",
       "better": "Because my plan needs to renew.",
-      "why": "Terceira pessoa (my plan) leva \"s\": needs."
+      "why": "Terceira pessoa (my plan) leva \"s\": needs.",
+      "rules": ["3ª pessoa: verbo com -s"]
     },
     {
       "time": "21:31",
       "type": "grammar",
       "said": "After my credit card pay the lessons.",
       "better": "After my credit card is charged for the lessons.",
-      "why": "\"Pay\" pede \"pays for\"; para cartão, o natural é \"is charged\"."
+      "why": "\"Pay\" pede \"pays for\"; para cartão, o natural é \"is charged\".",
+      "rules": ["3ª pessoa: verbo com -s", "preposição que acompanha a palavra (by, for, until…)"]
     },
     {
       "time": "22:24",
@@ -215,14 +240,16 @@
       "type": "word choice",
       "said": "11 and half is open the Tuesday and first day.",
       "better": "11:30 is open on Tuesday and Thursday.",
-      "why": "Dia da semana pede \"on\", sem \"the\"; e \"Thursday\" saiu como \"first day\"."
+      "why": "Dia da semana pede \"on\", sem \"the\"; e \"Thursday\" saiu como \"first day\".",
+      "rules": ["tempo e lugar: at / on / in"]
     },
     {
       "time": "23:51",
       "type": "grammar",
       "said": "Agree.",
       "better": "Agreed.",
-      "why": "Para dizer \"combinado\", use \"Agreed\" (ou \"I agree\")."
+      "why": "Para dizer \"combinado\", use \"Agreed\" (ou \"I agree\").",
+      "rules": ["combinado = agreed"]
     },
     {
       "time": "24:20",
@@ -237,49 +264,56 @@
       "type": "grammar",
       "said": "I think the plan need to upgrade. I need to wait to Friday.",
       "better": "I think the plan needs to be renewed. I need to wait until Friday.",
-      "why": "Plan needs (3ª pessoa); esperar até = wait until."
+      "why": "Plan needs (3ª pessoa); esperar até = wait until.",
+      "rules": ["3ª pessoa: verbo com -s", "preposição que acompanha a palavra (by, for, until…)"]
     },
     {
       "time": "25:34",
       "type": "grammar",
       "said": "I didn't know when the plan renew.",
       "better": "I don't know when the plan renews.",
-      "why": "Você ainda não sabe: presente (don't know), e renews com \"s\"."
+      "why": "Você ainda não sabe: presente (don't know), e renews com \"s\".",
+      "rules": ["3ª pessoa: verbo com -s", "presente para rotina e fatos"]
     },
     {
       "time": "27:16",
       "type": "grammar",
       "said": "I had a mistake. I leave of the class.",
       "better": "I made a mistake and left the call.",
-      "why": "Erro se \"make\"; passado de leave é left (sem \"of\")."
+      "why": "Erro se \"make\"; passado de leave é left (sem \"of\").",
+      "rules": ["make, não do / have", "passado irregular (bought, left)"]
     },
     {
       "time": "27:43",
       "type": "grammar",
       "said": "I need to prepare it for the next one.",
       "better": "I need to prepare for the next one.",
-      "why": "Se preparar para algo = prepare for, sem \"it\"."
+      "why": "Se preparar para algo = prepare for, sem \"it\".",
+      "rules": ["prepare for, sem it"]
     },
     {
       "time": "31:06",
       "type": "word choice",
       "said": "Because the final of this text is very down for me.",
       "better": "Because the end of the text is too low on my screen.",
-      "why": "\"The end of\"; e \"too low on my screen\" para algo embaixo na tela."
+      "why": "\"The end of\"; e \"too low on my screen\" para algo embaixo na tela.",
+      "rules": ["the end, não the final"]
     },
     {
       "time": "31:39",
       "type": "grammar",
       "said": "It is house. Do you know?",
       "better": "It's Halls. Do you know it?",
-      "why": "\"Know\" pede objeto: do you know it?"
+      "why": "\"Know\" pede objeto: do you know it?",
+      "rules": ["objeto depois do verbo (use it)"]
     },
     {
       "time": "31:46",
       "type": "word choice",
       "said": "I think it's good to the throat because it's fresh.",
       "better": "I think it's good for your throat because it's refreshing.",
-      "why": "Bom para = good for; \"fresh\" é para comida fresca, a sensação é \"refreshing\"."
+      "why": "Bom para = good for; \"fresh\" é para comida fresca, a sensação é \"refreshing\".",
+      "rules": ["preposição que acompanha a palavra (by, for, until…)"]
     },
     {
       "time": "33:10",
@@ -293,21 +327,24 @@
       "type": "word choice",
       "said": "Like onça pintada from Amazon forest.",
       "better": "Like a jaguar from the Amazon rainforest.",
-      "why": "Onça-pintada = jaguar; floresta amazônica = the Amazon rainforest."
+      "why": "Onça-pintada = jaguar; floresta amazônica = the Amazon rainforest.",
+      "rules": ["artigo a / the"]
     },
     {
       "time": "34:36",
       "type": "grammar",
       "said": "Because we are speaking in English and suddenly we speak Portuguese, is different.",
       "better": "Because we're speaking in English and suddenly you speak Portuguese, it's different.",
-      "why": "Quem fala português é ele (you), não nós; e faltou o \"it\" (it's different)."
+      "why": "Quem fala português é ele (you), não nós; e faltou o \"it\" (it's different).",
+      "rules": ["it como sujeito (it's…)"]
     },
     {
       "time": "34:59",
       "type": "grammar",
       "said": "We don't expect that you're speaking Portuguese.",
       "better": "We don't expect you to speak Portuguese.",
-      "why": "Estrutura: expect + pessoa + to + verbo."
+      "why": "Estrutura: expect + pessoa + to + verbo.",
+      "rules": ["to antes do verbo"]
     },
     {
       "time": "35:41",
@@ -328,14 +365,16 @@
       "type": "word choice",
       "said": "Suddenly you speak a one word in Portuguese.",
       "better": "Suddenly, you say a word in Portuguese.",
-      "why": "Palavra se \"say\", não \"speak\"; e \"a word\", sem o \"one\"."
+      "why": "Palavra se \"say\", não \"speak\"; e \"a word\", sem o \"one\".",
+      "rules": ["artigo a / the", "say a word, não speak"]
     },
     {
       "time": "36:51",
       "type": "grammar",
       "said": "Your Portuguese is a little different if I compared with a native speaker.",
       "better": "Your Portuguese is a little different compared to a native speaker's.",
-      "why": "Basta \"compared to\", sem \"if I\"."
+      "why": "Basta \"compared to\", sem \"if I\".",
+      "rules": ["compared to, sem if I"]
     },
     {
       "time": "37:34",
@@ -343,21 +382,24 @@
       "said": "In the first time we think: and what?",
       "better": "At first, we think: what?",
       "why": "\"No começo\" = at first. \"In the first time\" não existe.",
-      "known": true
+      "known": true,
+      "rules": ["no começo = at first"]
     },
     {
       "time": "37:48",
       "type": "grammar",
       "said": "Because we are expected to English words.",
       "better": "Because we're expecting English words.",
-      "why": "\"Be expected to\" = ser esperado que. Você queria \"we're expecting\"."
+      "why": "\"Be expected to\" = ser esperado que. Você queria \"we're expecting\".",
+      "rules": ["expected x expecting"]
     },
     {
       "time": "39:34",
       "type": "grammar",
       "said": "Because I'm not fluent English speaker.",
       "better": "Because I'm not a fluent English speaker.",
-      "why": "Faltou o artigo \"a\"."
+      "why": "Faltou o artigo \"a\".",
+      "rules": ["artigo a / the"]
     },
     {
       "time": "39:46",
@@ -371,7 +413,8 @@
       "type": "grammar",
       "said": "When you speak, probably there are words I didn't know.",
       "better": "When you speak, there are probably words I don't know.",
-      "why": "\"Probably\" vem depois do \"are\"; e presente: I don't know."
+      "why": "\"Probably\" vem depois do \"are\"; e presente: I don't know.",
+      "rules": ["lugar do probably", "presente para rotina e fatos"]
     },
     {
       "time": "40:48",
@@ -386,21 +429,24 @@
       "type": "grammar",
       "said": "Probably I'm gonna go to gym after the class.",
       "better": "I'm probably gonna go to the gym after class.",
-      "why": "\"Go to the gym\" leva \"the\"; \"after class\" vai sem \"the\"."
+      "why": "\"Go to the gym\" leva \"the\"; \"after class\" vai sem \"the\".",
+      "rules": ["lugar do probably", "artigo a / the"]
     },
     {
       "time": "49:28",
       "type": "grammar",
       "said": "I think I'm more handsome without beard.",
       "better": "I think I look better without a beard.",
-      "why": "Faltou o artigo \"a\"; \"look better\" soa mais natural."
+      "why": "Faltou o artigo \"a\"; \"look better\" soa mais natural.",
+      "rules": ["artigo a / the"]
     },
     {
       "time": "49:53",
       "type": "grammar",
       "said": "I need to use products to grow my beard.",
       "better": "I need to use products to help my beard grow.",
-      "why": "\"Help my beard grow\" soa mais natural."
+      "why": "\"Help my beard grow\" soa mais natural.",
+      "rules": ["help + algo + verbo (help my beard grow)"]
     }
   ],
   "reading": [
@@ -444,7 +490,8 @@
       "time": "45:56",
       "said": "nobody notice",
       "better": "nobody notices",
-      "why": "\"Nobody\" é 3ª pessoa: notices."
+      "why": "\"Nobody\" é 3ª pessoa: notices.",
+      "rules": ["3ª pessoa: verbo com -s"]
     },
     {
       "time": "44:21",
@@ -467,22 +514,26 @@
     {
       "word": "plan",
       "heard": "plane",
-      "tip": "\"plan\" é curto, sem o \"ei\"."
+      "tip": "\"plan\" é curto, sem o \"ei\".",
+      "rules": ["vogal curta"]
     },
     {
       "word": "screen",
       "heard": "skin",
-      "tip": "tem o \"r\": s-k-r-iin."
+      "tip": "tem o \"r\": s-k-r-iin.",
+      "rules": ["o r do meio da palavra"]
     },
     {
       "word": "shut down",
       "heard": "shoot down",
-      "tip": "\"shut\" tem um \"â\" curto."
+      "tip": "\"shut\" tem um \"â\" curto.",
+      "rules": ["vogal curta"]
     },
     {
       "word": "servers",
       "heard": "serves",
-      "tip": "não esqueça o \"r\" do meio."
+      "tip": "não esqueça o \"r\" do meio.",
+      "rules": ["o r do meio da palavra"]
     },
     {
       "word": "products",

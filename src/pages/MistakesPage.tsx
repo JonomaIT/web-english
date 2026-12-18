@@ -1,15 +1,18 @@
-// Every mistake of my reviewed classes in one place: the ones I keep making first, a filter by kind, a
-// search, and a practice mode that hides the fix until I say it.
+// Every mistake of my reviewed classes in one place: the ones I keep making first (a rule I keep breaking,
+// then a fix I already had), a filter by kind, a search, and a practice mode that hides the fix until I say it.
 import { useId, useMemo, useState } from "react";
 import { Link } from "react-router";
+import { FrequentTag, Rules } from "../components/FrequentTag";
 import { Icon } from "../components/Icon";
 import { classDate, lessonPath } from "../content/content";
-import { allMistakes, isAgain, type MistakeEntry } from "../content/mistakes";
+import { allMistakes, isAgain, isFrequent, type MistakeEntry } from "../content/mistakes";
 
 const AGAIN = "again";
+const FREQUENT = "frequent";
 
 const KINDS = [...new Set(allMistakes.map((m) => m.kind))];
 const AGAIN_COUNT = allMistakes.filter(isAgain).length;
+const FREQUENT_COUNT = allMistakes.filter(isFrequent).length;
 const CLASS_COUNT = new Set(allMistakes.map((m) => m.lesson.slug)).size;
 const SOUNDS = allMistakes.filter((m) => m.part === "pronunciation").length;
 
@@ -31,8 +34,9 @@ export default function MistakesPage() {
     const q = normalize(query.trim());
     return allMistakes.filter((m) => {
       if (kind === AGAIN && !isAgain(m)) return false;
-      if (kind && kind !== AGAIN && m.kind !== kind) return false;
-      return !q || normalize(`${m.said} ${m.better} ${m.why}`).includes(q);
+      if (kind === FREQUENT && !isFrequent(m)) return false;
+      if (kind && kind !== AGAIN && kind !== FREQUENT && m.kind !== kind) return false;
+      return !q || normalize(`${m.said} ${m.better} ${m.why} ${m.rules.join(" ")}`).includes(q);
     });
   }, [query, kind]);
 
@@ -83,6 +87,11 @@ export default function MistakesPage() {
               <button type="button" aria-pressed={kind === null} onClick={() => setKind(null)}>
                 All
               </button>
+              {FREQUENT_COUNT > 0 ? (
+                <button type="button" aria-pressed={kind === FREQUENT} onClick={() => setKind(FREQUENT)}>
+                  <span aria-hidden="true">⚠ </span>Frequente ({FREQUENT_COUNT})
+                </button>
+              ) : null}
               {AGAIN_COUNT > 0 ? (
                 <button type="button" aria-pressed={kind === AGAIN} onClick={() => setKind(AGAIN)}>
                   again ({AGAIN_COUNT})
@@ -124,6 +133,7 @@ function Entry({ mistake: m, hidden }: { mistake: MistakeEntry; hidden: boolean 
     <li className="mistake">
       <p className="mistake__meta mono">
         {m.kind}
+        <FrequentTag count={m.frequent} />
         {m.known ? <span className="badge badge--known">Again · already in my cards</span> : null}
         {m.repeats > 1 ? <span className="badge badge--known">Again · in {m.repeats} classes</span> : null}
       </p>
@@ -160,6 +170,7 @@ function Entry({ mistake: m, hidden }: { mistake: MistakeEntry; hidden: boolean 
               </p>
             )}
             <p className="mistake__why">{m.why}</p>
+            <Rules rules={m.rules} />
           </>
         ) : null}
       </div>

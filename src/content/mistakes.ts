@@ -14,6 +14,8 @@ export interface MistakeEntry {
   time?: string;
   known: boolean; // already in my cards
   repeats: number; // classes where the same fix shows up
+  rules: string[]; // the rules this mistake breaks ("to before a verb"…)
+  frequent: number; // how many mistakes break the most broken of those rules, in every class
   lesson: Lesson;
 }
 
@@ -26,10 +28,28 @@ export const fixKey = (s: string) =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
+/** How many mistakes break each rule, in every class given (a rule written a little differently is the same rule). */
+export function countRules(from: Lesson[]): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const lesson of from.filter((l) => l.kind === "class"))
+    for (const m of [...(lesson.mistakes ?? []), ...(lesson.reading ?? []), ...(lesson.pronunciation ?? [])])
+      for (const rule of new Set((m.rules ?? []).map(fixKey).filter(Boolean)))
+        counts.set(rule, (counts.get(rule) ?? 0) + 1);
+  return counts;
+}
+
+/** The count of the most broken of these rules: 2 or more is a mistake I keep making. */
+export const frequency = (rules: string[] | undefined, counts: Map<string, number>) =>
+  Math.max(0, ...(rules ?? []).map((r) => counts.get(fixKey(r)) ?? 0));
+
 const PARTS: MistakePart[] = ["corrections", "reading", "pronunciation"];
 
-/** Again first (already in my cards, or back in another class), then the newest class, in class order. */
+/**
+ * Frequent first (a rule I keep breaking, the most broken first), then again (already in my cards, or
+ * the same fix back in another class), then the newest class, in class order.
+ */
 export function collectMistakes(from: Lesson[]): MistakeEntry[] {
+  const counts = countRules(from);
   const entries: (MistakeEntry & { match: string })[] = [];
   for (const lesson of from.filter((l) => l.kind === "class")) {
     (lesson.mistakes ?? []).forEach((m, i) =>
@@ -43,6 +63,8 @@ export function collectMistakes(from: Lesson[]): MistakeEntry[] {
         time: m.time,
         known: Boolean(m.known),
         repeats: 1,
+        rules: m.rules ?? [],
+        frequent: frequency(m.rules, counts),
         lesson,
         match: fixKey(m.better),
       }),
@@ -58,6 +80,8 @@ export function collectMistakes(from: Lesson[]): MistakeEntry[] {
         time: m.time,
         known: Boolean(m.known),
         repeats: 1,
+        rules: m.rules ?? [],
+        frequent: frequency(m.rules, counts),
         lesson,
         match: fixKey(m.better),
       }),
@@ -72,6 +96,8 @@ export function collectMistakes(from: Lesson[]): MistakeEntry[] {
         why: p.tip,
         known: false,
         repeats: 1,
+        rules: p.rules ?? [],
+        frequent: frequency(p.rules, counts),
         lesson,
         match: `${fixKey(p.word)}#sound`,
       }),
@@ -86,9 +112,12 @@ export function collectMistakes(from: Lesson[]): MistakeEntry[] {
   }
 
   const order = new Map(entries.map((e, i) => [e.key, i]));
+  const rank = (e: MistakeEntry) => (isFrequent(e) ? e.frequent : 0);
   return entries
     .map(({ match, ...e }) => ({ ...e, repeats: classesOf.get(match)?.size ?? 1 }))
     .sort((a, b) => {
+      const frequent = rank(b) - rank(a);
+      if (frequent) return frequent;
       const again = Number(isAgain(b)) - Number(isAgain(a));
       if (again) return again;
       const date = (b.lesson.date ?? "").localeCompare(a.lesson.date ?? "");
@@ -98,7 +127,13 @@ export function collectMistakes(from: Lesson[]): MistakeEntry[] {
     });
 }
 
+/** A rule I keep breaking: the same rule in 2 or more mistakes, in any class. */
+export const isFrequent = (e: { frequent: number }) => e.frequent > 1;
+
 /** A mistake I keep making. */
 export const isAgain = (e: MistakeEntry) => e.known || e.repeats > 1;
 
 export const allMistakes = collectMistakes(lessons);
+
+/** The rules of every published class: the class page tags its frequent mistakes with them. */
+export const ruleCounts = countRules(lessons);

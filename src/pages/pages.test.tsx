@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routes } from "../app/router";
 import { StudyProvider } from "../app/study";
 import { cards, lessonBySlug } from "../content/content";
-import { allMistakes } from "../content/mistakes";
+import { allMistakes, isFrequent } from "../content/mistakes";
 import { emptyProgress, KEY } from "../progress/store";
 
 function renderAt(path: string) {
@@ -173,7 +173,20 @@ describe("pages", () => {
     expect(screen.getByRole("button", { name: /hide the reading fixes/i })).toBeInTheDocument();
   });
 
-  it("mistakes: every class's mistakes, again first, a filter, a search and a practice mode", async () => {
+  it("classes: a fix whose rule I keep breaking has the frequent tag, and its rule", async () => {
+    renderAt("/classes/class-2026-11-25");
+    await screen.findByRole("navigation", { name: "Sections of this class" });
+    const fixes = within(document.getElementById("class-corrections")!).getAllByRole("listitem");
+    const fix = (text: string) => fixes.find((li) => li.textContent?.includes(text))!;
+
+    const tryTo = fix("Every day I try to wake up early");
+    expect(within(tryTo).getByText(/^Frequente · \d+×$/)).toBeInTheDocument();
+    expect(within(tryTo).getByText("to antes do verbo")).toBeInTheDocument();
+    // No rule, or a rule broken once: no tag.
+    expect(within(fix("I'm setting up my PC")).queryByText(/Frequente/)).not.toBeInTheDocument();
+  });
+
+  it("mistakes: every class's mistakes, frequent first, a filter, a search and a practice mode", async () => {
     const user = renderAt("/mistakes");
     expect(await screen.findByRole("heading", { name: "My mistakes" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Mistakes" })).toHaveAttribute("href", "/mistakes");
@@ -181,14 +194,18 @@ describe("pages", () => {
     const items = () => within(screen.getByRole("list", { name: "Mistakes" })).queryAllByRole("listitem");
     const total = allMistakes.length;
     expect(items()).toHaveLength(total);
-    // The ones I keep making come first.
-    expect(within(items()[0]!).getByText(/^Again/)).toBeInTheDocument();
+    // The ones I keep making come first: a rule I keep breaking, with how many times.
+    expect(within(items()[0]!).getByText(/^Frequente · \d+×$/)).toBeInTheDocument();
     expect(within(items()[0]!).getByRole("link", { name: /^Class of/ })).toHaveAttribute(
       "href",
       expect.stringMatching(/^\/classes\/class-[\d-]+#class-corrections$/),
     );
 
     const filter = screen.getByRole("group", { name: "Filter the mistakes" });
+    const frequent = allMistakes.filter(isFrequent).length;
+    await user.click(within(filter).getByRole("button", { name: `Frequente (${frequent})` }));
+    expect(items()).toHaveLength(frequent);
+    for (const li of items()) expect(within(li).getByText(/^Frequente · \d+×$/)).toBeInTheDocument();
     await user.click(within(filter).getByRole("button", { name: "pronunciation" }));
     const sounds = allMistakes.filter((m) => m.kind === "pronunciation").length;
     expect(items()).toHaveLength(sounds);

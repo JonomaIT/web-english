@@ -12,7 +12,9 @@ Sources
              stories' blanks, questions and vocabulary lists, and text fixes.
   content/classes/<date>.json   my own classes, reviewed from their recordings: what I said and how to
              say it better, pronunciation, what I didn't understand, the teacher's tips and the class's
-             vocabulary (each example a card). Written by the english-class-review skill.
+             vocabulary (each example a card). Written by the english-class-review skill. Each fix may
+             name the rules it breaks ("rules": ["to antes do verbo"]): a rule broken twice, in any class,
+             tags those fixes as frequent. "pending": true keeps a class off the site until it is confirmed.
   content/stories/<slug>.json   course lessons told in our own words (a summary, no PDF or audio): the
              story's paragraphs, its credit, questions to talk about and its vocabulary (each example a
              card; an example that is already a card is shared, not repeated).
@@ -198,6 +200,10 @@ def classes():
     lessons, cards = [], []
     for path in sorted((ROOT / "content" / "classes").glob("*.json")):
         meta = json.loads(path.read_text(encoding="utf-8"))
+        if meta.get("pending"):
+            # Still to confirm (e.g. a transcript that doesn't say who spoke): not on the site, not counted.
+            print(f"{path.name}: pending confirmation, left out")
+            continue
         slug = f"class-{path.stem}"
         lesson = {"slug": slug, "kind": "class", "title": meta["title"], "pdf": None}
         for key in CLASS_FIELDS:

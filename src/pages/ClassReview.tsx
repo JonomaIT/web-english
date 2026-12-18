@@ -3,8 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLocation } from "react-router";
 import { Items } from "../components/Items";
+import { FrequentTag, Rules } from "../components/FrequentTag";
 import { Icon } from "../components/Icon";
 import type { Lesson, Mistake } from "../content/content";
+import { frequency, ruleCounts } from "../content/mistakes";
 
 // Filter for the mistakes I keep making: they already have cards, so the class only alerts.
 const KNOWN = "again";
@@ -69,6 +71,7 @@ function Fix({ mistake: m, hidden }: { mistake: Mistake; hidden: boolean }) {
     <li className="mistake">
       <p className="mistake__meta mono">
         {[m.time, m.type].filter(Boolean).join(" · ")}
+        <FrequentTag count={frequency(m.rules, ruleCounts)} />
         {m.known ? <span className="badge badge--known">Again · already in my cards</span> : null}
       </p>
       <p className="mistake__said">
@@ -80,6 +83,7 @@ function Fix({ mistake: m, hidden }: { mistake: Mistake; hidden: boolean }) {
             <span className="mistake__tag">Better</span> {m.better}
           </p>
           <p className="mistake__why">{m.why}</p>
+          <Rules rules={m.rules} />
         </>
       ) : (
         <button type="button" className="link-btn" onClick={() => setOpen(true)}>
@@ -142,10 +146,16 @@ export function ClassReview({ lesson }: { lesson: Lesson }) {
           <ul className="mistakes" role="list">
             {lesson.pronunciation.map((p) => (
               <li key={p.word} className="mistake">
+                {frequency(p.rules, ruleCounts) > 1 ? (
+                  <p className="mistake__meta mono">
+                    <FrequentTag count={frequency(p.rules, ruleCounts)} />
+                  </p>
+                ) : null}
                 <p className="mistake__better">
                   {p.word} <span className="mistake__heard">sounded like “{p.heard}”</span>
                 </p>
                 <p className="mistake__why">{p.tip}</p>
+                <Rules rules={p.rules} />
               </li>
             ))}
           </ul>
