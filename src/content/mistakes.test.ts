@@ -146,6 +146,12 @@ describe("frequent mistakes (a rule I keep breaking)", () => {
     expect(allMistakes.filter(isFrequent).length).toBeGreaterThan(0);
     expect(ruleCounts).toEqual(countRules(lessons));
   });
+
+  it("the site's classes: every grammar fix names the rule it breaks, so none is left out of the count", () => {
+    for (const l of lessons.filter((x) => x.kind === "class"))
+      for (const m of l.mistakes ?? [])
+        if (m.type === "grammar") expect(m.rules?.length ?? 0, `${l.slug} ${m.said}`).toBeGreaterThan(0);
+  });
 });
 
 describe('classes still to confirm (content/classes, "pending": true)', () => {

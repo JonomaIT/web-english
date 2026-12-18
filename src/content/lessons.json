@@ -795,14 +795,16 @@
         "type": "grammar",
         "said": "I think you don't need to use ring lights.",
         "better": "I don't think you need the ring light.",
-        "why": "Em inglês a negação fica no \"think\": I don't think..."
+        "why": "Em inglês a negação fica no \"think\": I don't think...",
+        "rules": ["negação no think (I don't think…)"]
       },
       {
         "time": "03:28",
         "type": "grammar",
         "said": "Take, turn off your ring light now and I think I can see you.",
         "better": "Turn off your ring light. I think I can still see you.",
-        "why": "Comece direto pelo verbo; \"still\" deixa claro que ainda dá para ver."
+        "why": "Comece direto pelo verbo; \"still\" deixa claro que ainda dá para ver.",
+        "rules": ["ordem: comece pelo verbo (turn off…)"]
       },
       {
         "time": "07:16",
@@ -858,7 +860,8 @@
         "type": "grammar",
         "said": "I did the first seven sounds, seven tongue twisters.",
         "better": "I did the first seven tongue twisters.",
-        "why": "Você não lembrava o nome: tongue twister = trava-língua."
+        "why": "Você não lembrava o nome: tongue twister = trava-língua.",
+        "rules": ["palavra que faltou: tongue twister"]
       },
       {
         "time": "13:40",
@@ -889,14 +892,16 @@
         "type": "grammar",
         "said": "In the last last week I didn't know to do that.",
         "better": "Last week I didn't manage to do that.",
-        "why": "\"Last week\" sem \"in the\"; conseguir = manage to (\"know to\" não existe nesse sentido)."
+        "why": "\"Last week\" sem \"in the\"; conseguir = manage to (\"know to\" não existe nesse sentido).",
+        "rules": ["artigo a / the", "conseguir = manage to"]
       },
       {
         "time": "15:04",
         "type": "grammar",
         "said": "Normally this week I wake up at around eight or nine.",
         "better": "This week I've usually been waking up at around eight or nine.",
-        "why": "Para algo que está acontecendo nesta semana, use o present perfect continuous."
+        "why": "Para algo que está acontecendo nesta semana, use o present perfect continuous.",
+        "rules": ["present perfect continuous (this week)"]
       },
       {
         "time": "15:30",
@@ -935,7 +940,8 @@
         "type": "word choice",
         "said": "After around 11 and a half.",
         "better": "At around half past eleven / eleven thirty.",
-        "why": "\"And a half\" é para quantidades. Para hora: half past eleven ou eleven thirty."
+        "why": "\"And a half\" é para quantidades. Para hora: half past eleven ou eleven thirty.",
+        "rules": ["tempo e lugar: at / on / in", "hora: half past / eleven thirty"]
       },
       {
         "time": "16:40",
@@ -980,7 +986,8 @@
         "type": "grammar",
         "said": "After my credit card pay the lessons.",
         "better": "After my credit card is charged for the lessons.",
-        "why": "\"Pay\" pede \"pays for\"; para cartão, o natural é \"is charged\"."
+        "why": "\"Pay\" pede \"pays for\"; para cartão, o natural é \"is charged\".",
+        "rules": ["3ª pessoa: verbo com -s", "preposição que acompanha a palavra (by, for, until…)"]
       },
       {
         "time": "22:24",
@@ -1002,7 +1009,8 @@
         "type": "grammar",
         "said": "Agree.",
         "better": "Agreed.",
-        "why": "Para dizer \"combinado\", use \"Agreed\" (ou \"I agree\")."
+        "why": "Para dizer \"combinado\", use \"Agreed\" (ou \"I agree\").",
+        "rules": ["combinado = agreed"]
       },
       {
         "time": "24:20",
@@ -1041,7 +1049,8 @@
         "type": "grammar",
         "said": "I need to prepare it for the next one.",
         "better": "I need to prepare for the next one.",
-        "why": "Se preparar para algo = prepare for, sem \"it\"."
+        "why": "Se preparar para algo = prepare for, sem \"it\".",
+        "rules": ["prepare for, sem it"]
       },
       {
         "time": "31:06",
@@ -1079,7 +1088,8 @@
         "type": "word choice",
         "said": "Like onça pintada from Amazon forest.",
         "better": "Like a jaguar from the Amazon rainforest.",
-        "why": "Onça-pintada = jaguar; floresta amazônica = the Amazon rainforest."
+        "why": "Onça-pintada = jaguar; floresta amazônica = the Amazon rainforest.",
+        "rules": ["artigo a / the"]
       },
       {
         "time": "34:36",
@@ -1116,14 +1126,16 @@
         "type": "word choice",
         "said": "Suddenly you speak a one word in Portuguese.",
         "better": "Suddenly, you say a word in Portuguese.",
-        "why": "Palavra se \"say\", não \"speak\"; e \"a word\", sem o \"one\"."
+        "why": "Palavra se \"say\", não \"speak\"; e \"a word\", sem o \"one\".",
+        "rules": ["artigo a / the", "say a word, não speak"]
       },
       {
         "time": "36:51",
         "type": "grammar",
         "said": "Your Portuguese is a little different if I compared with a native speaker.",
         "better": "Your Portuguese is a little different compared to a native speaker's.",
-        "why": "Basta \"compared to\", sem \"if I\"."
+        "why": "Basta \"compared to\", sem \"if I\".",
+        "rules": ["compared to, sem if I"]
       },
       {
         "time": "37:34",
@@ -1131,14 +1143,16 @@
         "said": "In the first time we think: and what?",
         "better": "At first, we think: what?",
         "why": "\"No começo\" = at first. \"In the first time\" não existe.",
-        "known": true
+        "known": true,
+        "rules": ["no começo = at first"]
       },
       {
         "time": "37:48",
         "type": "grammar",
         "said": "Because we are expected to English words.",
         "better": "Because we're expecting English words.",
-        "why": "\"Be expected to\" = ser esperado que. Você queria \"we're expecting\"."
+        "why": "\"Be expected to\" = ser esperado que. Você queria \"we're expecting\".",
+        "rules": ["expected x expecting"]
       },
       {
         "time": "39:34",
@@ -1192,7 +1206,8 @@
         "type": "grammar",
         "said": "I need to use products to grow my beard.",
         "better": "I need to use products to help my beard grow.",
-        "why": "\"Help my beard grow\" soa mais natural."
+        "why": "\"Help my beard grow\" soa mais natural.",
+        "rules": ["help + algo + verbo (help my beard grow)"]
       }
     ],
     "reading": [
