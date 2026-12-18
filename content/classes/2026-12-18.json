@@ -1,0 +1,122 @@
+{
+  "title": "Class of December 18",
+  "date": "2026-12-18",
+  "pending": true,
+  "note": "Pendente de confirmação: correções prováveis, tiradas da transcrição automática, que não separa a minha fala da fala da professora. Este arquivo não vai para o site nem entra na contagem de erros frequentes até eu confirmar cada linha e tirar o \"pending\".",
+  "mistakes": [
+    {
+      "time": "00:00",
+      "type": "word choice",
+      "said": "I lose the time.",
+      "better": "I lose track of time.",
+      "why": "A expressão natural é \"lose track of time\"."
+    },
+    {
+      "time": "01:01",
+      "type": "grammar",
+      "said": "I'm gonna get back my coffee.",
+      "better": "I'm going to get back to my coffee.",
+      "why": "\"Get back\" precisa de \"to\" quando significa retomar algo.",
+      "rules": ["preposição que acompanha a palavra (by, for, until…)"]
+    },
+    {
+      "time": "04:25",
+      "type": "word choice",
+      "said": "I start my work in my bed.",
+      "better": "I start working in bed.",
+      "why": "Para falar de atividade, \"start working\" soa mais natural; normalmente não se usa \"my\" antes de \"bed\"."
+    },
+    {
+      "time": "04:32",
+      "type": "grammar",
+      "said": "While I'm working and now I get my coffee.",
+      "better": "I was working, and now I'm getting my coffee.",
+      "why": "Os tempos verbais mudam sem motivo."
+    },
+    {
+      "time": "09:52",
+      "type": "grammar",
+      "said": "You can select a many of options.",
+      "better": "You can choose from many options.",
+      "why": "Não se usa \"a\" antes de \"many\"; \"choose from\" é mais natural aqui.",
+      "rules": ["artigo a / the"]
+    },
+    {
+      "time": "10:32",
+      "type": "grammar",
+      "said": "In a normal day for us Brazilians.",
+      "better": "On a normal day for us Brazilians.",
+      "why": "Usa-se \"on\" com \"day\".",
+      "rules": ["tempo e lugar: at / on / in"]
+    },
+    {
+      "time": "11:32",
+      "type": "grammar",
+      "said": "When you have been in Brazil, you stay in hotels or in a house?",
+      "better": "When you were in Brazil, did you stay in hotels or in a house?",
+      "why": "A pergunta sobre uma viagem passada pede \"did you stay\".",
+      "rules": ["pergunta: verbo antes do sujeito"]
+    },
+    {
+      "time": "12:12",
+      "type": "grammar",
+      "said": "Many of your options to try.",
+      "better": "Many options to try.",
+      "why": "\"Your\" é desnecessário nessa construção."
+    },
+    {
+      "time": "14:50",
+      "type": "grammar",
+      "said": "Another countries.",
+      "better": "Other countries.",
+      "why": "\"Another\" é singular; no plural, use \"other\"."
+    },
+    {
+      "time": "15:51",
+      "type": "grammar",
+      "said": "If another state colonized us.",
+      "better": "If another country had colonized us.",
+      "why": "\"Country\" é mais apropriado; o condicional passado pede \"had colonized\"."
+    },
+    {
+      "time": "16:10",
+      "type": "word choice",
+      "said": "We are the unique account that speak Portuguese.",
+      "better": "We're the only country in the Americas where Portuguese is spoken.",
+      "why": "\"Unique account\" não corresponde ao sentido; \"the only country\" é a expressão adequada."
+    },
+    {
+      "time": "24:06",
+      "type": "grammar",
+      "said": "The best football player in the history in the world.",
+      "better": "The best football player in history.",
+      "why": "A expressão fixa é \"in history\", sem \"the\".",
+      "rules": ["artigo a / the"]
+    },
+    {
+      "time": "24:19",
+      "type": "grammar",
+      "said": "Ronaldinho Gaúcho was the more smart football player.",
+      "better": "Ronaldinho Gaúcho was the smartest football player.",
+      "why": "Superlativo de \"smart\" é \"smartest\".",
+      "rules": ["adjetivo curto: -er / -est"]
+    },
+    {
+      "time": "40:26",
+      "type": "grammar",
+      "said": "I need to to do some things on my work.",
+      "better": "I need to do some things for work.",
+      "why": "Sem \"to\" duplicado; usa-se \"for work\" nesse sentido.",
+      "rules": ["preposição que acompanha a palavra (by, for, until…)"]
+    },
+    {
+      "time": "42:42",
+      "type": "grammar",
+      "said": "I'm going take care.",
+      "better": "I'm going to take care…",
+      "why": "\"Going\" pede \"to\" antes do verbo. Se era despedida: \"I'm going to go. Take care.\"",
+      "rules": ["to antes do verbo"]
+    }
+  ],
+  "vocabulary": []
+}

@@ -33,12 +33,15 @@ export interface Mistake {
   better: string;
   why: string;
   known?: boolean; // a mistake I already have cards for: an alert, no new card
+  /** The rules it breaks, in a few words ("to before a verb"): the same rule twice is a frequent mistake. */
+  rules?: string[];
 }
 
 export interface Mispronounced {
   word: string;
   heard: string;
   tip: string;
+  rules?: string[];
 }
 
 /** In a class: something the teacher said that I didn't understand. */

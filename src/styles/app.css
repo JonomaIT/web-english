@@ -1017,6 +1017,15 @@ kbd {
   color: var(--text-subtle);
   text-transform: uppercase;
   letter-spacing: var(--tracking-wide);
+  /* Two badges side by side still fit a phone: they go to the next line. */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+
+.mistake__meta .badge {
+  margin-left: 0;
 }
 
 .mistake__said {
@@ -1064,6 +1073,21 @@ kbd {
 .badge--known {
   margin-left: var(--space-2);
   color: var(--metric-4);
+}
+
+/* A rule I keep breaking (2 or more mistakes, any class): it must catch the eye. */
+.badge--frequent {
+  margin-left: var(--space-2);
+  border-color: color-mix(in srgb, var(--metric-3) 70%, transparent);
+  background: color-mix(in srgb, var(--metric-3) 14%, transparent);
+  color: var(--metric-3);
+  font-weight: 600;
+}
+
+/* The rules a fix breaks: what to remember. */
+.mistake__rule {
+  color: var(--text-subtle);
+  font-size: var(--text-xs);
 }
 
 /* My mistakes (/mistakes): the class each one comes from. */
