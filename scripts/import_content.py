@@ -276,9 +276,26 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--quiz", required=True, type=Path)
     ap.add_argument("--spoken", required=True, type=Path)
+    ap.add_argument("--quiz-range", action="append", default=[], metavar="FIRST-LAST",
+                    help="Include only these quiz item numbers. Repeat for multiple ranges.")
     args = ap.parse_args(argv)
 
+    ranges = []
+    for value in args.quiz_range:
+        match = re.fullmatch(r"([1-9][0-9]*)-([1-9][0-9]*)", value)
+        if not match or int(match[1]) > int(match[2]):
+            ap.error(f"invalid --quiz-range {value!r}; expected FIRST-LAST")
+        ranges.append((int(match[1]), int(match[2])))
+
     quiz = parse_quiz(args.quiz)
+    if ranges:
+        quiz = [
+            card for card in quiz
+            if any(first <= int(card["source"].split(":")[1]) <= last for first, last in ranges)
+        ]
+    # Preserve the site's versions when a sentence in the vault has since changed.
+    overrides = json.loads((ROOT / "content" / "quiz-overrides.json").read_text(encoding="utf-8"))
+    quiz = [{**card, **overrides.get(card["source"], {})} for card in quiz]
     story_lessons, story_cards = stories(args.spoken)
     if not story_lessons:
         # Without the course files every story (and its cards) would be dropped from the site.

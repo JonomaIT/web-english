@@ -28,6 +28,8 @@ CloudFront  ── /*      → S3: the app, card audio, lessons (copy in the sec
 
 The home page's status line shows the week's goal: 5 days of 7 (Sunday to Saturday), a day counting when at least 5 cards are answered (about 5 minutes). The days come from the answers in this browser and, signed in, from every device's answers kept by the API.
 
+Its main button is one short session (`/study?count=N`): what is left of today's 5 cards ("Resume review · 3 left" after stopping halfway), or 5 more once the day counts; the whole queue stays one click away ("Review all"). A short session stops after N answers and ends with a cue to write one sentence of your own with the cards just reviewed, which it lists.
+
 The site is public: anyone can study, and progress stays in their browser. Syncing it between devices needs the sign-in, one user and password. The password is never in the repo or the bundle: `npm run set-login` asks for it, hashes it (scrypt) and stores `{ user, passwordHash, sessionKey }` as an SSM SecureString under the app's secrets path, which the function reads at run time. A sign-in gives a session cookie (HttpOnly, Secure, SameSite=Strict, 30 days) signed with `sessionKey`; running `set-login` again changes the password and ends every session. Writes keep the latest review of a card: an older one from another device gets 409.
 
 ```bash
@@ -40,7 +42,8 @@ npm run set-login -- --prefix jonomait --environment production --profile <produ
 Never edited by hand: `npm run content` builds it from its sources.
 
 ```bash
-npm run content -- --quiz "<vault>/English/vocabulary quiz.md" --spoken "<folder>/Spoken English"
+npm run content -- --quiz "<vault>/English/vocabulary-quiz.md" --spoken "<folder>/Spoken English" --quiz-range 1-178 --quiz-range 238-247
+npx prettier --write src/content/cards.json src/content/lessons.json
 ```
 
 | Source                                                                                                                                             | Becomes                                                                                 |
@@ -53,6 +56,8 @@ npm run content -- --quiz "<vault>/English/vocabulary quiz.md" --spoken "<folder
 | `content/stories/<slug>.json` (a course lesson told in our own words: the summary, its credit, an optional word focus, questions, vocabulary)      | a story without PDF or audio; an example that is already a card is shared, not repeated |
 
 In a class file, each fix (and each mispronounced word) may list the rules it breaks, in a few words: `"rules": ["to antes do verbo"]`. Every `grammar` fix needs one (a test checks it); a `word choice` fix gets one only when it breaks a rule (an article, a preposition), not when it's just a new word. A rule broken in 2 or more fixes, in any class, tags those fixes **⚠ Frequente · N×** on `/mistakes` (first in the list, with its own filter) and on the class's page. A class still to confirm (e.g. a transcript that doesn't say who spoke) has `"pending": true`: it stays off the site and out of that count until the flag is removed.
+
+The quiz ranges select the published deck plus the current grammar cards. `content/quiz-overrides.json` keeps the site versions of two sentences that differ from the vault.
 
 A card's id is a hash of its English: its recording is `public/audio/cards/<id>.mp3`. The ones still to record are listed in `audio-todo.csv` (id, English); after adding recordings, run `npm run content` again.
 

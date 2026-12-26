@@ -59,6 +59,36 @@ describe("pages", () => {
     );
     renderAt("/");
     expect(await screen.findByText("1/5 cards today · 0/5 days this week")).toBeInTheDocument();
+    // The main button resumes the day: the 4 cards left, as one short session.
+    expect(screen.getByRole("link", { name: "Resume review · 4 left" })).toHaveAttribute(
+      "href",
+      "/study?count=4",
+    );
+  });
+
+  it("review: the main button is one short session of 5; the whole queue is a second button", async () => {
+    renderAt("/");
+    expect(await screen.findByRole("link", { name: "Start review · 5 cards" })).toHaveAttribute(
+      "href",
+      "/study?count=5",
+    );
+    expect(screen.getByRole("link", { name: /^Review all · \d+$/ })).toHaveAttribute("href", "/study");
+  });
+
+  it("review: once today counts, the main button offers 5 more", async () => {
+    const at = new Date().toISOString();
+    localStorage.setItem(
+      KEY,
+      JSON.stringify({
+        ...emptyProgress(),
+        log: Array.from({ length: 5 }, (_, i) => ({ cardId: `c${i}`, rating: 3, at })),
+      }),
+    );
+    renderAt("/");
+    expect(await screen.findByRole("link", { name: "Review 5 more" })).toHaveAttribute(
+      "href",
+      "/study?count=5",
+    );
   });
 
   it("settings: the pace, the sign-in and the backup", async () => {

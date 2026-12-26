@@ -635,6 +635,25 @@ kbd {
   padding-top: var(--space-10);
 }
 
+/* The cue at the end of a short session: write one sentence of your own. */
+.write-cue {
+  display: grid;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.write-cue .section__title--sm {
+  margin-bottom: 0;
+}
+
+.write-cue__cards {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: var(--space-5);
+  color: var(--text-muted);
+}
+
 /* ------------------------------------------------------------------ badges */
 .badge {
   padding: 2px var(--space-2);
