@@ -1,0 +1,497 @@
+{
+  "source": "Preply",
+  "updated": "2026-12-26",
+  "scores": { "grammar": 31, "vocabulary": 50, "conversation": 37 },
+  "concepts": [
+    {
+      "slug": "second-conditional",
+      "name": "Second conditional",
+      "mastery": 0,
+      "cards": [
+        "If I had more time, I would study more.",
+        "If I were a teacher, I would recommend seven classes for myself."
+      ],
+      "mistakes": []
+    },
+    {
+      "slug": "present-perfect-continuous",
+      "name": "Present perfect continuous",
+      "mastery": 11,
+      "cards": [
+        "I've been thinking about learning English, and I've finally decided to take the plunge.",
+        "I have been working toward this for years.",
+        "She's saying that you've been working toward this for four years.",
+        "Have you been working toward this for the past four years?"
+      ],
+      "mistakes": []
+    },
+    {
+      "slug": "modal-verbs-of-obligation",
+      "name": "Modal verbs of obligation",
+      "mastery": 12,
+      "about": "Os verbos modais podem indicar regras ou conselhos. Use must para obrigações ou regras estritas. Have to indica uma necessidade externa. Don't have to significa que algo não é necessário. Should é usado para aconselhar, mas não impõe uma obrigação.",
+      "examples": [
+        "You must wear a helmet.",
+        "I have to work late.",
+        "You don't have to come if you're busy.",
+        "She should ask her boss for help."
+      ],
+      "newCards": [
+        {
+          "id": "8fa9a768db",
+          "pt": "Você vai ter que esperar pela aprovação?",
+          "en": "Are you going to have to wait for approval?",
+          "note": "Depois de going to, use have to + verbo para falar de uma obrigação futura. Em perguntas, Are you vem no começo."
+        },
+        {
+          "id": "627e0ef186",
+          "pt": "Você não precisa participar da reunião, mas deveria ler o resumo.",
+          "en": "You don't have to attend the meeting, but you should read the summary.",
+          "note": "Don't have to indica que é opcional. Should dá um conselho. Mustn't indicaria proibição."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-10-22",
+          "said": "You are gonna have wait?",
+          "better": "Are you gonna have to wait?",
+          "why": "You need the modal obligation form \"have to\" before the verb, not \"have\" alone."
+        },
+        {
+          "date": "2026-07-22",
+          "said": "That one should leave alone now.",
+          "better": "Leave that one alone now.",
+          "why": "This is a command, so use the base verb without \"should\" (\"Leave\")."
+        }
+      ]
+    },
+    {
+      "slug": "first-conditional",
+      "name": "First conditional",
+      "mastery": 19,
+      "about": "Use a primeira condicional para descrever ações futuras reais ou possíveis e seus resultados. A forma é if + presente simples → will + verbo.",
+      "examples": ["If it rains, we'll stay at home.", "If you study, you'll pass."],
+      "cards": ["If that happens tomorrow, I will investigate the problem."],
+      "newCards": [
+        {
+          "id": "4249041dca",
+          "pt": "Se o alerta disparar hoje à noite, podemos avisar a equipe.",
+          "en": "If the alert goes off tonight, we can notify the team.",
+          "note": "Para uma condição futura possível, use o presente depois de if. Com the alert, use goes. O resultado pode começar com we can."
+        },
+        {
+          "id": "f40d5c4901",
+          "pt": "Quando chegar o dia de Natal, eles podem abrir o nosso presente.",
+          "en": "When Christmas Day arrives, they can open our gift.",
+          "note": "Com when apontando para o futuro, use arrives no presente. Christmas Day é o nome do feriado e dispensa the."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-12-24",
+          "said": "When the Christmas day arrive, they can open our gift.",
+          "better": "When Christmas Day arrives, they can open our gift.",
+          "why": "In a first conditional, the if-clause needs present simple with correct agreement, so it should be \"When Christmas Day arrives\"."
+        },
+        {
+          "date": "2026-12-10",
+          "said": "If you are a sound enthusiast, can buy another headphone better.",
+          "better": "If you are a sound enthusiast, you can buy another headphone that is better.",
+          "why": "The conditional is incomplete because the main clause needs a subject, for example \"you can buy...\"."
+        },
+        {
+          "date": "2026-12-04",
+          "said": "But if I will try to get international opportunity.",
+          "better": "But if I try to get an international opportunity.",
+          "why": "In a first conditional, the if-clause normally uses present simple (\"if I try\"), not \"will\"."
+        },
+        {
+          "date": "2026-11-07",
+          "said": "I think if I practice my English every day, I can speak better on Monday?",
+          "better": "I think if I practice my English every day, I can speak better on Monday.",
+          "why": "In a direct question, invert the subject and modal: \"Can I speak better on Monday if I practice my English every day?\""
+        },
+        {
+          "date": "2026-07-22",
+          "said": "If the property, I can buy another house and organize myself.",
+          "better": "If the property is available, I can buy another house and organize myself.",
+          "why": "A first conditional needs both clauses, so you are missing a verb in the if clause, for example \"is available\"."
+        },
+        {
+          "date": "2026-06-19",
+          "said": "And I think he I think this if I continue it two times, I change my scheduling.",
+          "better": "And I think that if I continue this two times, I will change my schedule.",
+          "why": "In a first conditional, use present simple after \"if\" and \"will\" in the main clause (e.g., \"If I continue this for two times, I will change...\")."
+        }
+      ]
+    },
+    {
+      "slug": "reported-speech",
+      "name": "Reported speech",
+      "mastery": 20,
+      "about": "O discurso indireto narra o que alguém disse. Os verbos frequentemente retrocedem um tempo verbal (presente → passado, will → would). Os pronomes também costumam mudar.",
+      "examples": [
+        "She said she was tired.",
+        "He told me he would call.",
+        "\"I like this book\" → She said she liked that book."
+      ],
+      "newCards": [
+        {
+          "id": "cd082ca55e",
+          "pt": "Quando o incidente começou, pensei que o serviço voltaria ao normal.",
+          "en": "When the incident started, I thought the service would recover.",
+          "note": "Para falar do que você previa naquele momento passado, use would depois de I thought. That pode ser omitido."
+        },
+        {
+          "id": "8480b17f86",
+          "pt": "Ela perguntou por que eu estava pensando em mudar de ideia.",
+          "en": "She asked why I was having second thoughts.",
+          "note": "Depois de asked why, use a ordem de afirmação: I was having. Have second thoughts é começar a reconsiderar uma decisão."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-12-14",
+          "said": "When the fight started, I thought that Pwata will lose.",
+          "better": "When the fight started, I thought that Pwata would lose.",
+          "why": "After past \"thought\", reported speech usually backshifts \"will\" to \"would\" (\"thought that Pwata would lose\")."
+        },
+        {
+          "date": "2026-11-10",
+          "said": "the teacher says, Pfizer picks, and that I will transfer money to his account.",
+          "better": "The teacher says that Pfizer picks and that I will transfer money to his account.",
+          "why": "After \"says\", use a clear reported clause with punctuation (e.g., \"says that Pfizer picks and that...\") or use quotes for direct speech."
+        },
+        {
+          "date": "2026-10-26",
+          "said": "I thought you are sharing the correct.",
+          "better": "I thought you were sharing the correct information.",
+          "why": "The reported clause is malformed because the verb form is wrong and the complement is incomplete."
+        },
+        {
+          "date": "2026-10-23",
+          "said": "He said, I was jealous.",
+          "better": "He said that I was jealous.",
+          "why": "In reported speech, you need a linker like \"that\" (\"He said that I was jealous\")."
+        },
+        {
+          "date": "2026-10-23",
+          "said": "I heard you are leaving tomorrow, Alex finally said.",
+          "better": "I heard that you are leaving tomorrow, Alex finally said.",
+          "why": "The reported speech structure is incomplete, add a clause like \"that\" before the quoted sentence."
+        },
+        {
+          "date": "2026-10-16",
+          "said": "I think so far, sometimes I thought the you will come to Fortaleza.",
+          "better": "So far, sometimes I thought you would come to Fortaleza.",
+          "why": "The reported clause is not well formed; it should be \"thought you would come to Fortaleza\" (no \"the\" and remove \"you\")."
+        },
+        {
+          "date": "2026-10-09",
+          "said": "Daniel noted I'm moving to Canada.",
+          "better": "Daniel noted that I'm moving to Canada.",
+          "why": "The reported clause needs a linker like \"that\": \"noted that I'm moving to Canada\"."
+        },
+        {
+          "date": "2026-10-09",
+          "said": "I heard you will leave tomorrow, Alex Fanal said.",
+          "better": "Alex Fanal said he would leave tomorrow, and I heard it.",
+          "why": "In reported speech, you normally do not use \"will\" in the reported clause, for example, \"he said he would leave tomorrow\"."
+        },
+        {
+          "date": "2026-10-09",
+          "said": "Alex finally said, Daniel noted, I moved to Canada.",
+          "better": "Alex finally said, Daniel noted, that I moved to Canada.",
+          "why": "You omitted the that-clause linker, for example, \"noted that I moved to Canada\"."
+        },
+        {
+          "date": "2026-10-09",
+          "said": "I heard you are leaving tomorrow.",
+          "better": "I heard that you are leaving tomorrow.",
+          "why": "You are missing the that-clause linker, for example, \"heard that you are leaving tomorrow\"."
+        }
+      ]
+    },
+    {
+      "slug": "possessive-s-and-whose",
+      "name": "Possessive ’s and whose",
+      "mastery": 24,
+      "about": "'s indica posse. Whose é usado para perguntar quem é o proprietário de algo. Use 's depois de um substantivo para indicar posse. Use whose em perguntas para perguntar sobre posse.",
+      "examples": ["That's Anna's car.", "Whose book is this?"],
+      "newCards": [
+        {
+          "id": "1e61152146",
+          "pt": "Qual é o nome da sua irmã?",
+          "en": "What's your sister's name?",
+          "note": "Em your sister's name, o 's indica de quem é o nome. Em what's, o 's é a contração de is."
+        },
+        {
+          "id": "8f841e616c",
+          "pt": "De quem é este notebook? É dos meus colegas.",
+          "en": "Whose laptop is this? It's my coworkers'.",
+          "note": "Whose pergunta de quem é algo. Em coworkers', o apóstrofo vem depois do s do plural. Em it's, o 's quer dizer is."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-12-26",
+          "said": "His brother name is Damodara.",
+          "better": "His brother's name is Damodara.",
+          "why": "Use the possessive form \"His brother's\" to show the brother's name."
+        },
+        {
+          "date": "2026-12-26",
+          "said": "Your sister name is Maharani.",
+          "better": "Your sister's name is Maharani.",
+          "why": "Add the possessive \"'s\" to show that the name belongs to your sister (\"sister's name\")."
+        },
+        {
+          "date": "2026-12-26",
+          "said": "His father Fare is Hari Krishnan.",
+          "better": "His father's name is Hari Krishnan.",
+          "why": "To show possession, add 's: \"His father's\"."
+        },
+        {
+          "date": "2026-12-10",
+          "said": "They don't fulfill the motivation of workers.",
+          "better": "They don't fulfill workers' motivation.",
+          "why": "Use the possessive form \"workers'\" to show ownership (\"motivation of workers\" → \"motivation of workers'\")."
+        },
+        {
+          "date": "2026-12-07",
+          "said": "Another, we bring it from the one French from my father.",
+          "better": "Another one, we brought it from one of my father's French friends.",
+          "why": "Use the possessive form \"father's\" before \"French\"."
+        },
+        {
+          "date": "2026-12-07",
+          "said": "The second one is get more certifications or starting my master degree.",
+          "better": "The second one is getting more certifications or starting my master's degree.",
+          "why": "Use the possessive form: \"my master's degree\"."
+        },
+        {
+          "date": "2026-11-30",
+          "said": "This teacher sometimes was so boring your method.",
+          "better": "This teacher's method was sometimes so boring.",
+          "why": "Use the possessive form \"teacher's\" to show the method belongs to the teacher."
+        },
+        {
+          "date": "2026-11-26",
+          "said": "I like a lot your class, and your class is cheaper than another teacher.",
+          "better": "I like your class a lot, and your class is cheaper than another teacher's.",
+          "why": "Use the possessive form: \"another teacher's\"."
+        },
+        {
+          "date": "2026-11-26",
+          "said": "Today's thank it's Thanksgiving for US.",
+          "better": "Today's the Thanksgiving Day for us.",
+          "why": "Here you need the article \"the\" (\"Today's the Thanksgiving Day...\"), not the possessive form \"Today's\"."
+        }
+      ]
+    },
+    {
+      "slug": "causative-and-permissive-verbs",
+      "name": "Causative and permissive verbs",
+      "mastery": 35,
+      "about": "Make = obrigar alguém a fazer algo. Let = dar permissão. Allow = dar permissão (mais formal).",
+      "examples": [
+        "My teacher made me redo the test.",
+        "Her parents let her go out.",
+        "Smoking isn't allowed here."
+      ],
+      "newCards": [
+        {
+          "id": "5f195db88b",
+          "pt": "Meu gerente me deixou sair mais cedo.",
+          "en": "My manager let me leave early.",
+          "note": "Use let + pessoa + verbo sem to para dar permissão."
+        },
+        {
+          "id": "61119f6a10",
+          "pt": "O erro me fez reiniciar o serviço, mas a nova regra permite que a equipe tente de novo.",
+          "en": "The error made me restart the service, but the new rule allows the team to try again.",
+          "note": "Use make + pessoa + verbo sem to e allow + pessoa + to + verbo."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-12-15",
+          "said": "I will let me see your schedule your timetable.",
+          "better": "Can I see your schedule, your timetable?",
+          "why": "This causative pattern is not appropriate here; the intended meaning is a direct request (\"Can I see...?\")."
+        },
+        {
+          "date": "2026-09-10",
+          "said": "I work with developers to get it to solve technical problem.",
+          "better": "I work with developers to help solve the technical problem.",
+          "why": "This causative pattern is not appropriate here; the intended meaning is \"to help solve\" (no \"get it to\")."
+        },
+        {
+          "date": "2026-06-23",
+          "said": "Opponents of heat maintain that it can make you dizzy and the results sore muscles.",
+          "better": "Opponents of heat maintain that it can make you dizzy and cause sore muscles.",
+          "why": "This causative structure is incomplete; after \"make you\" you need a verb (e.g., \"cause\") to complete the idea."
+        }
+      ]
+    },
+    {
+      "slug": "zero-conditional",
+      "name": "Zero conditional",
+      "mastery": 38,
+      "about": "Use a condicional zero para falar sobre verdades gerais, fatos ou leis científicas. A forma é if + presente simples → presente simples.",
+      "examples": ["If you heat water, it boils.", "If I'm late, she gets angry."],
+      "newCards": [
+        {
+          "id": "6b2c1d05dc",
+          "pt": "Sempre que uma máquina virtual falha, o sistema envia um alerta.",
+          "en": "If a virtual machine fails, the system sends an alert.",
+          "note": "Para uma reação que acontece normalmente, use presente nas duas partes. A virtual machine e the system pedem fails e sends."
+        },
+        {
+          "id": "73409fc716",
+          "pt": "Quando o banco de dados não responde, a aplicação registra um erro.",
+          "en": "If the database doesn't respond, the app logs an error.",
+          "note": "Use doesn't com sujeito singular e respond sem s depois de doesn't. Logs descreve o que a aplicação faz normalmente."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-12-22",
+          "said": "If my company decide to advertise this guy, ads.",
+          "better": "If my company decides to advertise this guy, there are ads.",
+          "why": "The if-clause needs present simple with third-person -s: \"decides\"."
+        },
+        {
+          "date": "2026-12-10",
+          "said": "The junior skip two steps if he try to apply to another opportunities to another companies.",
+          "better": "The junior skips two steps if he tries to apply for other opportunities at other companies.",
+          "why": "For a general rule, use present simple with correct 3rd-person forms (e.g., \"skips\" and \"tries\"), and use \"apply for\" rather than \"apply to\"."
+        },
+        {
+          "date": "2026-08-14",
+          "said": "But if you are teenager to adult, twenty years, you plan healthy is cheaper.",
+          "better": "But if you are a teenager or an adult, around twenty years old, your health plan is cheaper.",
+          "why": "The if-clause is not well formed; it should be something like \"if you are a teenager or an adult\"."
+        },
+        {
+          "date": "2026-07-11",
+          "said": "For example, if one virtual machine don't work properly.",
+          "better": "For example, if one virtual machine doesn ’t work properly.",
+          "why": "The if-clause needs a correct present simple verb form, for example \"doesn't work\", and the main clause should agree with the singular subject."
+        },
+        {
+          "date": "2026-06-30",
+          "said": "I'm a calm person, but if I need the help, I am a calm person.",
+          "better": "I'm a calm person, but if I need help, I 'm a calm person.",
+          "why": "In a zero conditional, the result clause should use present simple: \"I am\" → \"I'm\"."
+        },
+        {
+          "date": "2026-06-26",
+          "said": "With you want pack, you can to profit a lot, I will go sell popcorn too.",
+          "better": "If you want a package, you can profit a lot. I will also go sell popcorn.",
+          "why": "Use a clear if sentence with a present simple verb, like \"If you want a package, you can profit a lot.\""
+        },
+        {
+          "date": "2026-06-19",
+          "said": "Sometimes if I need to have meeting, I stop the to I stop watch.",
+          "better": "Sometimes, if I need to have a meeting, I stop to watch.",
+          "why": "The if-clause and main clause are fine, but the result clause is not well formed because it repeats the same idea and uses an extra object."
+        },
+        {
+          "date": "2026-06-12",
+          "said": "If this service is out, the system down, the system is out.",
+          "better": "If this service is out, the system is down, and the system is out.",
+          "why": "The conditional sentence is malformed because the result clause is missing a connector, it should be and."
+        }
+      ]
+    },
+    {
+      "slug": "past-continuous",
+      "name": "Past continuous",
+      "mastery": 42,
+      "about": "Use o past continuous (passado contínuo) para ações em andamento em um momento específico do passado ou para contextualizar outra ação. A forma é was/were + verbo acrescido de -ing.",
+      "examples": ["She was cooking at 6 pm.", "I was reading when the phone rang."],
+      "newCards": [
+        {
+          "id": "6ff2e8e140",
+          "pt": "Quando o alerta disparou, eu estava analisando os logs.",
+          "en": "When the alert went off, I was reviewing the logs.",
+          "note": "Use was/were + -ing para a ação em andamento. Use went off para o evento que aconteceu naquele momento."
+        },
+        {
+          "id": "cad61a043b",
+          "pt": "O que você estava fazendo quando a chamada começou?",
+          "en": "What were you doing when the call started?",
+          "note": "Em uma pergunta sobre uma ação em andamento no passado, use what + were + you + verbo com -ing."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-10-26",
+          "said": "I thought you are sharing the correct.",
+          "better": "I thought you were sharing the correct information.",
+          "why": "After past reporting verb \"thought\", the verb in reported speech is usually backshifted to past continuous (\"were sharing\")."
+        },
+        {
+          "date": "2026-10-23",
+          "said": "I didn't know very well what do you say.",
+          "better": "I didn't know very well what you were saying.",
+          "why": "This question needs past continuous: \"what you were saying\" (not \"what do you say\")."
+        },
+        {
+          "date": "2026-10-08",
+          "said": "She said, why are you having second thoughts?",
+          "better": "She asked why you were having second thoughts.",
+          "why": "Use past continuous \"were having\" (not \"are having\") to match the past reporting verb."
+        },
+        {
+          "date": "2026-09-21",
+          "said": "My day I only woke up and started to work, and now I'm here.",
+          "better": "My day was only waking up and starting to work, and now I'm here.",
+          "why": "To describe an action continuing up to now, use present continuous (e.g., \"was waking up\"), not past \"woke up\"."
+        },
+        {
+          "date": "2026-07-03",
+          "said": "In the past, I watched TV when he acted.",
+          "better": "In the past, I watched TV when he was acting.",
+          "why": "Use past continuous here to match the past time reference: \"was acting\"."
+        },
+        {
+          "date": "2026-07-03",
+          "said": "And in the past, your channel is only to reacting the games, and he can be famous.",
+          "better": "And in the past, your channel was only reacting to the games, and he can be famous.",
+          "why": "Use past continuous here: \"was only reacting\" (not \"is only to reacting\")."
+        }
+      ]
+    },
+    {
+      "slug": "past-perfect",
+      "name": "Past perfect",
+      "mastery": 45,
+      "about": "Use o past perfect (passado perfeito) para falar sobre uma ação que aconteceu antes de outra ação passada. A forma é \"had\" + particípio passado.",
+      "examples": ["I had eaten before she arrived.", "They had left when we called."],
+      "newCards": [
+        {
+          "id": "ba521470ed",
+          "pt": "Quando entrei na chamada, a equipe já tinha reiniciado o serviço.",
+          "en": "When I joined the call, the team had already restarted the service.",
+          "note": "Had + particípio marca a ação anterior a outro momento passado. O serviço foi reiniciado antes de eu entrar."
+        },
+        {
+          "id": "264d3eb0b1",
+          "pt": "Antes de corrigirmos o alerta, ele já tinha começado a disparar toda noite.",
+          "en": "Before we fixed the alert, it had already started going off every night.",
+          "note": "Had started e had begun são formas válidas. Already ajuda a mostrar que os disparos começaram antes da correção."
+        }
+      ],
+      "mistakes": [
+        {
+          "date": "2026-10-23",
+          "said": "Lately, the friendship had started to fall apart.",
+          "better": "Lately, the friendship had begun to fall apart.",
+          "why": "Use past perfect \"had begun\" here; \"started\" is not the right verb choice in this past-time context."
+        }
+      ]
+    }
+  ]
+}

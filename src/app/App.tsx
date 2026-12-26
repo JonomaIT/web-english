@@ -45,6 +45,7 @@ export default function App() {
             <NavLink to="/lessons">Lessons</NavLink>
             <NavLink to="/classes">Classes</NavLink>
             <NavLink to="/mistakes">Mistakes</NavLink>
+            <NavLink to="/grammar">Grammar</NavLink>
           </nav>
           {/* Narrow screens: the sections take a row of their own; these stay beside the brand. */}
           <div className="site-header__tools">

@@ -10,6 +10,7 @@ import { playCard, stopAudio } from "../audio/speak";
 import { Icon } from "../components/Icon";
 import { Sentence } from "../components/Sentence";
 import { cardById, cards, lessonBySlug, lessonCardIds, sourceLabel } from "../content/content";
+import { conceptBySlug, conceptCardIds } from "../content/grammar";
 import { DAY_GOAL } from "../progress/activity";
 import { formatInterval, GRADES, type Grade } from "../srs/scheduler";
 import { buildQueue, sessionLimit } from "../study/queue";
@@ -20,7 +21,13 @@ export default function StudyPage() {
   const { scheduler, progress, settings, review, preview } = useStudy();
   const [params, setParams] = useSearchParams();
   const lesson = lessonBySlug.get(params.get("lesson") ?? "");
-  const only = useMemo(() => (lesson ? lessonCardIds(lesson) : undefined), [lesson]);
+  // A grammar concept (?concept=) reviews only its cards, as a lesson does.
+  const concept = lesson ? undefined : conceptBySlug.get(params.get("concept") ?? "");
+  const only = useMemo(
+    () => (lesson ? lessonCardIds(lesson) : concept ? conceptCardIds(concept) : undefined),
+    [lesson, concept],
+  );
+  const title = lesson?.title ?? concept?.name ?? "Review";
   const limit = sessionLimit(params.get("count"));
   const [now, setNow] = useState(() => new Date());
   const [revealed, setRevealed] = useState(false);
@@ -74,7 +81,7 @@ export default function StudyPage() {
     [card, revealed, review],
   );
 
-  // Another short session on the same page: the count starts again, the lesson (if any) stays.
+  // Another short session on the same page: the count starts again, the lesson or concept (if any) stays.
   const startAnother = () => {
     setDone(0);
     setAnswered([]);
@@ -115,7 +122,7 @@ export default function StudyPage() {
     const reviewed = done > 0 ? `${done} ${done === 1 ? "card" : "cards"} reviewed. ` : "";
     return (
       <section className="study-done">
-        <span className="eyebrow">{lesson ? lesson.title : "Review"}</span>
+        <span className="eyebrow">{title}</span>
         {sessionDone ? (
           <>
             <h1 className="page-title">
@@ -162,7 +169,11 @@ export default function StudyPage() {
           <Link className="btn btn--secondary" to="/">
             Back to today
           </Link>
-          {lesson?.kind === "class" ? (
+          {concept ? (
+            <Link className="btn btn--secondary" to={`/grammar/${concept.slug}`}>
+              Back to {concept.name.toLowerCase()}
+            </Link>
+          ) : lesson?.kind === "class" ? (
             <Link className="btn btn--secondary" to="/classes">
               Classes
             </Link>
@@ -179,7 +190,7 @@ export default function StudyPage() {
   return (
     <section className="study" aria-label="Review">
       <div className="study__meta">
-        <span className="mono">{lesson ? lesson.title : "Review"}</span>
+        <span className="mono">{title}</span>
         <span className="mono">
           {limit !== undefined
             ? `card ${done + 1} of ${limit}`
