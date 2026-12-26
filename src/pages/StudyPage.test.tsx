@@ -1,4 +1,4 @@
-import { act, render, screen } from "@testing-library/react";
+import { act, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { describe, expect, it, vi } from "vitest";
@@ -61,6 +61,37 @@ describe("review", () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  it("a short session (?count=5) stops after 5 answers and asks for one sentence", async () => {
+    const user = renderAt("/study?count=5");
+    expect(await screen.findByText("card 1 of 5")).toBeInTheDocument();
+    for (let i = 0; i < 5; i++) {
+      expect(await screen.findByText(cards[i]!.pt)).toBeInTheDocument();
+      await user.keyboard(" ");
+      await user.keyboard("3");
+    }
+    expect(await screen.findByRole("heading", { name: "Session done" })).toBeInTheDocument();
+    expect(screen.getByText(/5 cards reviewed/)).toBeInTheDocument();
+    const cue = screen.getByRole("region", { name: "Now write one sentence" });
+    for (let i = 0; i < 5; i++) expect(within(cue).getByText(cards[i]!.en)).toBeInTheDocument();
+    expect(JSON.parse(localStorage.getItem(KEY) ?? "{}").log).toHaveLength(5);
+
+    // Nothing is left on screen to reveal or answer.
+    await user.keyboard(" ");
+    await user.keyboard("3");
+    expect(JSON.parse(localStorage.getItem(KEY) ?? "{}").log).toHaveLength(5);
+
+    screen.getByRole("button", { name: "Review 5 more" }).focus();
+    await user.keyboard("{Enter}");
+    expect(await screen.findByText(cards[5]!.pt)).toBeInTheDocument();
+    expect(screen.getByText("card 1 of 5")).toBeInTheDocument();
+  });
+
+  it("an invalid count is no limit", async () => {
+    renderAt("/study?count=abc");
+    expect(await screen.findByText(cards[0]!.pt)).toBeInTheDocument();
+    expect(screen.getByText(/\d+ due · \d+ new/)).toBeInTheDocument();
   });
 
   it("a lesson's study session uses only its cards", async () => {

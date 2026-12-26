@@ -1478,6 +1478,120 @@
     "audio": false
   },
   {
+    "id": "b1afa2c20f",
+    "pt": "Se eu tivesse mais tempo, estudaria mais.",
+    "en": "If I had more time, I would study more.",
+    "notes": [
+      "have – had – had (irregular); study – studied – studied",
+      "Second conditional: if + past simple, would + base verb."
+    ],
+    "sources": ["obsidian:238"],
+    "audio": false
+  },
+  {
+    "id": "ba6bfd6be0",
+    "pt": "Se isso acontecer amanhã, vou investigar o problema.",
+    "en": "If that happens tomorrow, I will investigate the problem.",
+    "notes": [
+      "happen – happened – happened; investigate – investigated – investigated",
+      "First conditional: if + present simple, will + base verb."
+    ],
+    "sources": ["obsidian:239"],
+    "audio": false
+  },
+  {
+    "id": "622f8ba00f",
+    "pt": "Se isso tivesse acontecido, eu teria investigado o problema.",
+    "en": "If that had happened, I would have investigated the problem.",
+    "notes": [
+      "happen – happened – happened; investigate – investigated – investigated",
+      "Third conditional: if + had + past participle, would have + past participle."
+    ],
+    "sources": ["obsidian:240"],
+    "audio": false
+  },
+  {
+    "id": "29c4255d11",
+    "pt": "Se outro país tivesse colonizado o Brasil, o país poderia ser melhor hoje.",
+    "en": "If another country had colonized Brazil, the country might be better today.",
+    "notes": [
+      "colonize – colonized – colonized",
+      "Mixed conditional: past perfect in the if-clause, would/might + base verb for a present result."
+    ],
+    "sources": ["obsidian:241"],
+    "audio": false
+  },
+  {
+    "id": "7e2ba4d9d0",
+    "pt": "Se eu fosse professor, recomendaria sete aulas para mim mesmo.",
+    "en": "If I were a teacher, I would recommend seven classes for myself.",
+    "notes": [
+      "be – was/were – been (irregular); recommend – recommended – recommended",
+      "Second conditional: if + past simple, would + base verb."
+    ],
+    "sources": ["obsidian:242"],
+    "audio": false
+  },
+  {
+    "id": "a5b50405b8",
+    "pt": "Se eu tivesse sido caçador, não teria caçado todos os dias.",
+    "en": "If I had been a hunter, I would not have hunted every day.",
+    "notes": [
+      "be – was/were – been (irregular); hunt – hunted – hunted",
+      "Third conditional: if + past perfect, would have + past participle."
+    ],
+    "sources": ["obsidian:243"],
+    "audio": false
+  },
+  {
+    "id": "d2ff7332ba",
+    "pt": "Venho pensando em aprender inglês e finalmente decidi me arriscar.",
+    "en": "I've been thinking about learning English, and I've finally decided to take the plunge.",
+    "notes": [
+      "think – thought – thought (irregular); decide – decided – decided",
+      "Erro de 14/10: I've been think about learning English, and I've finally decided to take the plunge.",
+      "Use have/has been + verbo com -ing para uma ação que começou antes e continua ou tem efeito agora. Take the plunge = criar coragem e dar o passo."
+    ],
+    "sources": ["obsidian:244"],
+    "audio": false
+  },
+  {
+    "id": "9627c6dde1",
+    "pt": "Estou trabalhando para alcançar isso há anos.",
+    "en": "I have been working toward this for years.",
+    "notes": [
+      "work – worked – worked",
+      "Trecho de 06/10: …been working toward this for years.",
+      "Em uma frase completa, use sujeito + have/has been + verbo com -ing. For indica duração (for years); since indica o início (since 2020)."
+    ],
+    "sources": ["obsidian:245"],
+    "audio": false
+  },
+  {
+    "id": "96d60b6487",
+    "pt": "Ela está dizendo que você vem trabalhando para alcançar isso há quatro anos.",
+    "en": "She's saying that you've been working toward this for four years.",
+    "notes": [
+      "say – said – said (irregular); work – worked – worked",
+      "Erro de 28/09: You've been working toward this four years, she's saying.",
+      "Use for antes de uma duração. Começar com She's saying (that) deixa claro de quem é a fala."
+    ],
+    "sources": ["obsidian:246"],
+    "audio": false
+  },
+  {
+    "id": "902b9e1cd9",
+    "pt": "Você vem trabalhando para alcançar isso há quatro anos?",
+    "en": "Have you been working toward this for the past four years?",
+    "notes": [
+      "work – worked – worked",
+      "Trecho de 18/09: You've been working towards these four years?",
+      "Em uma pergunta neutra, comece com Have you been…? Use toward this para o objetivo e for the past four years para a duração."
+    ],
+    "sources": ["obsidian:247"],
+    "audio": false
+  },
+  {
     "id": "734336b3bc",
     "pt": "Eu gerencio ambientes de produção críticos para o negócio, onde uma indisponibilidade pode ter um impacto significativo.",
     "en": "I manage business-critical production environments where downtime can have a significant impact.",

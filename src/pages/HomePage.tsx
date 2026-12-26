@@ -16,8 +16,9 @@ function goalStatus(week: Week) {
   return `${today} · ${week.done}/${WEEK_GOAL} days this week`;
 }
 
-// Today's review, with the week's goal (5 days of 5 cards) in the status line. Settings, the sign-in and
-// the backup are on their own page (/settings).
+// Today's review, with the week's goal (5 days of 5 cards) in the status line. The main button is one
+// short session (the rest of today's 5 cards, so a stopped day resumes where it was); the whole queue
+// stays one click away. Settings, the sign-in and the backup are on their own page (/settings).
 export default function HomePage() {
   const { progress, activity, settings } = useStudy();
   const [now] = useState(() => new Date());
@@ -29,6 +30,14 @@ export default function HomePage() {
   const studied = Object.keys(progress.cards).length;
   const week = useMemo(() => weekOf(activity, now), [activity, now]);
   const toStudy = queue.due + queue.newLeft;
+  // One short session at a time: what is left of today's 5 cards, or 5 more once the day counts.
+  const left = week.doneToday ? DAY_GOAL : DAY_GOAL - Math.min(week.todayCount, DAY_GOAL);
+  const session = Math.min(left, toStudy);
+  const sessionLabel = week.doneToday
+    ? `Review ${session} more`
+    : week.todayCount > 0
+      ? `Resume review · ${session} left`
+      : `Start review · ${session} ${session === 1 ? "card" : "cards"}`;
 
   return (
     <>
@@ -43,9 +52,16 @@ export default function HomePage() {
         </p>
         <div className="actions">
           {toStudy > 0 ? (
-            <Link className="btn btn--primary" to="/study">
-              Start review · {toStudy}
-            </Link>
+            <>
+              <Link className="btn btn--primary" to={`/study?count=${session}`}>
+                {sessionLabel}
+              </Link>
+              {toStudy > session ? (
+                <Link className="btn btn--secondary" to="/study">
+                  Review all · {toStudy}
+                </Link>
+              ) : null}
+            </>
           ) : (
             <span className="hint">
               All caught up
