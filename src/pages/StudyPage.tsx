@@ -1,6 +1,8 @@
 // Review, as in Anki: the Portuguese first; say it in English, then reveal the English and its audio
 // and answer how it went (Again, Hard, Good, Easy). Keys: Space or Enter reveals, 1-4 answer,
 // R plays the audio again, S slowly; a tap on a word says that word alone.
+// A short session (?count=5) stops after that many answers and ends with a cue to write one
+// sentence of your own; the progress of each answer is saved, so leaving early loses nothing.
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { useStudy } from "../app/studyContext";
@@ -8,19 +10,24 @@ import { playCard, stopAudio } from "../audio/speak";
 import { Icon } from "../components/Icon";
 import { Sentence } from "../components/Sentence";
 import { cardById, cards, lessonBySlug, lessonCardIds, sourceLabel } from "../content/content";
+import { DAY_GOAL } from "../progress/activity";
 import { formatInterval, GRADES, type Grade } from "../srs/scheduler";
-import { buildQueue } from "../study/queue";
+import { buildQueue, sessionLimit } from "../study/queue";
 
 const ALL_IDS = cards.map((c) => c.id);
 
 export default function StudyPage() {
   const { scheduler, progress, settings, review, preview } = useStudy();
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
   const lesson = lessonBySlug.get(params.get("lesson") ?? "");
   const only = useMemo(() => (lesson ? lessonCardIds(lesson) : undefined), [lesson]);
+  const limit = sessionLimit(params.get("count"));
   const [now, setNow] = useState(() => new Date());
   const [revealed, setRevealed] = useState(false);
   const [done, setDone] = useState(0);
+  // The cards answered in this session, in order, for the sentence cue at the end.
+  const [answered, setAnswered] = useState<string[]>([]);
+  const sessionDone = limit !== undefined && done >= limit;
   // The card on screen stays until it is answered. The queue changes under it (the 30 s tick brings
   // a learning card due, a sync brings another device's reviews), and that must only decide the
   // next card, never swap the current one.
@@ -38,7 +45,8 @@ export default function StudyPage() {
   );
   if (shownId === null && queue.next !== null) setShownId(queue.next);
   const currentId = shownId ?? queue.next;
-  const card = currentId ? cardById.get(currentId) : undefined;
+  // A finished short session shows no card, so no key can reveal or play one.
+  const card = currentId && !sessionDone ? cardById.get(currentId) : undefined;
   const isNew = card ? !progress.cards[card.id] : false;
   const intervals = useMemo(
     () => (card && revealed ? preview(card.id, now) : []),
@@ -61,14 +69,31 @@ export default function StudyPage() {
       setShownId(null);
       setRevealed(false);
       setDone((n) => n + 1);
+      setAnswered((ids) => (ids.includes(card.id) ? ids : [...ids, card.id]));
     },
     [card, revealed, review],
   );
 
+  // Another short session on the same page: the count starts again, the lesson (if any) stays.
+  const startAnother = () => {
+    setDone(0);
+    setAnswered([]);
+    setShownId(null);
+    setRevealed(false);
+    setParams((p) => {
+      const next = new URLSearchParams(p);
+      next.set("count", String(DAY_GOAL));
+      return next;
+    });
+  };
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!card || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.target instanceof HTMLElement && e.target.closest("input, textarea, select, [contenteditable]"))
+        return;
       if ((e.key === " " || e.key === "Enter") && !revealed) {
+        if (e.target instanceof HTMLElement && e.target.closest("button, a[href]")) return;
         e.preventDefault();
         show();
         return;
@@ -87,19 +112,53 @@ export default function StudyPage() {
   if (!scheduler) return <p className="muted">Loading the scheduler…</p>;
 
   if (!card) {
+    const reviewed = done > 0 ? `${done} ${done === 1 ? "card" : "cards"} reviewed. ` : "";
     return (
       <section className="study-done">
         <span className="eyebrow">{lesson ? lesson.title : "Review"}</span>
-        <h1 className="page-title">
-          All <span className="gradient-text">caught up</span>
-        </h1>
-        <p className="lead">
-          {done > 0 ? `${done} ${done === 1 ? "card" : "cards"} reviewed. ` : ""}
-          {queue.nextDueAt
-            ? `The next card comes back in ${formatInterval(queue.nextDueAt.getTime() - now.getTime())}.`
-            : "Nothing scheduled yet."}
-        </p>
+        {sessionDone ? (
+          <>
+            <h1 className="page-title">
+              Session <span className="gradient-text">done</span>
+            </h1>
+            <p className="lead">{reviewed}That’s enough for now: stop here, or do 5 more.</p>
+          </>
+        ) : (
+          <>
+            <h1 className="page-title">
+              All <span className="gradient-text">caught up</span>
+            </h1>
+            <p className="lead">
+              {reviewed}
+              {queue.nextDueAt
+                ? `The next card comes back in ${formatInterval(queue.nextDueAt.getTime() - now.getTime())}.`
+                : "Nothing scheduled yet."}
+            </p>
+          </>
+        )}
+        {answered.length > 0 ? (
+          <section className="card write-cue" aria-labelledby="write-cue-title">
+            <h2 id="write-cue-title" className="section__title section__title--sm">
+              Now write one sentence
+            </h2>
+            <p>
+              Write one sentence of your own in English with a word or a pattern from these cards, then say it
+              out loud.
+            </p>
+            <ul className="write-cue__cards" role="list">
+              {answered.map((id) => {
+                const c = cardById.get(id);
+                return c ? <li key={id}>{c.en}</li> : null;
+              })}
+            </ul>
+          </section>
+        ) : null}
         <div className="actions">
+          {sessionDone && queue.next !== null ? (
+            <button className="btn btn--primary" type="button" onClick={startAnother}>
+              Review 5 more
+            </button>
+          ) : null}
           <Link className="btn btn--secondary" to="/">
             Back to today
           </Link>
@@ -122,7 +181,9 @@ export default function StudyPage() {
       <div className="study__meta">
         <span className="mono">{lesson ? lesson.title : "Review"}</span>
         <span className="mono">
-          {queue.due} due · {queue.newLeft} new{done > 0 ? ` · ${done} done` : ""}
+          {limit !== undefined
+            ? `card ${done + 1} of ${limit}`
+            : `${queue.due} due · ${queue.newLeft} new${done > 0 ? ` · ${done} done` : ""}`}
         </span>
       </div>
 

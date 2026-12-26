@@ -18,6 +18,12 @@ export interface Queue {
   nextDueAt: Date | null;
 }
 
+/** The size of a short session, from ?count= (1 to 100); anything else means no limit. */
+export function sessionLimit(value: string | null): number | undefined {
+  const n = Number(value);
+  return Number.isInteger(n) && n > 0 && n <= 100 ? n : undefined;
+}
+
 const startOfDay = (now: Date) => new Date(now.getFullYear(), now.getMonth(), now.getDate());
 
 export function newIntroducedToday(progress: Progress, now: Date): number {

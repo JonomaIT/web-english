@@ -1,7 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { emptyProgress, type Progress } from "../progress/store";
 import type { StoredCard } from "../srs/scheduler";
-import { buildQueue, newIntroducedToday } from "./queue";
+import { buildQueue, newIntroducedToday, sessionLimit } from "./queue";
+
+describe("sessionLimit", () => {
+  it("reads a whole number from 1 to 100; anything else is no limit", () => {
+    expect(sessionLimit("5")).toBe(5);
+    expect(sessionLimit("100")).toBe(100);
+    for (const v of [null, "", "0", "-3", "2.5", "abc", "101"]) expect(sessionLimit(v)).toBeUndefined();
+  });
+});
 
 const now = new Date(2026, 10, 9, 12, 0, 0);
 const at = (minutes: number) => new Date(now.getTime() + minutes * 60_000).toISOString();
