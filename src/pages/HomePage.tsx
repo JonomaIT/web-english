@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router";
 import { useStudy } from "../app/studyContext";
 import { cards, lessons } from "../content/content";
+import { concepts } from "../content/grammar";
 import { allMistakes } from "../content/mistakes";
 import { DAY_GOAL, WEEK_GOAL, weekOf, type Week } from "../progress/activity";
 import { formatInterval } from "../srs/scheduler";
@@ -77,6 +78,11 @@ export default function HomePage() {
           {allMistakes.length > 0 ? (
             <Link className="btn btn--secondary" to="/mistakes">
               My mistakes · {allMistakes.length}
+            </Link>
+          ) : null}
+          {concepts[0] ? (
+            <Link className="btn btn--secondary" to={`/grammar/${concepts[0].slug}`}>
+              Practise grammar · {concepts[0].name.toLowerCase()}
             </Link>
           ) : null}
         </div>

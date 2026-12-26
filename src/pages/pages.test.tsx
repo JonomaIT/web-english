@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { routes } from "../app/router";
 import { StudyProvider } from "../app/study";
 import { cards, lessonBySlug } from "../content/content";
+import { conceptBySlug, conceptCardIds, concepts } from "../content/grammar";
 import { allMistakes, isFrequent } from "../content/mistakes";
 import { emptyProgress, KEY } from "../progress/store";
 
@@ -250,6 +251,62 @@ describe("pages", () => {
     expect(screen.queryByText("I was inspired by you.")).not.toBeInTheDocument();
     await user.click(screen.getAllByRole("button", { name: /say it better, then reveal/i })[0]!);
     expect(screen.getByText("I was inspired by you.")).toBeInTheDocument();
+  });
+
+  it("grammar: Preply's concepts weakest first, each with its band, mastery and mistakes", async () => {
+    renderAt("/grammar");
+    expect(await screen.findByRole("heading", { name: "Grammar to practise" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Grammar" })).toHaveAttribute("href", "/grammar");
+    const rows = within(screen.getByRole("list", { name: "Grammar concepts" })).getAllByRole("link");
+    expect(rows).toHaveLength(concepts.length);
+    const weakest = concepts[0]!;
+    expect(rows[0]).toHaveAttribute("href", `/grammar/${weakest.slug}`);
+    expect(rows[0]).toHaveTextContent(`${weakest.mastery}%`);
+    expect(screen.getByRole("link", { name: `Practise ${weakest.name.toLowerCase()}` })).toHaveAttribute(
+      "href",
+      `/grammar/${weakest.slug}`,
+    );
+    const reported = rows.find((r) => r.textContent?.startsWith("Reported speech"))!;
+    expect(reported).toHaveTextContent("Needs practice · 10 mistakes");
+  });
+
+  it("grammar: a concept shows its rule, hides each fix until asked and reviews its cards", async () => {
+    const user = renderAt("/grammar/first-conditional");
+    expect(await screen.findByRole("heading", { name: "First conditional" })).toBeInTheDocument();
+    expect(screen.getByText("19% mastered on Preply")).toBeInTheDocument();
+    expect(screen.getByText("If it rains, we'll stay at home.")).toBeInTheDocument();
+    const fix = "When Christmas Day arrives, they can open our gift.";
+    expect(screen.queryByText(fix)).not.toBeInTheDocument();
+    await user.click(screen.getAllByRole("button", { name: /say it better, then reveal/i })[0]!);
+    expect(screen.getByText(fix)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Review 1 card" })).toHaveAttribute(
+      "href",
+      "/study?concept=first-conditional",
+    );
+  });
+
+  it("grammar: a concept's review shows only its cards", async () => {
+    const user = renderAt("/study?concept=second-conditional");
+    expect(
+      await screen.findByText("Second conditional", { selector: ".study__meta span" }),
+    ).toBeInTheDocument();
+    const ids = conceptCardIds(conceptBySlug.get("second-conditional")!);
+    const ptOf = (id: string) => cards.find((c) => c.id === id)!.pt;
+    for (const id of ids) {
+      expect(screen.getByText(ptOf(id))).toBeInTheDocument();
+      await user.click(screen.getByRole("button", { name: /show answer/i }));
+      await user.click(screen.getByRole("button", { name: /^easy/i }));
+    }
+    expect(await screen.findByRole("heading", { name: /caught up/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Back to second conditional" })).toHaveAttribute(
+      "href",
+      "/grammar/second-conditional",
+    );
+  });
+
+  it("grammar: an unknown concept says so", async () => {
+    renderAt("/grammar/nope");
+    expect(await screen.findByRole("heading", { name: "Concept not found" })).toBeInTheDocument();
   });
 
   it("mistakes: in practice, the keyboard reveals a fix and keeps its place in the list", async () => {
