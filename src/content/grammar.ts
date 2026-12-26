@@ -1,7 +1,7 @@
 // My grammar concepts as Preply measures them (content/grammar.json, copied from Preply by hand):
 // how much of each I master, its recent mistakes and the cards that practise it. Weakest first.
 import grammarJson from "../../content/grammar.json";
-import { cards } from "./content";
+import { cards, type GrammarCard } from "./content";
 import { fixKey } from "./mistakes";
 
 export interface ConceptMistake {
@@ -17,7 +17,8 @@ export interface Concept {
   mastery: number; // 0 to 100, from Preply
   about?: string; // the rule, in Portuguese
   examples?: string[];
-  cards?: string[]; // the English of the cards that practise it
+  cards?: string[]; // the English of the site's cards that practise it
+  newCards?: GrammarCard[]; // cards written for it, added to the deck (content.ts)
   mistakes: ConceptMistake[];
 }
 
@@ -45,10 +46,11 @@ export function band(mastery: number): { label: string; level: 1 | 2 | 3 | 4 } {
 
 const cardByEnglish = new Map(cards.map((c) => [fixKey(c.en), c.id]));
 
-/** The site's cards for a concept, in the concept's order; a sentence with no card is left out. */
+/** The cards for a concept: the site's ones it names, in its order (a sentence with no card is left out), then its own. */
 export function conceptCardIds(concept: Concept): string[] {
-  return (concept.cards ?? []).flatMap((en) => {
+  const named = (concept.cards ?? []).flatMap((en) => {
     const id = cardByEnglish.get(fixKey(en));
     return id ? [id] : [];
   });
+  return [...named, ...(concept.newCards ?? []).map((c) => c.id)];
 }

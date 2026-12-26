@@ -1,5 +1,7 @@
 // The site's content, built by scripts/import_content.py (npm run content) from the Obsidian quiz and
 // the Spoken English folder, plus my classes (content/classes/). Never edited by hand: edit the sources and import again.
+// The grammar cards are the exception: content/grammar.json lists them, and they join the deck here.
+import grammarJson from "../../content/grammar.json";
 import cardsJson from "./cards.json";
 import lessonsJson from "./lessons.json";
 
@@ -8,7 +10,7 @@ export interface Card {
   pt: string;
   en: string;
   notes: string[];
-  sources: string[]; // "obsidian:<n>", "spoken-english:<slug>", "class:<slug>" or "video:<slug>"
+  sources: string[]; // "obsidian:<n>", "spoken-english:<slug>", "class:<slug>", "video:<slug>" or "grammar:<slug>"
   audio: boolean; // public/audio/cards/<id>.mp3 exists
 }
 
@@ -124,7 +126,30 @@ export interface Lesson {
   words?: Record<string, string>;
 }
 
-export const cards: Card[] = cardsJson as Card[];
+/** A card written for a grammar concept (content/grammar.json): its id is the same hash of the English. */
+export interface GrammarCard {
+  id: string;
+  pt: string;
+  en: string;
+  note: string;
+}
+
+const grammarConcepts = (
+  grammarJson.concepts as { slug: string; name: string; newCards?: GrammarCard[] }[]
+).map((c) => ({ slug: c.slug, name: c.name, newCards: c.newCards ?? [] }));
+
+const grammarCards: Card[] = grammarConcepts.flatMap((c) =>
+  c.newCards.map((g) => ({
+    id: g.id,
+    pt: g.pt,
+    en: g.en,
+    notes: [g.note],
+    sources: [`grammar:${c.slug}`],
+    audio: false,
+  })),
+);
+
+export const cards: Card[] = [...(cardsJson as Card[]), ...grammarCards];
 export const lessons: Lesson[] = lessonsJson as Lesson[];
 
 export const cardById = new Map(cards.map((c) => [c.id, c]));
@@ -132,6 +157,10 @@ export const lessonBySlug = new Map(lessons.map((l) => [l.slug, l]));
 
 export function sourceLabel(source: string): string {
   if (source.startsWith("obsidian:")) return "My sentences";
+  if (source.startsWith("grammar:")) {
+    const slug = source.slice("grammar:".length);
+    return grammarConcepts.find((c) => c.slug === slug)?.name ?? "Grammar";
+  }
   const lesson = lessonBySlug.get(source.slice(source.indexOf(":") + 1));
   if (lesson) return lesson.title;
   if (source.startsWith("video:")) return "Videos";

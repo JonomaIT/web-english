@@ -279,7 +279,9 @@ describe("pages", () => {
     expect(screen.queryByText(fix)).not.toBeInTheDocument();
     await user.click(screen.getAllByRole("button", { name: /say it better, then reveal/i })[0]!);
     expect(screen.getByText(fix)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Review 1 card" })).toHaveAttribute(
+    const count = conceptCardIds(conceptBySlug.get("first-conditional")!).length;
+    expect(count).toBe(3); // its site card and the two written for it
+    expect(screen.getByRole("link", { name: `Review ${count} cards` })).toHaveAttribute(
       "href",
       "/study?concept=first-conditional",
     );

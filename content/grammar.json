@@ -36,6 +36,20 @@
         "You don't have to come if you're busy.",
         "She should ask her boss for help."
       ],
+      "newCards": [
+        {
+          "id": "8fa9a768db",
+          "pt": "Você vai ter que esperar pela aprovação?",
+          "en": "Are you going to have to wait for approval?",
+          "note": "Depois de going to, use have to + verbo para falar de uma obrigação futura. Em perguntas, Are you vem no começo."
+        },
+        {
+          "id": "627e0ef186",
+          "pt": "Você não precisa participar da reunião, mas deveria ler o resumo.",
+          "en": "You don't have to attend the meeting, but you should read the summary.",
+          "note": "Don't have to indica que é opcional. Should dá um conselho. Mustn't indicaria proibição."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-10-22",
@@ -58,6 +72,20 @@
       "about": "Use a primeira condicional para descrever ações futuras reais ou possíveis e seus resultados. A forma é if + presente simples → will + verbo.",
       "examples": ["If it rains, we'll stay at home.", "If you study, you'll pass."],
       "cards": ["If that happens tomorrow, I will investigate the problem."],
+      "newCards": [
+        {
+          "id": "4249041dca",
+          "pt": "Se o alerta disparar hoje à noite, podemos avisar a equipe.",
+          "en": "If the alert goes off tonight, we can notify the team.",
+          "note": "Para uma condição futura possível, use o presente depois de if. Com the alert, use goes. O resultado pode começar com we can."
+        },
+        {
+          "id": "f40d5c4901",
+          "pt": "Quando chegar o dia de Natal, eles podem abrir o nosso presente.",
+          "en": "When Christmas Day arrives, they can open our gift.",
+          "note": "Com when apontando para o futuro, use arrives no presente. Christmas Day é o nome do feriado e dispensa the."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-12-24",
@@ -106,6 +134,20 @@
         "She said she was tired.",
         "He told me he would call.",
         "\"I like this book\" → She said she liked that book."
+      ],
+      "newCards": [
+        {
+          "id": "cd082ca55e",
+          "pt": "Quando o incidente começou, pensei que o serviço voltaria ao normal.",
+          "en": "When the incident started, I thought the service would recover.",
+          "note": "Para falar do que você previa naquele momento passado, use would depois de I thought. That pode ser omitido."
+        },
+        {
+          "id": "8480b17f86",
+          "pt": "Ela perguntou por que eu estava pensando em mudar de ideia.",
+          "en": "She asked why I was having second thoughts.",
+          "note": "Depois de asked why, use a ordem de afirmação: I was having. Have second thoughts é começar a reconsiderar uma decisão."
+        }
       ],
       "mistakes": [
         {
@@ -176,6 +218,20 @@
       "mastery": 24,
       "about": "'s indica posse. Whose é usado para perguntar quem é o proprietário de algo. Use 's depois de um substantivo para indicar posse. Use whose em perguntas para perguntar sobre posse.",
       "examples": ["That's Anna's car.", "Whose book is this?"],
+      "newCards": [
+        {
+          "id": "1e61152146",
+          "pt": "Qual é o nome da sua irmã?",
+          "en": "What's your sister's name?",
+          "note": "Em your sister's name, o 's indica de quem é o nome. Em what's, o 's é a contração de is."
+        },
+        {
+          "id": "8f841e616c",
+          "pt": "De quem é este notebook? É dos meus colegas.",
+          "en": "Whose laptop is this? It's my coworkers'.",
+          "note": "Whose pergunta de quem é algo. Em coworkers', o apóstrofo vem depois do s do plural. Em it's, o 's quer dizer is."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-12-26",
@@ -243,6 +299,20 @@
         "Her parents let her go out.",
         "Smoking isn't allowed here."
       ],
+      "newCards": [
+        {
+          "id": "5f195db88b",
+          "pt": "Meu gerente me deixou sair mais cedo.",
+          "en": "My manager let me leave early.",
+          "note": "Use let + pessoa + verbo sem to para dar permissão."
+        },
+        {
+          "id": "61119f6a10",
+          "pt": "O erro me fez reiniciar o serviço, mas a nova regra permite que a equipe tente de novo.",
+          "en": "The error made me restart the service, but the new rule allows the team to try again.",
+          "note": "Use make + pessoa + verbo sem to e allow + pessoa + to + verbo."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-12-15",
@@ -270,6 +340,20 @@
       "mastery": 38,
       "about": "Use a condicional zero para falar sobre verdades gerais, fatos ou leis científicas. A forma é if + presente simples → presente simples.",
       "examples": ["If you heat water, it boils.", "If I'm late, she gets angry."],
+      "newCards": [
+        {
+          "id": "6b2c1d05dc",
+          "pt": "Sempre que uma máquina virtual falha, o sistema envia um alerta.",
+          "en": "If a virtual machine fails, the system sends an alert.",
+          "note": "Para uma reação que acontece normalmente, use presente nas duas partes. A virtual machine e the system pedem fails e sends."
+        },
+        {
+          "id": "73409fc716",
+          "pt": "Quando o banco de dados não responde, a aplicação registra um erro.",
+          "en": "If the database doesn't respond, the app logs an error.",
+          "note": "Use doesn't com sujeito singular e respond sem s depois de doesn't. Logs descreve o que a aplicação faz normalmente."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-12-22",
@@ -327,6 +411,20 @@
       "mastery": 42,
       "about": "Use o past continuous (passado contínuo) para ações em andamento em um momento específico do passado ou para contextualizar outra ação. A forma é was/were + verbo acrescido de -ing.",
       "examples": ["She was cooking at 6 pm.", "I was reading when the phone rang."],
+      "newCards": [
+        {
+          "id": "6ff2e8e140",
+          "pt": "Quando o alerta disparou, eu estava analisando os logs.",
+          "en": "When the alert went off, I was reviewing the logs.",
+          "note": "Use was/were + -ing para a ação em andamento. Use went off para o evento que aconteceu naquele momento."
+        },
+        {
+          "id": "cad61a043b",
+          "pt": "O que você estava fazendo quando a chamada começou?",
+          "en": "What were you doing when the call started?",
+          "note": "Em uma pergunta sobre uma ação em andamento no passado, use what + were + you + verbo com -ing."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-10-26",
@@ -372,6 +470,20 @@
       "mastery": 45,
       "about": "Use o past perfect (passado perfeito) para falar sobre uma ação que aconteceu antes de outra ação passada. A forma é \"had\" + particípio passado.",
       "examples": ["I had eaten before she arrived.", "They had left when we called."],
+      "newCards": [
+        {
+          "id": "ba521470ed",
+          "pt": "Quando entrei na chamada, a equipe já tinha reiniciado o serviço.",
+          "en": "When I joined the call, the team had already restarted the service.",
+          "note": "Had + particípio marca a ação anterior a outro momento passado. O serviço foi reiniciado antes de eu entrar."
+        },
+        {
+          "id": "264d3eb0b1",
+          "pt": "Antes de corrigirmos o alerta, ele já tinha começado a disparar toda noite.",
+          "en": "Before we fixed the alert, it had already started going off every night.",
+          "note": "Had started e had begun são formas válidas. Already ajuda a mostrar que os disparos começaram antes da correção."
+        }
+      ],
       "mistakes": [
         {
           "date": "2026-10-23",
