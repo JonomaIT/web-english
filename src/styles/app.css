@@ -138,8 +138,8 @@ button.btn--secondary:hover {
   }
 }
 
-/* Small phones: the six sections stay in one row, each a full-height tap target. From about 360px
-   they all fit; below that the row scrolls sideways instead of widening the page. */
+/* Small phones: the six sections stay in one row, each a tap target of at least 44px. They fit down to
+   320px; if a wider font does not, the row scrolls sideways instead of widening the page. */
 @media (max-width: 420px) {
   .nav {
     gap: 0;
@@ -150,7 +150,9 @@ button.btn--secondary:hover {
   .nav a {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     min-height: 2.75rem;
+    min-width: 2.75rem;
     padding-inline: var(--space-1);
     font-size: var(--text-xs);
   }
@@ -1234,4 +1236,12 @@ kbd {
   margin: 0;
   padding-left: var(--space-5);
   color: var(--text-muted);
+}
+
+/* The button that reveals a fix: a full 44px tap target on a phone. */
+.concept-fix__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
 }

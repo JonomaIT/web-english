@@ -170,7 +170,7 @@ function Fix({ mistake: m }: { mistake: ConceptMistake }) {
       </p>
       <button
         type="button"
-        className="link-btn"
+        className="link-btn concept-fix__toggle"
         aria-expanded={open}
         aria-controls={fixId}
         onClick={() => setOpen(!open)}
