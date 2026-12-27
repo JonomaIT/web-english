@@ -217,6 +217,21 @@ describe("pages", () => {
     expect(within(fix("I'm setting up my PC")).queryByText(/Frequente/)).not.toBeInTheDocument();
   });
 
+  // Practice sentences of a class: exercises to read, never cards nor confirmed mistakes.
+  it.each([
+    ["class-2026-12-22", 29],
+    ["class-2026-12-24", 34],
+  ])(
+    "classes: %s shows its %i homework exercises, with no card or mistake from them",
+    async (slug, total) => {
+      renderAt(`/classes/${slug}`);
+      const homework = (await screen.findByRole("heading", { name: "Homework" })).closest("section")!;
+      expect(within(homework).getAllByRole("listitem")).toHaveLength(total);
+      expect(cards.filter((c) => c.sources.includes(`class:${slug}`))).toEqual([]);
+      expect(allMistakes.filter((m) => m.lesson.slug === slug)).toEqual([]);
+    },
+  );
+
   it("mistakes: every class's mistakes, frequent first, a filter, a search and a practice mode", async () => {
     const user = renderAt("/mistakes");
     expect(await screen.findByRole("heading", { name: "My mistakes" })).toBeInTheDocument();
