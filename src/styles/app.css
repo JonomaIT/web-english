@@ -1238,6 +1238,16 @@ kbd {
   color: var(--text-muted);
 }
 
+/* The last step of a concept: its cards. */
+.concept-next {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.concept-next--after {
+  margin-top: var(--space-8);
+}
+
 /* The button that reveals a fix: a full 44px tap target on a phone. */
 .concept-fix__toggle {
   display: inline-flex;

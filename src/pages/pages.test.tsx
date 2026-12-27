@@ -287,6 +287,53 @@ describe("pages", () => {
     );
   });
 
+  it("grammar: the practice comes before the cards, also for the keyboard", async () => {
+    const user = renderAt("/grammar/first-conditional");
+    const rule = await screen.findByRole("heading", { name: "The rule" });
+    const fixes = screen.getAllByRole("button", { name: /say it better, then reveal/i });
+    const review = screen.getByRole("link", { name: "Review 3 cards" });
+    const follows = (a: HTMLElement, b: HTMLElement) =>
+      Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(follows(rule, fixes[0]!)).toBe(true);
+    expect(follows(fixes.at(-1)!, review)).toBe(true);
+    // Tab goes from the last fix to the cards; a reveal keeps the focus on its button.
+    fixes.at(-1)!.focus();
+    await user.keyboard("{Enter}");
+    expect(fixes.at(-1)).toHaveFocus();
+    expect(fixes.at(-1)).toHaveAttribute("aria-expanded", "true");
+    await user.tab();
+    expect(review).toHaveFocus();
+  });
+
+  it("grammar: a concept with no recent mistake goes straight to its cards", async () => {
+    renderAt("/grammar/second-conditional");
+    expect(await screen.findByText(/no recent mistake of mine on Preply: go straight/i)).toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Fix my mistakes" })).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Review 2 cards" })).toHaveAttribute(
+      "href",
+      "/study?concept=second-conditional",
+    );
+  });
+
+  // No concept is without cards today, so these two are made up.
+  it.each([
+    {
+      mistakes: [{ date: "2026-01-02", said: "He go.", better: "He goes.", why: "" }],
+      says: /has no cards yet/,
+    },
+    { mistakes: [], says: /and no cards yet/ },
+  ])("grammar: a concept without cards offers no review ($mistakes.length mistakes)", async (given) => {
+    conceptBySlug.set("made-up", { slug: "made-up", name: "Made up", mastery: 10, mistakes: given.mistakes });
+    try {
+      renderAt("/grammar/made-up");
+      expect(await screen.findByText(given.says)).toBeInTheDocument();
+      expect(screen.queryByRole("link", { name: /^Review \d/ })).not.toBeInTheDocument();
+      expect(screen.getByRole("link", { name: "All concepts" })).toHaveAttribute("href", "/grammar");
+    } finally {
+      conceptBySlug.delete("made-up");
+    }
+  });
+
   it("grammar: a concept's review shows only its cards", async () => {
     const user = renderAt("/study?concept=second-conditional");
     expect(

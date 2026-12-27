@@ -1,5 +1,6 @@
 // My grammar concepts from Preply (/grammar), weakest first, and one concept (/grammar/:slug): the rule,
-// examples, a practice of its recent mistakes (the fix stays hidden until I say it) and its cards to review.
+// examples, a practice of its recent mistakes (the fix stays hidden until I say it), then its cards to review.
+// With no mistake to practise, the cards come right after the rule.
 import { useId, useState } from "react";
 import { Link, useParams } from "react-router";
 import { Icon } from "../components/Icon";
@@ -93,8 +94,20 @@ function ConceptList() {
   );
 }
 
+/** What to do after the practice, or instead of it. */
+function nextStep(practice: boolean, hasCards: boolean): string {
+  if (practice)
+    return hasCards
+      ? "Said them all? Now review the cards of this concept."
+      : "Said them all? This concept has no cards yet.";
+  return hasCards
+    ? `No recent mistake of mine on ${grammar.source}: go straight to the cards.`
+    : `No recent mistake of mine on ${grammar.source}, and no cards yet.`;
+}
+
 function ConceptView({ concept: c }: { concept: Concept }) {
   const ids = conceptCardIds(c);
+  const practice = c.mistakes.length > 0;
   const { label } = band(c.mastery);
   return (
     <>
@@ -125,36 +138,35 @@ function ConceptView({ concept: c }: { concept: Concept }) {
         </section>
       ) : null}
 
-      <div className="actions">
-        {ids.length > 0 ? (
-          <Link className="btn btn--primary" to={`/study?concept=${c.slug}`}>
-            Review {plural(ids.length, "card")}
-          </Link>
-        ) : null}
-        <Link className="btn btn--secondary" to="/grammar">
-          All concepts
-        </Link>
-      </div>
-
-      <section className="section" aria-labelledby="concept-mistakes">
-        <div className="section__head">
-          <h2 id="concept-mistakes" className="section__title">
-            Fix my mistakes
-          </h2>
-          <p className="hint">
-            {c.mistakes.length > 0
-              ? "Read what I said, say it better out loud, then reveal the fix."
-              : `No recent mistake of mine on ${grammar.source} yet.`}
-          </p>
-        </div>
-        {c.mistakes.length > 0 ? (
+      {practice ? (
+        <section className="section section--tight" aria-labelledby="concept-mistakes">
+          <div className="section__head">
+            <h2 id="concept-mistakes" className="section__title">
+              Fix my mistakes
+            </h2>
+            <p className="hint">Read what I said, say it better out loud, then reveal the fix.</p>
+          </div>
           <ol className="mistakes" role="list" aria-label="Mistakes">
             {c.mistakes.map((m, i) => (
               <Fix key={`${m.date}-${i}`} mistake={m} />
             ))}
           </ol>
-        ) : null}
-      </section>
+        </section>
+      ) : null}
+
+      <div className={practice ? "concept-next concept-next--after" : "concept-next"}>
+        <p className="hint">{nextStep(practice, ids.length > 0)}</p>
+        <div className="actions">
+          {ids.length > 0 ? (
+            <Link className="btn btn--primary" to={`/study?concept=${c.slug}`}>
+              Review {plural(ids.length, "card")}
+            </Link>
+          ) : null}
+          <Link className="btn btn--secondary" to="/grammar">
+            All concepts
+          </Link>
+        </div>
+      </div>
     </>
   );
 }
